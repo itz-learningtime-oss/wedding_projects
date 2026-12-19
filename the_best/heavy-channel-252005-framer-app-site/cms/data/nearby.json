@@ -1,0 +1,65 @@
+{
+  "collection": "Nearby",
+  "exportedAt": "2026-12-18T09:52:38.408Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "v4KMvZ8KM",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "IteTY619V",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "XxMrjIjmJ",
+      "title": "Text",
+      "type": "String"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "PUXTudVp4",
+      "Title": "Villa del Balbianello",
+      "Slug": "villa-del-balbianello",
+      "Text": "Terraced gardens on a wooded point of the lake. Go early, before the boats arrive.",
+      "Created": "2026-11-26T21:37:30.638Z",
+      "Updated": "2026-11-26T21:37:30.639Z"
+    },
+    {
+      "_page": null,
+      "ID": "jX6vTH1jr",
+      "Title": "Varenna & Menaggio",
+      "Slug": "varenna-and-menaggio",
+      "Text": "Hop between the three villages by ferry. Sit on the upper deck for the views.",
+      "Created": "2026-11-26T21:37:30.639Z",
+      "Updated": "2026-11-26T21:37:30.639Z"
+    },
+    {
+      "_page": null,
+      "ID": "HUI1lg1NK",
+      "Title": "Aperitivo in Bellagio",
+      "Slug": "aperitivo-in-bellagio",
+      "Text": "Find a table on the waterfront, order a spritz, and watch the lake turn gold.",
+      "Created": "2026-11-26T21:37:30.639Z",
+      "Updated": "2026-11-26T21:37:30.639Z"
+    }
+  ]
+}

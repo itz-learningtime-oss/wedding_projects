@@ -1,0 +1,388 @@
+{
+  "collection": "Wedding details",
+  "exportedAt": "2026-12-18T09:52:38.409Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "XhU71o52c",
+      "title": "Couple names",
+      "type": "String"
+    },
+    {
+      "id": "B7zU3jXFl",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "gzGDxWtrc",
+      "title": "Monogram",
+      "type": "String"
+    },
+    {
+      "id": "l6_Kluspv",
+      "title": "Closing line",
+      "type": "String"
+    },
+    {
+      "id": "Svoon3Hh_",
+      "title": "Closing hint",
+      "type": "String"
+    },
+    {
+      "id": "v_NVoRsKm",
+      "title": "Hero button",
+      "type": "String"
+    },
+    {
+      "id": "CRv4qusZM",
+      "title": "Hero button link",
+      "type": "String"
+    },
+    {
+      "id": "A0hp1KF5o",
+      "title": "Invitation",
+      "type": "String"
+    },
+    {
+      "id": "zJhds4Piy",
+      "title": "Date line",
+      "type": "String"
+    },
+    {
+      "id": "zCMLDwLGt",
+      "title": "Countdown to",
+      "type": "String"
+    },
+    {
+      "id": "y_LbEMpL0",
+      "title": "Card photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "Xr_sua2Pr",
+      "title": "Initial left",
+      "type": "String"
+    },
+    {
+      "id": "q_2yVEPEW",
+      "title": "Initial right",
+      "type": "String"
+    },
+    {
+      "id": "U1QNlG7Yo",
+      "title": "Countdown heading",
+      "type": "String"
+    },
+    {
+      "id": "YRtbHy7uA",
+      "title": "Countdown photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "dt2B67LJx",
+      "title": "Story title",
+      "type": "String"
+    },
+    {
+      "id": "m7L8OTb4C",
+      "title": "Story intro",
+      "type": "String"
+    },
+    {
+      "id": "aSdT9_PkS",
+      "title": "Schedule title",
+      "type": "String"
+    },
+    {
+      "id": "Llr4gOftO",
+      "title": "Venue photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "LN9y_0Rz7",
+      "title": "Venue name",
+      "type": "String"
+    },
+    {
+      "id": "kp5tVRGU3",
+      "title": "Venue address",
+      "type": "String"
+    },
+    {
+      "id": "zczOKFuFf",
+      "title": "Ceremony",
+      "type": "String"
+    },
+    {
+      "id": "UQ6ZYnhLd",
+      "title": "Reception",
+      "type": "String"
+    },
+    {
+      "id": "v24pRg4is",
+      "title": "Directions button",
+      "type": "String"
+    },
+    {
+      "id": "kVOx7yP5F",
+      "title": "Directions link",
+      "type": "Link"
+    },
+    {
+      "id": "wrIO0ifos",
+      "title": "Guest info title",
+      "type": "String"
+    },
+    {
+      "id": "xccmFgwSa",
+      "title": "Nearby title",
+      "type": "String"
+    },
+    {
+      "id": "bzWraUIY4",
+      "title": "RSVP photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "pWMu6vH4X",
+      "title": "RSVP title",
+      "type": "String"
+    },
+    {
+      "id": "x0VhN5txE",
+      "title": "Gifts title",
+      "type": "String"
+    },
+    {
+      "id": "NnJC050sY",
+      "title": "Gifts text",
+      "type": "String"
+    },
+    {
+      "id": "mz1cwEz0Z",
+      "title": "Registry button",
+      "type": "String"
+    },
+    {
+      "id": "mtqBhcP5E",
+      "title": "Registry link",
+      "type": "Link"
+    },
+    {
+      "id": "FnpNwAfgd",
+      "title": "FAQ title",
+      "type": "String"
+    },
+    {
+      "id": "maCbf1qp3",
+      "title": "Sign-off photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "A3m6H5iPe",
+      "title": "Sign-off title",
+      "type": "String"
+    },
+    {
+      "id": "jdfSCfv_q",
+      "title": "Sign-off button",
+      "type": "String"
+    },
+    {
+      "id": "gMiRDVLwR",
+      "title": "Footer line",
+      "type": "String"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    },
+    {
+      "id": "dW4fAvINE",
+      "title": "dW4fAvINE",
+      "type": ""
+    },
+    {
+      "id": "mBmqxa4zN",
+      "title": "mBmqxa4zN",
+      "type": ""
+    },
+    {
+      "id": "CklogDk0w",
+      "title": "CklogDk0w",
+      "type": ""
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "g6sjzRi42",
+      "Couple names": "Mira & Theo",
+      "Slug": "mira-and-theo",
+      "Monogram": "M&T",
+      "Closing line": "With love, Mira & Theo",
+      "Closing hint": "the details are just below ↓",
+      "Hero button": "RSVP",
+      "Hero button link": "#rsvp",
+      "Invitation": "Together with their families, Mira & Theo request the pleasure of your company at their wedding",
+      "Date line": "Saturday · 12 June 2027 · Villa Aurelia, Lake Como",
+      "Countdown to": "2027-06-12 16:00 +02:00",
+      "Card photo": {
+        "url": "https://framerusercontent.com/images/1wff6DALtRMdGUqok4WQ8oq0H5I.jpg?width=6000&height=4000",
+        "local": "assets/images/the-couple-close-together-5.jpg",
+        "alt": "The couple, close together"
+      },
+      "Initial left": "M",
+      "Initial right": "T",
+      "Countdown heading": "Forever starts in",
+      "Countdown photo": {
+        "url": "https://framerusercontent.com/images/b9mmYwpxKqMIeHYRFpadLOJ36fo.jpg?width=6016&height=4016",
+        "local": "assets/images/the-couple-walking-hand-in-hand-5.jpg",
+        "alt": "The couple walking hand in hand"
+      },
+      "Story title": "How we got here",
+      "Story intro": "Seven years, three cities and one very stubborn book.",
+      "Schedule title": "How the day unfolds",
+      "Venue photo": {
+        "url": "https://framerusercontent.com/images/ckRPAFAQzZRJ3f6NBXTtOCvQJo.jpg?width=1600&height=1063",
+        "local": "assets/images/villa-aurelia-1.jpg",
+        "alt": "Villa Aurelia"
+      },
+      "Venue name": "Villa Aurelia",
+      "Venue address": "Via Aurelia 14 · Bellagio · Lake Como, Italy",
+      "Ceremony": "Ceremony · 4:00 pm · the olive garden",
+      "Reception": "Reception · 6:30 pm · the lake terrace",
+      "Directions button": "Get directions ↗",
+      "Directions link": "https://maps.google.com/?q=Bellagio,+Lake+Como",
+      "Guest info title": "Everything you need to know",
+      "Nearby title": "While you’re here",
+      "RSVP photo": {
+        "url": "https://framerusercontent.com/images/m3mY5ND6DsT6Dnxw4frfGldvsdY.jpg?width=1600&height=1067",
+        "local": "assets/images/a-long-table-set-with-flowers-and-candles-1.jpg",
+        "alt": "A long table set with flowers and candles"
+      },
+      "RSVP title": "Will you join us?",
+      "Gifts title": "Your presence is the gift",
+      "Gifts text": "Truly. If you’d still like to give something, we’re saving for a slow summer of travel together.",
+      "Registry button": "View our registry ↗",
+      "Registry link": "https://example.com/registry",
+      "FAQ title": "Good to know",
+      "Sign-off photo": {
+        "url": "https://framerusercontent.com/images/65NaHs64mwGDrZKdxr2tI3yymoc.jpg?width=1600&height=1067",
+        "local": "assets/images/mira-theo-1.jpg",
+        "alt": "Mira & Theo"
+      },
+      "Sign-off title": "Can’t wait to celebrate with you",
+      "Sign-off button": "Send your RSVP",
+      "Footer line": "Mira & Theo · 12 June 2027 · Lake Como",
+      "Created": "2026-11-26T21:37:28.298Z",
+      "Updated": "2026-11-27T16:07:32.204Z",
+      "dW4fAvINE": [
+        {
+          "E7852oVuX": "Where it began",
+          "o2_TWZvrk": "Lisbon, a rainy Tuesday in 2019. Two strangers reached for the last copy of the same book. We've been sharing it, and everything else, ever since.",
+          "id": "fSi4Q5v9m"
+        },
+        {
+          "E7852oVuX": "Rooted",
+          "o2_TWZvrk": "Everything good in us grew from the people who raised us and the friends who stayed. We couldn't imagine doing this without you.",
+          "id": "ddD5S59bY"
+        },
+        {
+          "E7852oVuX": "In full bloom",
+          "o2_TWZvrk": "On Saturday, 12 June 2027, we're getting married among the olive trees of Villa Aurelia, on the shore of Lake Como.",
+          "id": "DGHceTlcy"
+        },
+        {
+          "E7852oVuX": "The day itself",
+          "o2_TWZvrk": "A garden ceremony at four, then dinner on the terrace, toasts that run a little long, and dancing under the lights until late.",
+          "id": "ejfOVMwde"
+        },
+        {
+          "E7852oVuX": "Come a little closer",
+          "o2_TWZvrk": "Every flower keeps something precious at its heart. Ours is a promise.",
+          "id": "hZZPm9SsV"
+        },
+        {
+          "E7852oVuX": "Two rings, one promise",
+          "o2_TWZvrk": "We'd be so happy to have you with us. The details are just below. Please reply by 1 May.",
+          "id": "suoTqYoaR"
+        }
+      ],
+      "mBmqxa4zN": [
+        {
+          "MbwjxwztH": "Since 2019",
+          "YR6FYGmzq": "seven years together",
+          "id": "qqFDuvmHg"
+        },
+        {
+          "MbwjxwztH": "Lisbon",
+          "YR6FYGmzq": "where we met",
+          "id": "EvageN36z"
+        },
+        {
+          "MbwjxwztH": "The question",
+          "YR6FYGmzq": "sintra · at sunset",
+          "id": "uKLirVqCN"
+        },
+        {
+          "MbwjxwztH": "Rooted",
+          "YR6FYGmzq": "our families & friends",
+          "id": "LVDC3IfrA"
+        },
+        {
+          "MbwjxwztH": "Ceremony",
+          "YR6FYGmzq": "4 pm · the olive garden",
+          "id": "X1MISsXju"
+        },
+        {
+          "MbwjxwztH": "Celebration",
+          "YR6FYGmzq": "6:30 pm · the lake terrace",
+          "id": "K0BSGBCek"
+        },
+        {
+          "MbwjxwztH": "Dress code",
+          "YR6FYGmzq": "garden formal",
+          "id": "UIBpvIaL6"
+        },
+        {
+          "MbwjxwztH": "12 · 06 · 2027",
+          "YR6FYGmzq": "the date",
+          "id": "eL_NyZhRW"
+        },
+        {
+          "MbwjxwztH": "Reply by",
+          "YR6FYGmzq": "1 may 2027",
+          "id": "ZN2mNa5az"
+        }
+      ],
+      "CklogDk0w": [
+        {
+          "g12eOwGDL": "Mira's ring",
+          "Gz0DKJymK": "the promise",
+          "id": "fOKI0nZoN"
+        },
+        {
+          "g12eOwGDL": "Theo's ring",
+          "Gz0DKJymK": "the band",
+          "id": "VMEpXLw6U"
+        },
+        {
+          "g12eOwGDL": "Yes",
+          "Gz0DKJymK": "always",
+          "id": "OEa6mXGdg"
+        }
+      ]
+    }
+  ]
+}

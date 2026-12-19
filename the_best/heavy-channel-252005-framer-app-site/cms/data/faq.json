@@ -1,0 +1,101 @@
+{
+  "collection": "FAQ",
+  "exportedAt": "2026-12-18T09:52:38.407Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "DRGIhQH7o",
+      "title": "Question",
+      "type": "String"
+    },
+    {
+      "id": "QirHLpf7O",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "xSH4soCuX",
+      "title": "Answer",
+      "type": "String"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "YE8f5WkSz",
+      "Question": "When should I RSVP?",
+      "Slug": "when-should-i-rsvp",
+      "Answer": "By 1 May 2027, please, so we can finalise seating and numbers with the villa.",
+      "Created": "2026-11-26T21:37:30.863Z",
+      "Updated": "2026-11-26T21:37:30.863Z"
+    },
+    {
+      "_page": null,
+      "ID": "zhPH9m6El",
+      "Question": "Can I bring a plus-one?",
+      "Slug": "can-i-bring-a-plus-one",
+      "Answer": "Your invitation names everyone we've saved a seat for. If something's unclear, just ask us.",
+      "Created": "2026-11-26T21:37:30.863Z",
+      "Updated": "2026-11-26T21:37:30.864Z"
+    },
+    {
+      "_page": null,
+      "ID": "UCVhnitCj",
+      "Question": "Are children welcome?",
+      "Slug": "are-children-welcome",
+      "Answer": "We love your little ones, but the evening will be adults only.",
+      "Created": "2026-11-26T21:37:30.864Z",
+      "Updated": "2026-11-26T21:37:30.864Z"
+    },
+    {
+      "_page": null,
+      "ID": "hs6IFQxe1",
+      "Question": "What should I wear?",
+      "Slug": "what-should-i-wear",
+      "Answer": "Garden formal: suits or separates, midi or long dresses in soft summer colours, and shoes that can handle grass.",
+      "Created": "2026-11-26T21:37:30.864Z",
+      "Updated": "2026-11-26T21:37:30.864Z"
+    },
+    {
+      "_page": null,
+      "ID": "gQQ9CN_vC",
+      "Question": "What if it rains?",
+      "Slug": "what-if-it-rains",
+      "Answer": "The terrace is covered and the villa has a glasshouse. We're celebrating either way.",
+      "Created": "2026-11-26T21:37:30.864Z",
+      "Updated": "2026-11-26T21:37:30.864Z"
+    },
+    {
+      "_page": null,
+      "ID": "gUJantJus",
+      "Question": "Can we take photos?",
+      "Slug": "can-we-take-photos",
+      "Answer": "The ceremony is unplugged, so phones away for those twenty minutes, please. At the party, snap away.",
+      "Created": "2026-11-26T21:37:30.864Z",
+      "Updated": "2026-11-26T21:37:30.864Z"
+    },
+    {
+      "_page": null,
+      "ID": "FqqzFx6Mb",
+      "Question": "Is there parking?",
+      "Slug": "is-there-parking",
+      "Answer": "Free parking at the villa's upper gate. Follow the lanterns down to the garden.",
+      "Created": "2026-11-26T21:37:30.864Z",
+      "Updated": "2026-11-26T21:37:30.865Z"
+    }
+  ]
+}

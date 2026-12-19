@@ -1,0 +1,108 @@
+{
+  "collection": "Our story",
+  "exportedAt": "2026-12-18T09:52:38.408Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "YPQCq3CCu",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "PNDVYEfk_",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "yi2YsYnWE",
+      "title": "Year",
+      "type": "String"
+    },
+    {
+      "id": "E0UdeTggA",
+      "title": "Story",
+      "type": "String"
+    },
+    {
+      "id": "mUPAdTf9C",
+      "title": "Photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "EbbEjKsMl",
+      "Title": "The bookshop",
+      "Slug": "the-bookshop",
+      "Year": "2019",
+      "Story": "Lisbon, a rainy Tuesday. One copy of a book we both wanted, and two people who refused to let go of it. We split it, then coffee, then everything.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/CD9KSM8cgHIQ0g4PSq5IDN94DM.jpg?width=1200&height=900",
+        "local": "assets/images/the-bookshop-lisbon-2019-3.jpg",
+        "alt": "The bookshop, Lisbon, 2019"
+      },
+      "Created": "2026-11-26T21:37:28.615Z",
+      "Updated": "2026-11-26T21:37:28.615Z"
+    },
+    {
+      "_page": null,
+      "ID": "yg3UgnJhh",
+      "Title": "First home",
+      "Slug": "first-home",
+      "Year": "2021",
+      "Story": "A tiny flat above a bakery in Alfama, a balcony full of basil, and far too many plants for two people who travel this much.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/wqTWiybqBTPQO3bNM9ledSZO2mg.jpg?width=1200&height=800",
+        "local": "assets/images/first-home-alfama-2021-3.jpg",
+        "alt": "First home, Alfama, 2021"
+      },
+      "Created": "2026-11-26T21:37:28.616Z",
+      "Updated": "2026-11-26T21:37:28.616Z"
+    },
+    {
+      "_page": null,
+      "ID": "OUW2wi0Kl",
+      "Title": "The question",
+      "Slug": "the-question",
+      "Year": "2025",
+      "Story": "Sintra, at sunset. Theo forgot every word he had rehearsed. Mira said yes before he finished the sentence.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/M6R4YDn4ay7ysUe8bz7znMYIpE.jpg?width=4896&height=3264",
+        "local": "assets/images/the-question-sintra-2025-5.jpg",
+        "alt": "The question, Sintra, 2025"
+      },
+      "Created": "2026-11-26T21:37:28.616Z",
+      "Updated": "2026-11-27T16:11:30.343Z"
+    },
+    {
+      "_page": null,
+      "ID": "SGWEb0yQk",
+      "Title": "Lake Como",
+      "Slug": "lake-como",
+      "Year": "2027",
+      "Story": "And now the best part: a garden by the water, long tables under the olive trees, and everyone we love in one place.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/08ePusXRW7ASdv8BNYevJ57qhw.jpg?width=1200&height=800",
+        "local": "assets/images/lake-como-lake-como-2027-3.jpg",
+        "alt": "Lake Como, Lake Como, 2027"
+      },
+      "Created": "2026-11-26T21:37:28.617Z",
+      "Updated": "2026-11-26T21:37:28.617Z"
+    }
+  ]
+}

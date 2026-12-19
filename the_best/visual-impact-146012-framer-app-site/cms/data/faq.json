@@ -1,0 +1,103 @@
+{
+  "collection": "FAQ",
+  "exportedAt": "2026-12-18T09:19:28.837Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "xqHJs4AqK",
+      "title": "Question",
+      "type": "String"
+    },
+    {
+      "id": "gesIuaJZc",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "zdiaPejPm",
+      "title": "Answer",
+      "type": "String"
+    },
+    {
+      "id": "YB8rDpSNk",
+      "title": "Order",
+      "type": "Number"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "d_3Zo4HLR",
+      "Question": "How far in advance should we book?",
+      "Slug": "booking-timeline",
+      "Answer": "Many couples enquire 6–12 months ahead, especially for popular dates. If your celebration is sooner, reach out. Availability can change.",
+      "Order": 1,
+      "Created": "2026-10-29T15:36:20.567Z",
+      "Updated": "2026-10-29T15:36:20.567Z"
+    },
+    {
+      "_page": null,
+      "ID": "gg0mkO1xy",
+      "Question": "Do you travel for weddings?",
+      "Slug": "travel",
+      "Answer": "Yes. Planquira is based in Paris and available for celebrations across Europe and worldwide. Travel arrangements are discussed clearly in your proposal.",
+      "Order": 2,
+      "Created": "2026-10-29T15:36:20.568Z",
+      "Updated": "2026-10-29T15:36:20.568Z"
+    },
+    {
+      "_page": null,
+      "ID": "iEs6csuaz",
+      "Question": "How many photographs will we receive?",
+      "Slug": "number-of-photographs",
+      "Answer": "The final number depends on the length and flow of your celebration. I focus on delivering a considered, complete story rather than a fixed number of near-duplicate images.",
+      "Order": 3,
+      "Created": "2026-10-29T15:36:20.569Z",
+      "Updated": "2026-10-29T15:36:20.569Z"
+    },
+    {
+      "_page": null,
+      "ID": "A9VnvnORW",
+      "Question": "When will our gallery be ready?",
+      "Slug": "gallery-delivery",
+      "Answer": "A typical gallery is delivered within 6–8 weeks. Your contract will confirm the delivery timeframe for your booking.",
+      "Order": 4,
+      "Created": "2026-10-29T15:36:20.569Z",
+      "Updated": "2026-10-29T15:36:20.569Z"
+    },
+    {
+      "_page": null,
+      "ID": "XnGpKYvAQ",
+      "Question": "Do you help with posing?",
+      "Slug": "posing",
+      "Answer": "Absolutely. I’ll offer gentle guidance when useful, while leaving room for genuine interaction and natural moments.",
+      "Order": 5,
+      "Created": "2026-10-29T15:36:20.569Z",
+      "Updated": "2026-10-29T15:36:20.569Z"
+    },
+    {
+      "_page": null,
+      "ID": "Z7CjJ7t2d",
+      "Question": "Can we order prints or an album?",
+      "Slug": "prints-albums",
+      "Answer": "Yes. Fine-art prints and custom-designed albums can be added to your collection.",
+      "Order": 6,
+      "Created": "2026-10-29T15:36:20.570Z",
+      "Updated": "2026-10-29T15:36:20.570Z"
+    }
+  ]
+}

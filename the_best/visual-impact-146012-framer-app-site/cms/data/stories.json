@@ -1,0 +1,417 @@
+{
+  "collection": "Stories",
+  "exportedAt": "2026-12-18T09:19:28.837Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "kQe64zvs0",
+      "title": "Couple",
+      "type": "String"
+    },
+    {
+      "id": "pLS0Xs4wl",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "fnnNS_ibN",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "MmSGHu34w",
+      "title": "Headline",
+      "type": "String"
+    },
+    {
+      "id": "nugY02qTh",
+      "title": "Wedding Date",
+      "type": "Date"
+    },
+    {
+      "id": "ws4UJuLdN",
+      "title": "Location",
+      "type": "String"
+    },
+    {
+      "id": "RmZBBZRCH",
+      "title": "Wedding Type",
+      "type": "Enum"
+    },
+    {
+      "id": "w9C6TpK0r",
+      "title": "Short Summary",
+      "type": "String"
+    },
+    {
+      "id": "bqhV3A83s",
+      "title": "Intro",
+      "type": "String"
+    },
+    {
+      "id": "l_tc9q8JJ",
+      "title": "Cover Image",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "QYJihc5mu",
+      "title": "Story",
+      "type": "RichText"
+    },
+    {
+      "id": "LFqeFOdNv",
+      "title": "Setting",
+      "type": "String"
+    },
+    {
+      "id": "D41cpWcd4",
+      "title": "Style",
+      "type": "String"
+    },
+    {
+      "id": "FDv9AjcE4",
+      "title": "Vendor Credits",
+      "type": "String"
+    },
+    {
+      "id": "GVLOwvvRE",
+      "title": "Featured",
+      "type": "Boolean"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    },
+    {
+      "id": "a_kfwpoPS",
+      "title": "a_kfwpoPS",
+      "type": ""
+    }
+  ],
+  "items": [
+    {
+      "_page": "/work/amelia-theo",
+      "ID": "pYO54qyne",
+      "Couple": "Amelia & Theo",
+      "Slug": "amelia-theo",
+      "Title": "A Summer Evening in Provence",
+      "Headline": "An Evening Under the Olive Trees",
+      "Wedding Date": "2026-08-22T00:00:00.000Z",
+      "Location": "Provence, France",
+      "Wedding Type": "TLDn7Me_Q",
+      "Short Summary": "Olive trees, long-table dinners, and a celebration that unfolded slowly beneath the late-summer sky.",
+      "Intro": "Amelia and Theo imagined a day that felt more like a long dinner with their favourite people than a formal production. In the warm hills of Provence, their celebration unfolded slowly: vows beneath the trees, a table filled with seasonal food, and a dance floor that stayed busy long after sunset.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/mnMV3KETfj44RrtOC7smVh9TNtk.jpg?width=1600&height=2400",
+        "local": "assets/images/amelia-theo-a-summer-evening-in-provence-3.jpg",
+        "alt": "Amelia & Theo, A Summer Evening in Provence"
+      },
+      "Story": "<p>The morning began with open windows, coffee shared between rooms, and the gentle buzz of friends arriving. Nothing felt rushed. Amelia got ready surrounded by the people who know her best, while Theo took a quiet moment outside before the ceremony.</p><p>Their vows were simple and deeply personal. There were tears, a few unexpected laughs, and a pause after the final words when everyone seemed to take one collective breath. We left the formal portraits short and unhurried, making space for the couple to return to their guests.</p><p>As evening arrived, the long table glowed beneath strings of warm light. Glasses were raised, stories were retold, and the speeches moved effortlessly between laughter and happy tears. By the time the music began, the day had become exactly what they hoped for: generous, intimate, and entirely their own.</p>",
+      "Setting": "Private countryside estate",
+      "Style": "Intimate destination wedding",
+      "Vendor Credits": "Photography: Planquira Studio",
+      "Featured": true,
+      "Created": "2026-10-29T15:36:19.587Z",
+      "Updated": "2026-10-29T15:36:19.587Z",
+      "a_kfwpoPS": [
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/N4NMzJCecAZBaWiukHnYrqba84.jpg?width=1600&height=1200",
+            "local": "assets/images/gallery-image-6-1.jpg",
+            "alt": ""
+          },
+          "id": "M4Vwlr8xS"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/O1bAs5HcxXCSreq8bQadJ0Cyvo.jpg?width=1600&height=2400",
+            "local": "assets/images/gallery-image-12-1.jpg",
+            "alt": ""
+          },
+          "id": "ru_LpQqTL"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/3d57Wk74Ds51rm2mYa7l2byrU.jpg?width=1600&height=2400",
+            "local": "assets/images/image-7-1.jpg",
+            "alt": ""
+          },
+          "id": "gpUppFEZu"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/mNKXuUSAYCyS3nPnhkTHH6pjEw.jpg?width=1600&height=1067",
+            "local": "assets/images/gallery-image-15.jpg",
+            "alt": ""
+          },
+          "id": "F15yyDnhS"
+        }
+      ]
+    },
+    {
+      "_page": "/work/nora-elias",
+      "ID": "P0JFNPmk_",
+      "Couple": "Nora & Elias",
+      "Slug": "nora-elias",
+      "Title": "An Intimate City Wedding",
+      "Headline": "A City Hall Kind of Romance",
+      "Wedding Date": "2026-04-18T00:00:00.000Z",
+      "Location": "Paris, France",
+      "Wedding Type": "wJM6b2IAy",
+      "Short Summary": "An intimate ceremony, winding city streets, and portraits made between the plans.",
+      "Intro": "Nora and Elias wanted their wedding to feel like the city where they fell in love: a little spontaneous, quietly elegant, and full of good company. With twelve guests and no fixed schedule after the ceremony, the day had room to wander.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/gRb1OVYaZ3WrA5GWgUVOAE6lLtg.jpg?width=1600&height=1067",
+        "local": "assets/images/nora-elias-an-intimate-city-wedding-3.jpg",
+        "alt": "Nora & Elias, An Intimate City Wedding"
+      },
+      "Story": "<p>They met their families on the steps of the town hall just before eleven. The ceremony itself lasted twenty minutes, and most of it was spent holding hands and trying not to laugh at Elias’s nervous grin.</p><p>Afterwards we walked. Through the Marais, past a bakery where the owner handed them two warm croissants, across a bridge where Nora finally kicked off her heels. The portraits happened along the way, never staged for long, always close to whatever was happening next.</p><p>The evening ended at a small bistro they had booked out for the night. Plates were passed across the table, an uncle gave a speech that nobody had planned, and the last guests left well after midnight. It was a big day kept beautifully small.</p>",
+      "Setting": "Town hall ceremony and the streets of the Marais",
+      "Style": "Intimate city wedding",
+      "Vendor Credits": "Photography: Planquira Studio",
+      "Featured": true,
+      "Created": "2026-10-29T15:36:19.594Z",
+      "Updated": "2026-10-29T15:36:19.594Z",
+      "a_kfwpoPS": [
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/pytebOdfue7g4fSm0XgWQt006cM.jpg?width=1600&height=1067",
+            "local": "assets/images/couple-running-through-a-paris-street.jpg",
+            "alt": ""
+          },
+          "id": "SkubCnYV_"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/ZzFRHZF6r0Pvd77Fcw3UNzf4.jpg?width=1600&height=1067",
+            "local": "assets/images/gallery-image-12-4.jpg",
+            "alt": ""
+          },
+          "id": "fEl5Gu2FV"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/ySX9hBBouUMsLjWfKIdyRkRfn4.jpg?width=1600&height=1068",
+            "local": "assets/images/gallery-image-9-3.jpg",
+            "alt": ""
+          },
+          "id": "Poo_CXw9D"
+        }
+      ]
+    },
+    {
+      "_page": "/work/sofia-luca",
+      "ID": "VTgXJNQwC",
+      "Couple": "Sofia & Luca",
+      "Slug": "sofia-luca",
+      "Title": "Along the Coast",
+      "Headline": "Salt Air & Soft Light",
+      "Wedding Date": "2026-06-13T00:00:00.000Z",
+      "Location": "Amalfi Coast, Italy",
+      "Wedding Type": "TLDn7Me_Q",
+      "Short Summary": "A coastal wedding filled with sea breeze, heartfelt toasts, and dancing under the stars.",
+      "Intro": "Sofia and Luca brought sixty of their closest people to a terrace above the sea for a weekend of long lunches, late swims, and one very windy ceremony. They wanted it to feel like a holiday they would never forget.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/wCZbRwS0Tx7oH6qOxhgKcglYFT0.jpg?width=1600&height=2400",
+        "local": "assets/images/sofia-luca-along-the-coast-3.jpg",
+        "alt": "Sofia & Luca, Along the Coast"
+      },
+      "Story": "<p>The day started with the sound of boats in the harbour and a breakfast that stretched well into the morning. Sofia’s sisters helped her into her dress while the wind tugged at the curtains.</p><p>The ceremony took place at the edge of the terrace, with the sea behind them and veils lifting in the breeze. Luca read vows he had rewritten three times, and his voice broke at exactly the right moment.</p><p>As the light softened, we slipped away for ten minutes on the rocks below. Then it was back to the party: toasts in two languages, lemon cake, and a dance floor that only emptied when the stars were fully out.</p>",
+      "Setting": "Clifftop terrace above the sea",
+      "Style": "Coastal destination wedding",
+      "Vendor Credits": "Photography: Planquira Studio",
+      "Featured": true,
+      "Created": "2026-10-29T15:36:19.597Z",
+      "Updated": "2026-10-29T15:36:19.597Z",
+      "a_kfwpoPS": [
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/6foBsMMq4nsm7R8ge1IMF0UTM.jpg?width=1600&height=1067",
+            "local": "assets/images/destination-weddings-elopements-3.jpg",
+            "alt": ""
+          },
+          "id": "dKqPruDDy"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/Rf9CpwAWt57bx15dKQHUs31aJyc.jpg?width=1600&height=2240",
+            "local": "assets/images/gallery-image-12-2.jpg",
+            "alt": ""
+          },
+          "id": "PNUEJLm5T"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/by3Dnb3jf9YtpA5BofykvP2nxU.jpg?width=1600&height=1199",
+            "local": "assets/images/gallery-image-9-1.jpg",
+            "alt": ""
+          },
+          "id": "OleESXJLj"
+        }
+      ]
+    },
+    {
+      "_page": "/work/mila-james",
+      "ID": "g5n3qEHMJ",
+      "Couple": "Mila & James",
+      "Slug": "mila-james",
+      "Title": "A Garden Celebration",
+      "Headline": "A Garden Full of Friends",
+      "Wedding Date": "2026-05-23T00:00:00.000Z",
+      "Location": "Cotswolds, England",
+      "Wedding Type": "wJM6b2IAy",
+      "Short Summary": "A relaxed garden gathering where the smallest gestures became the most treasured memories.",
+      "Intro": "Mila and James married in the garden where James grew up, surrounded by roses his mother planted decades ago. The guest list was full of old friends, and the whole day felt like a reunion with a wedding in the middle.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/8FrGQJrNfokSIF6j9MQFhnw3sAc.jpg?width=1600&height=2400",
+        "local": "assets/images/mila-james-a-garden-celebration-3.jpg",
+        "alt": "Mila & James, A Garden Celebration"
+      },
+      "Story": "<p>Friends arrived early to help hang lanterns and arrange flowers in jam jars. Nobody was in a hurry, and the morning had the easy rhythm of a long weekend.</p><p>The ceremony was led by their oldest friend under a simple arch of greenery. Children ran between the chairs, a dog barked during the vows, and nobody minded at all.</p><p>In the afternoon, guests spread out across the lawn with drinks in hand. Some of my favourite photographs from the day are the small ones: a hand on a shoulder, a shared joke at the edge of the frame, two grandparents dancing slowly by the flower beds.</p>",
+      "Setting": "Family garden in the countryside",
+      "Style": "Relaxed garden wedding",
+      "Vendor Credits": "Photography: Planquira Studio",
+      "Featured": true,
+      "Created": "2026-10-29T15:36:19.598Z",
+      "Updated": "2026-10-29T15:36:19.598Z",
+      "a_kfwpoPS": [
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/VxUrIAi8iACpnt9gefwR1kIYoss.jpg?width=1600&height=2845",
+            "local": "assets/images/gallery-image-6-2.jpg",
+            "alt": ""
+          },
+          "id": "ndIvqJrX7"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/CIFSiWfcIV1BxLY1CeFMY4DzH8.jpg?width=1600&height=1067",
+            "local": "assets/images/gallery-image-12-3.jpg",
+            "alt": ""
+          },
+          "id": "kOA0lkQvt"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/Z4hApci0z4CO8Ad5j7tMNHOdXGQ.jpg?width=1600&height=1067",
+            "local": "assets/images/gallery-image-9-2.jpg",
+            "alt": ""
+          },
+          "id": "BlJbrvjv0"
+        }
+      ]
+    },
+    {
+      "_page": "/work/eva-daniel",
+      "ID": "FpGy9AWz9",
+      "Couple": "Eva & Daniel",
+      "Slug": "eva-daniel",
+      "Title": "Two Vows in the Mountains",
+      "Headline": "Two Vows in the Mountains",
+      "Wedding Date": "2025-09-27T00:00:00.000Z",
+      "Location": "Dolomites, Italy",
+      "Wedding Type": "mAmdP2cuG",
+      "Short Summary": "A private elopement surrounded by open skies, quiet trails, and a landscape that needed no decoration.",
+      "Intro": "Eva and Daniel decided early on that their wedding would be for the two of them. They chose an alpine lake, a sunrise start, and a full day of walking, talking, and simply being together.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/lBEc1YpHlJ809lghyQvkEPqCS0.jpg?width=1600&height=1067",
+        "local": "assets/images/eva-daniel-two-vows-in-the-mountains-1.jpg",
+        "alt": "Eva & Daniel, Two Vows in the Mountains"
+      },
+      "Story": "<p>We met in the dark at the trailhead, headlamps on and coffee in hand. By the time we reached the water, the first light was turning the peaks pink.</p><p>They read their vows from folded notes, voices quiet against the wind. Afterwards they sat on the rocks for a long time without saying much, which turned out to be one of the most moving moments of the day.</p><p>The rest of the day was unhurried: a picnic by the lake, a nap in the grass, and a slow walk back down as the clouds rolled in. It was a wedding with no audience, and it felt complete.</p>",
+      "Setting": "Alpine lake at sunrise",
+      "Style": "Mountain elopement",
+      "Vendor Credits": "Photography: Planquira Studio",
+      "Featured": false,
+      "Created": "2026-10-29T15:36:19.600Z",
+      "Updated": "2026-10-29T15:36:19.600Z",
+      "a_kfwpoPS": [
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/z3YFucZyHFeiyZOwrYzDvtHbNek.jpg?width=1600&height=1067",
+            "local": null,
+            "alt": ""
+          },
+          "id": "WxKVEdMrZ"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/do490ggnW910RpTwPI4PjfOP8WY.jpg?width=1600&height=2240",
+            "local": "assets/images/planning-a-destination-wedding-without-losing-the--1.jpg",
+            "alt": ""
+          },
+          "id": "SS8tDExOe"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/saEd6BcAx7eupDYPQ7RJNRea28I.jpg?width=1600&height=2397",
+            "local": null,
+            "alt": ""
+          },
+          "id": "J351jJD9b"
+        }
+      ]
+    },
+    {
+      "_page": "/work/camille-noah",
+      "ID": "k_E2332qL",
+      "Couple": "Camille & Noah",
+      "Slug": "camille-noah",
+      "Title": "Dinner Until Midnight",
+      "Headline": "Dinner Until Midnight",
+      "Wedding Date": "2025-11-15T00:00:00.000Z",
+      "Location": "Lyon, France",
+      "Wedding Type": "wJM6b2IAy",
+      "Short Summary": "A modern celebration built around exceptional food, candlelight, and the people who know them best.",
+      "Intro": "Camille and Noah are happiest around a table, so they built their wedding around one. A late-autumn evening, a riverside dining room, seven courses, and more candles than anyone could count.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/T2p5q6wd3lkSEc6utVVuRitzMU.jpg?width=1600&height=1068",
+        "local": "assets/images/camille-noah-dinner-until-midnight-1.jpg",
+        "alt": "Camille & Noah, Dinner Until Midnight"
+      },
+      "Story": "<p>The ceremony was short and full of warmth, held in the courtyard just as the light began to fade. Camille’s father walked her in to a song her grandmother used to sing.</p><p>Inside, the long table glowed. Each course came with a toast, and between them guests moved seats, swapped stories, and leaned in to hear the speeches.</p><p>When the last plates were cleared, the tables were pushed aside and the music took over. The final photograph of the night shows Camille and Noah in the middle of the floor at ten to midnight, completely lost in the moment.</p>",
+      "Setting": "Restored riverside dining room",
+      "Style": "Modern dinner celebration",
+      "Vendor Credits": "Photography: Planquira Studio",
+      "Featured": false,
+      "Created": "2026-10-29T15:36:19.601Z",
+      "Updated": "2026-10-29T15:36:19.601Z",
+      "a_kfwpoPS": [
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/VrkEGAUXJTy3SjjyEpus0L620.jpg?width=1600&height=2843",
+            "local": null,
+            "alt": ""
+          },
+          "id": "NclP3mMTG"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/4O3TsShTwJBDRu3VDxTtKtVK7Po.jpg?width=1600&height=1065",
+            "local": null,
+            "alt": ""
+          },
+          "id": "ugaBPSHcC"
+        },
+        {
+          "tSn0O9hhz": {
+            "url": "https://framerusercontent.com/images/2THrbnVIsto1mJJXIoy4OqpyElU.jpg?width=1600&height=2845",
+            "local": null,
+            "alt": ""
+          },
+          "id": "qwg7zZ6sp"
+        }
+      ]
+    }
+  ]
+}

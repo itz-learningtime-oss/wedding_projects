@@ -1,0 +1,168 @@
+{
+  "collection": "Gallery",
+  "exportedAt": "2026-12-18T09:52:38.409Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "GkPQxst98",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "XTCcFkVtn",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "t_0nMlUzG",
+      "title": "Photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "lJpYoBx4D",
+      "Title": "Hand in hand",
+      "Slug": "hand-in-hand",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/euixQFhrqAqBugS1a7WQWjgNN0.jpg?width=640&height=665",
+        "local": "assets/images/man-in-black-suit-and-woman-in-white-wedding-dress.jpg",
+        "alt": "man in black suit and woman in white wedding dress walking on sidewalk during daytime"
+      },
+      "Created": "2026-11-26T21:47:24.666Z",
+      "Updated": "2026-11-26T21:47:24.668Z"
+    },
+    {
+      "_page": null,
+      "ID": "gpVFtXIq8",
+      "Title": "Laughing",
+      "Slug": "laughing",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/jsMcnDkmkGxVYZ3vO346yHYi22I.jpg?width=640&height=703",
+        "local": "assets/images/a-man-and-a-woman-standing-next-to-each-other-1.jpg",
+        "alt": "A man and a woman standing next to each other"
+      },
+      "Created": "2026-11-26T21:47:24.668Z",
+      "Updated": "2026-11-26T21:47:24.669Z"
+    },
+    {
+      "_page": null,
+      "ID": "P6bVY0RVe",
+      "Title": "The bookshop",
+      "Slug": "the-bookshop",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/CD9KSM8cgHIQ0g4PSq5IDN94DM.jpg?width=1200&height=900",
+        "local": "assets/images/the-bookshop-lisbon-2019-3.jpg",
+        "alt": "The bookshop, Lisbon, 2019"
+      },
+      "Created": "2026-11-26T21:47:24.669Z",
+      "Updated": "2026-11-26T21:47:24.670Z"
+    },
+    {
+      "_page": null,
+      "ID": "UcTJTr14Y",
+      "Title": "Golden hour",
+      "Slug": "golden-hour",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/zy3XamsO5HW7tB2KtqY3oXtfsUs.jpg?width=640&height=629",
+        "local": "assets/images/a-man-and-a-woman-standing-next-to-each-other-3.jpg",
+        "alt": "a man and a woman standing next to each other"
+      },
+      "Created": "2026-11-26T21:47:24.670Z",
+      "Updated": "2026-11-26T21:47:24.670Z"
+    },
+    {
+      "_page": null,
+      "ID": "X3ZIzNhSz",
+      "Title": "The proposal",
+      "Slug": "the-proposal",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/bbH8f2qpkxfNw6L7v9UBIaL1aPo.jpg?width=640&height=609",
+        "local": "assets/images/person-standing-at-the-back-of-man-while-touching--2.jpg",
+        "alt": "person standing at the back of man while touching his chest"
+      },
+      "Created": "2026-11-26T21:47:24.670Z",
+      "Updated": "2026-11-26T21:47:24.671Z"
+    },
+    {
+      "_page": null,
+      "ID": "b3_CFnJ0m",
+      "Title": "Golden light",
+      "Slug": "golden-light",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/62IqS4w1IuJ8qwL8vITptaf8fxo.jpg?width=640&height=711",
+        "local": "assets/images/a-couple-smiling-at-each-other-in-golden-evening-l.jpg",
+        "alt": "A couple smiling at each other in golden evening light"
+      },
+      "Created": "2026-11-26T21:47:24.671Z",
+      "Updated": "2026-11-26T21:48:14.323Z"
+    },
+    {
+      "_page": null,
+      "ID": "f91xFUKtf",
+      "Title": "The question",
+      "Slug": "the-question",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/vDMMnX2HwzBlgB0TpEYMyGvI.jpg?width=1200&height=800",
+        "local": "assets/images/the-question-sintra-2025-8.jpg",
+        "alt": "The question, Sintra, 2025"
+      },
+      "Created": "2026-11-26T21:47:24.671Z",
+      "Updated": "2026-11-26T21:47:24.672Z"
+    },
+    {
+      "_page": null,
+      "ID": "g2gJXzR0F",
+      "Title": "Picnic",
+      "Slug": "picnic",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/vMmpgasJgojsOv4qA9QrOb6oc6M.jpg?width=640&height=640",
+        "local": "assets/images/a-couple-stretched-out-on-a-blanket-in-the-grass-2.jpg",
+        "alt": "A couple stretched out on a blanket in the grass"
+      },
+      "Created": "2026-11-26T21:47:24.672Z",
+      "Updated": "2026-11-26T21:48:12.831Z"
+    },
+    {
+      "_page": null,
+      "ID": "B7eWI94qE",
+      "Title": "Forehead kiss",
+      "Slug": "forehead-kiss",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/wNeJdmeaB85FafFAXCSokWAnZ6A.jpg?width=640&height=694",
+        "local": "assets/images/a-couple-shares-a-passionate-kiss.jpg",
+        "alt": "A couple shares a passionate kiss"
+      },
+      "Created": "2026-11-26T21:47:24.673Z",
+      "Updated": "2026-11-26T21:47:24.673Z"
+    },
+    {
+      "_page": null,
+      "ID": "lB_e7HZns",
+      "Title": "By the sea",
+      "Slug": "by-the-sea",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/FvdNqTVY9Dm7pCbzEqRGAjcSBA4.jpg?width=640&height=640",
+        "local": "assets/images/a-couple-holding-each-other-on-a-beach-2.jpg",
+        "alt": "A couple holding each other on a beach"
+      },
+      "Created": "2026-11-26T21:47:24.673Z",
+      "Updated": "2026-11-26T21:48:14.967Z"
+    }
+  ]
+}

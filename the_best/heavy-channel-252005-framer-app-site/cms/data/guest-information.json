@@ -1,0 +1,117 @@
+{
+  "collection": "Guest information",
+  "exportedAt": "2026-12-18T09:52:38.406Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "RPdWJOkAb",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "CZ6NXpfeF",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "FxnDsJ58v",
+      "title": "Heading",
+      "type": "String"
+    },
+    {
+      "id": "cfZNCsAQr",
+      "title": "Text",
+      "type": "String"
+    },
+    {
+      "id": "CaYMMLNvR",
+      "title": "Photo",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "g9NoRBpMT",
+      "title": "Photo caption",
+      "type": "String"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "yFo5EHwlo",
+      "Title": "Accommodation",
+      "Slug": "accommodation",
+      "Heading": "Where to stay",
+      "Text": "We’ve held a block of rooms at Hotel Belvedere in Bellagio, ten minutes from the villa. Mention BLOOM27 when you book for the wedding rate. Rooms are held until 1 April 2027.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/YOcZC8B779bQlMAVUOW6qSHxxio.jpg?width=900&height=1350",
+        "local": "assets/images/where-to-stay-hotel-belvedere-2.jpg",
+        "alt": "Where to stay, Hotel Belvedere"
+      },
+      "Photo caption": "Hotel Belvedere",
+      "Created": "2026-11-26T21:37:30.120Z",
+      "Updated": "2026-11-26T21:37:30.122Z"
+    },
+    {
+      "_page": null,
+      "ID": "Q3LIoKQ4c",
+      "Title": "Dress code",
+      "Slug": "dress-code",
+      "Heading": "What to wear",
+      "Text": "Garden formal: suits or separates, midi or long dresses, in soft summer colours. The ceremony is on grass and gravel, so leave the stilettos at home.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/l7MeHixwzOT9NXd6IhLOwGUNJLg.jpg?width=1600&height=2400",
+        "local": "assets/images/what-to-wear-garden-formal-3.jpg",
+        "alt": "What to wear, Garden formal"
+      },
+      "Photo caption": "Garden formal",
+      "Created": "2026-11-26T21:37:30.122Z",
+      "Updated": "2026-11-26T21:37:30.122Z"
+    },
+    {
+      "_page": null,
+      "ID": "MRtfJ3qBg",
+      "Title": "Food & drinks",
+      "Slug": "food-and-drinks",
+      "Heading": "Dinner & drinks",
+      "Text": "A seated dinner of Lombard classics, dessert, and drinks all evening, with or without alcohol. Vegetarian, vegan and allergy-friendly dishes are ready; just tell us in your RSVP.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/gOAKcdF4u0GKDoe812auakfgc74.jpg?width=900&height=1350",
+        "local": "assets/images/dinner-drinks-dinner-on-the-terrace-2.jpg",
+        "alt": "Dinner & drinks, Dinner on the terrace"
+      },
+      "Photo caption": "Dinner on the terrace",
+      "Created": "2026-11-26T21:37:30.122Z",
+      "Updated": "2026-11-26T21:37:30.123Z"
+    },
+    {
+      "_page": null,
+      "ID": "sAD530xb3",
+      "Title": "Transportation",
+      "Slug": "transportation",
+      "Heading": "Getting there",
+      "Text": "Fly into Milan Malpensa (MXP), about 70 minutes by car. On the day, shuttles leave Hotel Belvedere at 3:00 pm and return from 9:30 pm; the last one leaves the villa at 1:00 am.",
+      "Photo": {
+        "url": "https://framerusercontent.com/images/cM9vBVP0gmDZZ3pXBLWa65E8xko.jpg?width=900&height=1260",
+        "local": "assets/images/getting-there-malpensa-to-bellagio-2.jpg",
+        "alt": "Getting there, Malpensa to Bellagio"
+      },
+      "Photo caption": "Malpensa to Bellagio",
+      "Created": "2026-11-26T21:37:30.123Z",
+      "Updated": "2026-11-26T21:37:30.124Z"
+    }
+  ]
+}

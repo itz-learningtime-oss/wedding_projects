@@ -1,0 +1,6 @@
+{
+  "name": "AuraAlbum & Wedding Suite",
+  "description": "AI-powered digital & print photo album curation, wedding website builder, guest RSVP manager, and multi-channel campaign dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

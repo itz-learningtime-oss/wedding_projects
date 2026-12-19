@@ -1,0 +1,141 @@
+{
+  "collection": "Services",
+  "exportedAt": "2026-12-18T09:19:28.836Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "sBSBpbsgP",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "PYSuKos2N",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "NRYWEcKSi",
+      "title": "Number",
+      "type": "String"
+    },
+    {
+      "id": "aR63aO_7z",
+      "title": "Short Summary",
+      "type": "String"
+    },
+    {
+      "id": "o3tYUSLZO",
+      "title": "Description",
+      "type": "String"
+    },
+    {
+      "id": "F_UJx3OSb",
+      "title": "Includes",
+      "type": "RichText"
+    },
+    {
+      "id": "Z7OOTTs3c",
+      "title": "Investment",
+      "type": "String"
+    },
+    {
+      "id": "LABIfN7IM",
+      "title": "Home CTA Label",
+      "type": "String"
+    },
+    {
+      "id": "l_2jsUIqJ",
+      "title": "Page CTA Label",
+      "type": "String"
+    },
+    {
+      "id": "BfN0UIkkQ",
+      "title": "Image",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "eEsosCsS3",
+      "title": "Order",
+      "type": "Number"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "MUNsZiv7r",
+      "Title": "Signature Wedding Coverage",
+      "Slug": "signature-wedding-coverage",
+      "Number": "01",
+      "Short Summary": "From the anticipation of getting ready to the final song of the night, thoughtful coverage of the moments and people that matter most.",
+      "Description": "For couples who want the full story, from the nervous excitement of getting ready to the last moments of the celebration.",
+      "Includes": "<ul><li><p>Planning consultation and timeline guidance</p></li><li><p>Photography coverage tailored to your day</p></li><li><p>Carefully edited, high-resolution photographs</p></li><li><p>Private online gallery for viewing and sharing</p></li><li><p>Personal printing rights</p></li><li><p>Optional heirloom album</p></li></ul>",
+      "Investment": "Collections begin at $3,200",
+      "Home CTA Label": "Explore Coverage",
+      "Page CTA Label": "Wedding Enquiry",
+      "Image": {
+        "url": "https://framerusercontent.com/images/rPFh3Qhxyay4AL7FO2Eaxuk0E.jpg?width=1600&height=2400",
+        "local": "assets/images/signature-wedding-coverage-3.jpg",
+        "alt": "Signature Wedding Coverage"
+      },
+      "Order": 1,
+      "Created": "2026-10-29T15:36:20.494Z",
+      "Updated": "2026-11-17T13:21:26.918Z"
+    },
+    {
+      "_page": null,
+      "ID": "PKzF7T6zY",
+      "Title": "Destination Weddings & Elopements",
+      "Slug": "destination-weddings-elopements",
+      "Number": "02",
+      "Short Summary": "For celebrations that take you somewhere meaningful, whether it is a long weekend with everyone you love or a quiet exchange of vows for two.",
+      "Description": "For celebrations close to home or somewhere you have always dreamed of going. From a weekend with your favourite people to an intimate ceremony for two, travel is part of the story.",
+      "Includes": "<ul><li><p>Pre-event planning call</p></li><li><p>Location and light consultation</p></li><li><p>Coverage shaped around the itinerary</p></li><li><p>Edited digital gallery</p></li><li><p>Travel planning coordinated in advance</p></li></ul>",
+      "Investment": "Custom proposals based on location, dates, and coverage",
+      "Home CTA Label": "Plan Your Celebration",
+      "Page CTA Label": "Plan Your Wedding",
+      "Image": {
+        "url": "https://framerusercontent.com/images/6foBsMMq4nsm7R8ge1IMF0UTM.jpg?width=1600&height=1067",
+        "local": "assets/images/destination-weddings-elopements-3.jpg",
+        "alt": "Destination Weddings & Elopements"
+      },
+      "Order": 2,
+      "Created": "2026-10-29T15:36:20.497Z",
+      "Updated": "2026-11-17T13:21:48.271Z"
+    },
+    {
+      "_page": null,
+      "ID": "n6VcDuvcP",
+      "Title": "Couples & Editorial Sessions",
+      "Slug": "couples-editorial-sessions",
+      "Number": "03",
+      "Short Summary": "A relaxed, art-directed session for engagements, anniversaries, or simply documenting this season of your life.",
+      "Description": "A session that feels less like a photoshoot and more like spending an afternoon together. We can wander somewhere meaningful, stay close to home, or create something more editorial.",
+      "Includes": "<ul><li><p>Pre-session concept conversation</p></li><li><p>Location and styling guidance</p></li><li><p>Up to 90 minutes of photography</p></li><li><p>Curated digital gallery</p></li></ul>",
+      "Investment": "Sessions begin at $450",
+      "Home CTA Label": "Discover Sessions",
+      "Page CTA Label": "Book a Session",
+      "Image": {
+        "url": "https://framerusercontent.com/images/6V7YN1czZK2d10V4cTrN14tw.jpg?width=1600&height=2397",
+        "local": "assets/images/couples-editorial-sessions-3.jpg",
+        "alt": "Couples & Editorial Sessions"
+      },
+      "Order": 3,
+      "Created": "2026-10-29T15:36:20.499Z",
+      "Updated": "2026-11-17T13:22:05.336Z"
+    }
+  ]
+}

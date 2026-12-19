@@ -1,0 +1,313 @@
+{
+  "$schema": "informal",
+  "title": "Wedding design reference library",
+  "generatedOn": "2026-12-19",
+  "source": "G:\\wedding_projects\\the_best (10 Framer exports made on 2026-12-18)",
+  "method": "Static analysis only: README headers, pre-rendered index.html (meta description, h1-h4 in document order, colour tokens), asset folders and heavy-channel's cms/data JSON. Nothing was viewed rendered. Section order assumes HTML order equals visual order, which is normal for Framer pre-rendering.",
+  "confidenceKey": {
+    "observed": "Stated outright in the site's own text, README or meta description.",
+    "inferred": "Deduced from headings, asset names or script libraries; verify in a browser before building.",
+    "unknown": "Not recoverable from the static export."
+  },
+  "licenseNotice": "Most of these are third-party Framer marketplace templates or demo sites. Use them as design references. Do not ship their layouts, photos, copy or minified Framer runtime in client work without checking the licence. Fonts are listed with their likely licence; verify before bundling.",
+  "sites": [
+    {
+      "id": "cuddly-variations",
+      "folder": "cuddly-variations-556560-framer-app-site",
+      "title": "Mariam & Rayan - Wedding Invitation (19 Dec 2026, Dhaka)",
+      "category": "invitation",
+      "pages": 1,
+      "cmsCollections": ["Invitation"],
+      "palette": { "cream": "#F4EBD3", "gold": "#BFA97F", "goldAlt": "#C4AE84", "goldBright": "#D4AF6A", "goldSoft": "#C9B58C", "goldDeep": "#C9A35C", "goldMuted": "#B9A277" },
+      "fonts": [
+        { "family": "Cormorant Garamond", "role": "display", "weights": "medium, semibold, italic", "license": "OFL (Google Fonts)" },
+        { "family": "Wiliam Signature", "role": "script", "license": "unverified, check before bundling" },
+        { "family": "Inter", "role": "body", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["envelope gate", "invitation card with names", "date, time, venue", "RSVP details"],
+      "sectionOrderConfidence": "low: only two headings in the HTML; order taken from the meta description",
+      "interactions": [
+        { "name": "Envelope open reveal", "confidence": "observed", "evidence": "Meta description: 'Open the envelope for the date, time, venue and RSVP details.'" }
+      ],
+      "assets": { "images": 4, "videos": 0, "totalMB": 0.1, "notes": "Almost no photography, so the page is fast and portable. Gold and cream carry the design." },
+      "themeId": "gilded-envelope",
+      "reuseFor": "Entry gate for any invitation; South Asian audiences; low-bandwidth guests.",
+      "risks": ["Script font licence unverified", "Envelope art is image-based; rebuild as SVG/CSS for theming"]
+    },
+    {
+      "id": "heavy-channel",
+      "folder": "heavy-channel-252005-framer-app-site",
+      "title": "Mira & Theo - 12.06.2027 (Villa Aurelia, Lake Como)",
+      "category": "invitation",
+      "pages": 1,
+      "cmsCollections": ["Wedding details", "Our story", "Schedule", "Guest information", "Nearby", "FAQ", "Gallery"],
+      "palette": { "background": "#6e0029", "backgroundDeep": "#620024", "ink": "#f8ece8", "inkSoft": "#f8ece8b8" },
+      "fonts": [
+        { "family": "Instrument Serif", "role": "display", "weights": "regular, italic", "license": "OFL (Google Fonts)" },
+        { "family": "Luxurious Roman", "role": "display accent", "license": "OFL (Google Fonts)" },
+        { "family": "Luxurious Script", "role": "script", "license": "OFL (Google Fonts)" },
+        { "family": "Inter", "role": "body", "license": "OFL (Google Fonts)" },
+        { "family": "JetBrains Mono", "role": "labels and data", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["hero", "countdown ('Forever starts in')", "story ('How we got here')", "schedule ('How the day unfolds')", "venue", "guest info ('Everything you need to know')", "nearby ('While you're here')", "rsvp ('Will you join us?')", "gifts ('Your presence is the gift')", "faq ('Good to know')", "sign-off", "footer"],
+      "sectionOrderConfidence": "medium: from headings; gallery position not confirmed",
+      "interactions": [
+        { "name": "Scroll through a flower to open the invitation", "confidence": "observed", "evidence": "Meta description: 'Scroll slowly through a living flower to open our wedding invitation, then RSVP.'" },
+        { "name": "Live countdown to 2027-06-12 16:00 +02:00", "confidence": "observed", "evidence": "Wedding details field 'Countdown to' and heading 'Forever starts in'" },
+        { "name": "Six scroll-narrative beats", "confidence": "observed", "evidence": "Six title+paragraph entries in the unnamed list field on Wedding details" },
+        { "name": "Facts ticker (9 headline/caption pairs)", "confidence": "inferred", "evidence": "Nine short pairs such as 'Since 2019 / seven years together'; 'ticker' present in page script" },
+        { "name": "Sticky nav with #rsvp anchor", "confidence": "observed", "evidence": "Hero button link '#rsvp'" }
+      ],
+      "assets": { "images": 74, "videos": 0, "totalMB": 20, "notes": "Gold line-icon set for the schedule (champagne, rings, aperitivo, plate, mirror ball, moon). Reusable as a motif set if licence allows." },
+      "themeId": "burgundy-bloom",
+      "reuseFor": "The data model. Its 7 collections are the basis of the shared invitation schema (src/lib/invitation-schema.ts).",
+      "risks": ["Gallery images carry stock-style alt text; treat as placeholders"]
+    },
+    {
+      "id": "velvetpromise",
+      "folder": "velvetpromise-framer-website-site",
+      "title": "Viktor & Paula Wedding Invitation",
+      "category": "invitation",
+      "pages": 1,
+      "cmsCollections": [],
+      "palette": { "burgundy": "#580b1a", "burgundyDeep": "#460101", "cream": "#f7ead7", "creamAlt": "#f8f3ee", "white": "#ffffff" },
+      "fonts": [
+        { "family": "Instrument Serif", "role": "display", "license": "OFL (Google Fonts)" },
+        { "family": "Luxurious Script", "role": "script", "license": "OFL (Google Fonts)" },
+        { "family": "Inter", "role": "body", "weights": "regular, medium, semibold, bold", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["event details", "story", "gallery ('Moments So Far')", "RSVP", "faq ('Questions')"],
+      "sectionOrderConfidence": "low: only two headings in the HTML; list taken from the meta description",
+      "interactions": [
+        { "name": "Background video", "confidence": "inferred", "evidence": "2 video files (8.2 MB) and 'video' in the page" }
+      ],
+      "assets": { "images": 65, "videos": 2, "totalMB": 22.7, "notes": "Two short videos are a ready test for the PhotoToVideo scene." },
+      "themeId": "burgundy-bloom",
+      "reuseFor": "Second reference for the burgundy theme (cream accent source).",
+      "risks": ["Video weight needs transcoding for mobile (poster + tap-to-play per scene engine rules)"]
+    },
+    {
+      "id": "light-feel",
+      "folder": "light-feel-886984-framer-app-site",
+      "title": "Isla & Rafael, 12 June 2027 (Casa Olea, Mallorca)",
+      "category": "invitation",
+      "pages": 4,
+      "pageList": ["home", "gallery", "mallorca", "privacy"],
+      "cmsCollections": [],
+      "palette": { "sand": "#f7f2e8", "olive": "#2f3321", "sage": "#8fa8a6", "peach": "#e2c2af", "terracotta": "#c48e6f" },
+      "fonts": [
+        { "family": "Instrument Serif", "role": "display", "license": "OFL (Google Fonts)" },
+        { "family": "Switzer", "role": "body", "license": "Fontshare free licence" },
+        { "family": "Inter", "role": "secondary", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["hero with live countdown", "story ('How we got here': four short chapters)", "ceremony venue (Casa Olea)", "where to stay (three options)", "dress code ('Summer formal, in the colours of the island')", "good to know", "rsvp ('Will you join us?')", "footer ('See you in Mallorca')"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Live countdown (days, hours, minutes, seconds)", "confidence": "observed", "evidence": "Placeholder text 'In 00 days, 00 hours, 00 minutes and 00 seconds we say yes'" },
+        { "name": "Dedicated gallery and destination guide pages", "confidence": "observed", "evidence": "gallery/ and mallorca/ page folders" }
+      ],
+      "assets": { "images": 72, "videos": 0, "totalMB": 19.3 },
+      "themeId": "island-sand",
+      "reuseFor": "Destination weddings; multi-page invitations with a separate local guide.",
+      "risks": ["Colour-described dress code is a good content pattern, but copy is the template author's"]
+    }
+,
+    {
+      "id": "famous-motivation",
+      "folder": "famous-motivation-303756-framer-app-site",
+      "title": "Wedfully - Editorial Wedding Invitation & RSVP (Sofia & Mateo, Lake Bellagio)",
+      "category": "invitation",
+      "pages": 2,
+      "pageList": ["home", "rsvp"],
+      "cmsCollections": [],
+      "palette": { "background": "#fffefa", "surface": "#f4f2ed", "ink": "#121212", "deepGreen": "#334b47", "muted": "#606968", "bronze": "#855e2d", "sky": "#90b7c7" },
+      "fonts": [
+        { "family": "Playfair Display", "role": "display", "weights": "regular, medium, bold, italic", "license": "OFL (Google Fonts)" },
+        { "family": "Manrope", "role": "UI and body", "license": "OFL (Google Fonts)" },
+        { "family": "Inter / Inter Display", "role": "secondary", "license": "OFL (Google Fonts)" },
+        { "family": "Noto Serif", "role": "supporting serif", "license": "OFL (Google Fonts)" },
+        { "family": "font-bundle", "role": "unknown", "license": "unknown" }
+      ],
+      "sectionOrder": ["hero", "save the date", "story ('The journey that brought us here')", "day timeline ('Wedding day, beautifully unfolding')", "dress code", "faq ('Everything you need to know')", "location ('An evening beside Lake Bellagio')", "rsvp"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Multi-step RSVP: attendance, guest list, final details, thank-you", "confidence": "observed", "evidence": "Headings 'Will you be joining us?', 'Who should we expect?', 'A few final details.', 'Thank you for your response.'; README names a multi-step form" },
+        { "name": "Nested day timeline (Guest Arrival > Doors Open / Location / Parking; Dinner Reception > Dinner is Served / Music & Dancing)", "confidence": "observed", "evidence": "Heading hierarchy" },
+        { "name": "Smooth scrolling and ticker", "confidence": "inferred", "evidence": "'lenis' and 'ticker' present in the page script" },
+        { "name": "Background video", "confidence": "inferred", "evidence": "2 video files (5 MB)" }
+      ],
+      "assets": { "images": 46, "videos": 2, "totalMB": 13.3 },
+      "themeId": "lakeside-green",
+      "reuseFor": "The RSVP flow and the nested timeline. Best UX reference for the guest-response side.",
+      "risks": ["Form posts to Framer; needs our own endpoint (RsvpResponseSchema)", "font-bundle licence unknown"]
+    },
+    {
+      "id": "nurtured-anything",
+      "folder": "nurtured-anything-464865-framer-app-site",
+      "title": "Everly - Editorial Wedding Invitation (Elena & Mateo, Florence)",
+      "category": "invitation",
+      "pages": 1,
+      "cmsCollections": [],
+      "palette": { "forest": "#16211c", "forestRaised": "#1e2c26", "forestLine": "#2b3a33", "forestSoft": "#3f5148", "parchment": "#f2ebe1", "muted": "#9e968a", "gold": "#c9a86c", "sage": "#8b9a85", "blush": "#e9d6cd", "wine": "#7a2e2a", "brownMostUsed": "#7a5527" },
+      "paletteNote": "Design tokens are the dark green / parchment / gold set. #7a5527 is the most frequent raw colour in the markup but is not one of the tokens; the theme is built from the tokens.",
+      "fonts": [
+        { "family": "Boska", "role": "display", "weights": "light to bold, italics", "license": "Fontshare free licence" },
+        { "family": "Pinyon Script", "role": "script", "license": "OFL (Google Fonts)" },
+        { "family": "Switzer", "role": "body", "license": "Fontshare free licence" },
+        { "family": "Inter", "role": "secondary", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["hero", "intro ('Join us as we begin our life together')", "story ('How we got here': Where it started, Making a home, The question)", "the celebration", "day timeline ('How the day unfolds': Ceremony, Aperitivo, Dinner, Dancing, Farewell)", "dress code", "faq ('Good to know': plus-one, children, travel, stay, gifts)", "rsvp ('Will you join us?')"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Story told as titled scenes with repeated headings", "confidence": "inferred", "evidence": "Each story heading appears three times in the markup, consistent with layered or scroll-swapped text" },
+        { "name": "Expandable FAQ", "confidence": "inferred", "evidence": "A '+' glyph heading between questions" },
+        { "name": "Smooth scrolling", "confidence": "inferred", "evidence": "'lenis' present in the page script" }
+      ],
+      "assets": { "images": 53, "videos": 0, "totalMB": 23.6 },
+      "themeId": "tuscan-hills",
+      "reuseFor": "Story-as-scenes structure; dark, warm evening tone; script plus serif pairing.",
+      "risks": ["Boska/Switzer licences are free for commercial use but confirm the current Fontshare terms"]
+    },
+    {
+      "id": "charming-share",
+      "folder": "charming-share-336377-framer-app-site",
+      "title": "Amorette - Charlotte & Oliver (Rome)",
+      "category": "invitation",
+      "pages": 1,
+      "cmsCollections": [],
+      "palette": { "paper": "#f4f1ed", "ink": "#2d2926", "line": "#d8d0c8", "muted": "#71675f", "mutedDeep": "#5e554f", "mutedLight": "#978a80", "mutedFaint": "#b8aca2", "white": "#ffffff" },
+      "fonts": [
+        { "family": "Cormorant Infant", "role": "display", "weights": "regular, italic", "license": "OFL (Google Fonts)" },
+        { "family": "Inter", "role": "body", "license": "OFL (Google Fonts)" },
+        { "family": "Montserrat", "role": "labels", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["hero with letter monogram (C, O, &, names)", "invitation message", "venue ('A celebration in the heart of Rome': Villa Aurelia, the Garden Terrace)", "day schedule ('Our Wedding Day': Guest Arrival, Ceremony, Aperitivo, Dinner & Toasts, First Dance, Celebration, Farewell)", "faq ('Questions')", "rsvp ('Will you be joining us?')"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Engraved illustrations with subtle animation", "confidence": "observed", "evidence": "Meta description: 'engraved illustrations, subtle animations'" },
+        { "name": "Split-letter monogram heading", "confidence": "inferred", "evidence": "Hero headings read 'C | O | & | Charlotte | Oliver'" },
+        { "name": "Customizable RSVP form", "confidence": "observed", "evidence": "Meta description" }
+      ],
+      "assets": { "images": 71, "videos": 0, "totalMB": 10.9, "notes": "The engraved illustration set is the most distinctive asset in the whole library." },
+      "themeId": "engraved-paper",
+      "reuseFor": "Illustration-led, print-like invitations; the cleanest light theme.",
+      "risks": ["Illustrations are the template author's artwork; commission or license a set of our own"]
+    },
+    {
+      "id": "compassionate-yards",
+      "folder": "compassionate-yards-422852-framer-app-site",
+      "title": "Opaline - Elegant Wedding & Event Template (Amelia & Sebastian)",
+      "category": "invitation",
+      "pages": 1,
+      "cmsCollections": [],
+      "palette": { "cream": "#f9f6f0", "creamDeep": "#f3ece3", "ink": "#000000", "orange": "#f44b0d", "white": "#ffffff" },
+      "fonts": [
+        { "family": "Purple Purse", "role": "display accent", "license": "OFL (Google Fonts)" },
+        { "family": "Jost", "role": "headings and body", "weights": "regular to bold, italics", "license": "OFL (Google Fonts)" },
+        { "family": "Inter", "role": "secondary", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["hero with story blurb", "when and where (ceremony, reception)", "celebration venue", "schedule", "gallery", "'Latest weddings' (template promo)", "wedding party", "travel and accommodation (where to stay, getting there, around the venue)", "countdown ('Until we say I do')", "rsvp", "faq ('Questions, answered')", "sign-off ('We can't wait to celebrate')"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Countdown", "confidence": "observed", "evidence": "Heading 'Until we say I do'" },
+        { "name": "Custom cursor", "confidence": "inferred", "evidence": "'cursor' present in the page script" }
+      ],
+      "assets": { "images": 98, "videos": 0, "totalMB": 83.4, "notes": "Heaviest image set in the library; run through the sharp pipeline before any use." },
+      "themeId": null,
+      "themeNote": "Orange accent #f44b0d is off-brand for the wedding set, so no theme was created. Use it only for the wedding party and travel section patterns.",
+      "reuseFor": "Wedding party and travel and accommodation sections (the only ones in the library with a wedding party).",
+      "risks": ["'Latest weddings' is a template showcase section, not invitation content", "83 MB of images"]
+    }
+,
+    {
+      "id": "visual-impact",
+      "folder": "visual-impact-146012-framer-app-site",
+      "title": "Planquira - Wedding Photography in Paris & Worldwide",
+      "category": "vendor-portfolio",
+      "pages": 20,
+      "cmsCollections": ["4 collections, names not inspected"],
+      "palette": { "pageBackground": "#faf8f2", "darkBackground": "#0e110d", "darkRaised": "#141813", "darkSurface": "#1a1f19", "forest": "#12231a", "forestMid": "#1e3b27", "forestLight": "#36613d", "ink": "#f4f2ea", "muted": "#5c6559", "lime": "#b5cb7e" },
+      "paletteNote": "Mixed site: a light page body with dark forest sections. The forest-noir theme uses the dark variant.",
+      "fonts": [
+        { "family": "Bodoni Moda", "role": "display", "weights": "regular, medium", "license": "OFL (Google Fonts)" },
+        { "family": "Instrument Serif", "role": "italic accents", "license": "OFL (Google Fonts)" },
+        { "family": "Inter", "role": "body", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["nav (Work, Services, About, Journal)", "hero ('Photographs that bring you back to the feeling.')", "philosophy ('The beauty is in what happens naturally.')", "work (four featured couples)", "services (three packages)", "process (Connection & planning, Present not posed, A story carefully finished)", "journal (three articles)", "call to action ('Let's make something worth remembering.')"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Marquee / ticker strip", "confidence": "inferred", "evidence": "'ticker' present in the page script" },
+        { "name": "Sticky navigation", "confidence": "inferred", "evidence": "'sticky' present in the page script" }
+      ],
+      "assets": { "images": 121, "videos": 0, "totalMB": 31.7 },
+      "themeId": "forest-noir",
+      "reuseFor": "Studio marketing site and per-couple gallery pages (Work > case study layout); the Journal pattern for the client portal.",
+      "risks": ["Vendor site, not an invitation: do not mix its sections into guest pages", "Photography is the template's; replace with our own work"]
+    },
+    {
+      "id": "trustworthy-labeling",
+      "folder": "trustworthy-labeling-447071-framer-app-site",
+      "title": "Wedquira - Cinematic Wedding Films, Charleston",
+      "category": "vendor-portfolio",
+      "pages": 18,
+      "cmsCollections": ["Journal (5 items)", "Films (8 items)"],
+      "palette": { "cream": "#f4f1ea", "ink": "#000000", "muted": "#6e6c66", "line": "#ddd8cc" },
+      "fonts": [
+        { "family": "Instrument Serif", "role": "display", "license": "OFL (Google Fonts)" },
+        { "family": "Montserrat", "role": "labels and body", "weights": "regular, medium, semibold", "license": "OFL (Google Fonts)" },
+        { "family": "Inter", "role": "secondary", "license": "OFL (Google Fonts)" }
+      ],
+      "sectionOrder": ["nav (Films, Collections, Our Studio, Journal, Contact)", "hero ('Your day, as it felt.')", "film grid ('Real people. Unrepeatable days.': six couples)", "collections (The Wedding Film, The Wedding Weekend, The Heirloom Edit)", "about ('More than a highlight reel.')", "process ('A calm process.': Connect, Plan, Film, Relive)", "journal (three articles)", "contact ('Tell us what you're dreaming up.')"],
+      "sectionOrderConfidence": "medium: from headings",
+      "interactions": [
+        { "name": "Film cards with runtime label (for example '6 min 42 sec')", "confidence": "observed", "evidence": "Film card text" },
+        { "name": "Film and Journal detail pages from CMS collections", "confidence": "observed", "evidence": "films/ and journal/ page folders, 2 collections" }
+      ],
+      "assets": { "images": 83, "videos": 0, "totalMB": 21, "notes": "Films are image posters only; no video files were exported." },
+      "themeId": null,
+      "themeNote": "Palette is near-identical to Luxury/Engraved Paper (cream and black), so no separate theme.",
+      "reuseFor": "Film and highlight reel presentation for the Experience Player's 'published films' page; collections (packages) layout.",
+      "risks": ["Vendor site, not an invitation"]
+    }
+  ],
+  "themeMap": {
+    "registryFile": "1/src/rendering/themes/reference-themes.ts (merged into BUILT_IN_THEMES in registry.ts)",
+    "provenanceNote": "Palette values marked sourced came from the site. Surface, muted, overlay and darkened accents were derived to reach WCAG AA (4.5:1) for ink and muted text. Effects, lighting, transitions and layout are design choices, not extracted from the sites.",
+    "themes": [
+      { "id": "gilded-envelope", "from": ["cuddly-variations"], "sourced": ["background #f4ebd3", "accentBrand #bfa97f"], "derived": ["ink", "muted", "surface", "accent (darkened from brand gold for text contrast)", "accentSoft", "overlay"] },
+      { "id": "engraved-paper", "from": ["charming-share"], "sourced": ["background", "surface", "ink", "muted", "accentBrand", "accentSoft"], "derived": ["accent (darkened)", "overlay"] },
+      { "id": "burgundy-bloom", "from": ["heavy-channel", "velvetpromise"], "sourced": ["background", "surface", "ink", "accent (cream from velvetpromise)"], "derived": ["muted", "accentSoft", "overlay"] },
+      { "id": "island-sand", "from": ["light-feel"], "sourced": ["background", "ink", "accentBrand", "accentSoft"], "derived": ["surface", "muted", "accent (darkened terracotta)", "overlay"] },
+      { "id": "lakeside-green", "from": ["famous-motivation"], "sourced": ["background", "surface", "ink", "muted", "accent", "accentSoft"], "derived": ["overlay"] },
+      { "id": "forest-noir", "from": ["visual-impact"], "sourced": ["background", "surface", "ink", "accent", "accentSoft"], "derived": ["muted (source #5c6559 is too dark on this background)", "overlay"] },
+      { "id": "tuscan-hills", "from": ["nurtured-anything"], "sourced": ["background", "surface", "ink", "accent", "accentSoft"], "derived": ["muted (slightly lightened)", "overlay"] }
+    ],
+    "contrastChecked": "ink on background >= 9.3:1 and muted on background >= 4.7:1 for all seven; accent text >= 4.0:1 on light themes and >= 5.7:1 on dark ones",
+    "notYetWired": ["typography.script (extra key, player ignores it)", "web font loading (stacks fall back to system serif/sans until @font-face or next/font is added)"]
+  },
+  "sectionLibrary": [
+    { "section": "hero", "seenIn": ["all invitations"], "schemaKey": "hero" },
+    { "section": "countdown", "seenIn": ["heavy-channel", "light-feel", "compassionate-yards"], "schemaKey": "countdown + event.startsAt" },
+    { "section": "story", "seenIn": ["heavy-channel", "light-feel", "nurtured-anything", "famous-motivation", "compassionate-yards"], "schemaKey": "story" },
+    { "section": "gallery", "seenIn": ["heavy-channel", "light-feel", "compassionate-yards", "velvetpromise"], "schemaKey": "gallery" },
+    { "section": "schedule / day timeline", "seenIn": ["heavy-channel", "famous-motivation", "nurtured-anything", "charming-share", "compassionate-yards"], "schemaKey": "schedule" },
+    { "section": "venue", "seenIn": ["heavy-channel", "light-feel", "charming-share", "compassionate-yards"], "schemaKey": "venue" },
+    { "section": "wedding party", "seenIn": ["compassionate-yards"], "schemaKey": "weddingParty" },
+    { "section": "guest info (stay, dress code, food, transport)", "seenIn": ["heavy-channel", "light-feel", "famous-motivation", "nurtured-anything", "compassionate-yards"], "schemaKey": "guestInfo[].kind" },
+    { "section": "nearby / local guide", "seenIn": ["heavy-channel", "light-feel (separate mallorca page)", "compassionate-yards (around the venue)"], "schemaKey": "nearby" },
+    { "section": "rsvp", "seenIn": ["all invitations"], "schemaKey": "rsvp + RsvpResponseSchema" },
+    { "section": "gifts / registry", "seenIn": ["heavy-channel", "nurtured-anything (as FAQ)"], "schemaKey": "gifts" },
+    { "section": "faq", "seenIn": ["heavy-channel", "famous-motivation", "nurtured-anything", "charming-share", "compassionate-yards", "velvetpromise"], "schemaKey": "faq" },
+    { "section": "sign-off and footer", "seenIn": ["heavy-channel", "compassionate-yards", "light-feel"], "schemaKey": "signOff" }
+  ],
+  "interactionLibrary": [
+    { "name": "Envelope open reveal", "source": "cuddly-variations", "confidence": "observed", "buildNote": "SVG/CSS envelope with motion; gate before hero; respect prefers-reduced-motion by skipping to the card." },
+    { "name": "Scroll-driven flower opening", "source": "heavy-channel", "confidence": "observed", "buildNote": "Maps to a scene template (scroll-scrubbed image sequence or SVG). DOM tier first; WebGL later." },
+    { "name": "Live countdown", "source": "heavy-channel, light-feel, compassionate-yards", "confidence": "observed", "buildNote": "Driven by event.startsAt; render server-side placeholder to avoid a 00:00:00 flash." },
+    { "name": "Multi-step RSVP", "source": "famous-motivation", "confidence": "observed", "buildNote": "Steps from rsvp.steps; submit as RsvpResponseSchema; confirmation step replaces the form." },
+    { "name": "Nested day timeline", "source": "famous-motivation", "confidence": "observed", "buildNote": "Extend ScheduleItem with children if the nested sub-steps are wanted." },
+    { "name": "Facts ticker", "source": "heavy-channel, visual-impact", "confidence": "inferred", "buildNote": "story.highlights feeds it." },
+    { "name": "Expandable FAQ", "source": "nurtured-anything, heavy-channel", "confidence": "inferred", "buildNote": "Use native details/summary for accessibility." },
+    { "name": "Smooth scroll", "source": "famous-motivation, nurtured-anything", "confidence": "inferred", "buildNote": "Optional; disable under prefers-reduced-motion." }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "slug": "mira-and-theo",
+  "locale": "en",
+  "direction": "ltr",
+  "couple": {
+    "displayName": "Mira & Theo",
+    "partnerA": {
+      "name": "Mira",
+      "initial": "M"
+    },
+    "partnerB": {
+      "name": "Theo",
+      "initial": "T"
+    },
+    "monogram": "M&T"
+  },
+  "event": {
+    "startsAt": "2027-06-12T16:00:00+02:00"
+  },
+  "venue": {
+    "name": "Villa Aurelia",
+    "address": "Via Aurelia 14 · Bellagio · Lake Como, Italy",
+    "photo": {
+      "src": "assets/images/villa-aurelia-1.jpg",
+      "alt": "Villa Aurelia"
+    },
+    "moments": [
+      {
+        "kind": "ceremony",
+        "label": "Ceremony",
+        "time": "4:00 pm",
+        "place": "the olive garden"
+      },
+      {
+        "kind": "reception",
+        "label": "Reception",
+        "time": "6:30 pm",
+        "place": "the lake terrace"
+      }
+    ],
+    "directions": {
+      "label": "Get directions ↗",
+      "url": "https://maps.google.com/?q=Bellagio,+Lake+Como"
+    }
+  },
+  "theme": {
+    "id": "burgundy-bloom",
+    "paletteOverrides": {}
+  },
+  "sectionOrder": [
+    "hero",
+    "countdown",
+    "story",
+    "gallery",
+    "schedule",
+    "venue",
+    "guestInfo",
+    "nearby",
+    "rsvp",
+    "gifts",
+    "faq",
+    "signOff"
+  ],
+  "hero": {
+    "invitationText": "Together with their families, Mira & Theo request the pleasure of your company at their wedding",
+    "dateLine": "Saturday · 12 June 2027 · Villa Aurelia, Lake Como",
+    "closingLine": "With love, Mira & Theo",
+    "closingHint": "the details are just below ↓",
+    "cardPhoto": {
+      "src": "assets/images/the-couple-close-together-5.jpg",
+      "alt": "The couple, close together"
+    },
+    "cta": {
+      "label": "RSVP",
+      "url": "#rsvp"
+    }
+  },
+  "countdown": {
+    "heading": "Forever starts in",
+    "photo": {
+      "src": "assets/images/the-couple-walking-hand-in-hand-5.jpg",
+      "alt": "The couple walking hand in hand"
+    }
+  },
+  "story": {
+    "title": "How we got here",
+    "intro": "Seven years, three cities and one very stubborn book.",
+    "chapters": [
+      {
+        "id": "EbbEjKsMl",
+        "title": "The bookshop",
+        "year": "2019",
+        "text": "Lisbon, a rainy Tuesday. One copy of a book we both wanted, and two people who refused to let go of it. We split it, then coffee, then everything.",
+        "photo": {
+          "src": "assets/images/the-bookshop-lisbon-2019-3.jpg",
+          "alt": "The bookshop, Lisbon, 2019"
+        }
+      },
+      {
+        "id": "yg3UgnJhh",
+        "title": "First home",
+        "year": "2021",
+        "text": "A tiny flat above a bakery in Alfama, a balcony full of basil, and far too many plants for two people who travel this much.",
+        "photo": {
+          "src": "assets/images/first-home-alfama-2021-3.jpg",
+          "alt": "First home, Alfama, 2021"
+        }
+      },
+      {
+        "id": "OUW2wi0Kl",
+        "title": "The question",
+        "year": "2025",
+        "text": "Sintra, at sunset. Theo forgot every word he had rehearsed. Mira said yes before he finished the sentence.",
+        "photo": {
+          "src": "assets/images/the-question-sintra-2025-5.jpg",
+          "alt": "The question, Sintra, 2025"
+        }
+      },
+      {
+        "id": "SGWEb0yQk",
+        "title": "Lake Como",
+        "year": "2027",
+        "text": "And now the best part: a garden by the water, long tables under the olive trees, and everyone we love in one place.",
+        "photo": {
+          "src": "assets/images/lake-como-lake-como-2027-3.jpg",
+          "alt": "Lake Como, Lake Como, 2027"
+        }
+      }
+    ],
+    "scrollBeats": [
+      {
+        "id": "fSi4Q5v9m",
+        "title": "Where it began",
+        "text": "Lisbon, a rainy Tuesday in 2019. Two strangers reached for the last copy of the same book. We've been sharing it, and everything else, ever since."
+      },
+      {
+        "id": "ddD5S59bY",
+        "title": "Rooted",
+        "text": "Everything good in us grew from the people who raised us and the friends who stayed. We couldn't imagine doing this without you."
+      },
+      {
+        "id": "DGHceTlcy",
+        "title": "In full bloom",
+        "text": "On Saturday, 12 June 2027, we're getting married among the olive trees of Villa Aurelia, on the shore of Lake Como."
+      },
+      {
+        "id": "ejfOVMwde",
+        "title": "The day itself",
+        "text": "A garden ceremony at four, then dinner on the terrace, toasts that run a little long, and dancing under the lights until late."
+      },
+      {
+        "id": "hZZPm9SsV",
+        "title": "Come a little closer",
+        "text": "Every flower keeps something precious at its heart. Ours is a promise."
+      },
+      {
+        "id": "suoTqYoaR",
+        "title": "Two rings, one promise",
+        "text": "We'd be so happy to have you with us. The details are just below. Please reply by 1 May."
+      }
+    ],
+    "highlights": [
+      {
+        "id": "qqFDuvmHg",
+        "headline": "Since 2019",
+        "caption": "seven years together"
+      },
+      {
+        "id": "EvageN36z",
+        "headline": "Lisbon",
+        "caption": "where we met"
+      },
+      {
+        "id": "uKLirVqCN",
+        "headline": "The question",
+        "caption": "sintra · at sunset"
+      },
+      {
+        "id": "LVDC3IfrA",
+        "headline": "Rooted",
+        "caption": "our families & friends"
+      },
+      {
+        "id": "X1MISsXju",
+        "headline": "Ceremony",
+        "caption": "4 pm · the olive garden"
+      },
+      {
+        "id": "K0BSGBCek",
+        "headline": "Celebration",
+        "caption": "6:30 pm · the lake terrace"
+      },
+      {
+        "id": "UIBpvIaL6",
+        "headline": "Dress code",
+        "caption": "garden formal"
+      },
+      {
+        "id": "eL_NyZhRW",
+        "headline": "12 · 06 · 2027",
+        "caption": "the date"
+      },
+      {
+        "id": "ZN2mNa5az",
+        "headline": "Reply by",
+        "caption": "1 may 2027"
+      }
+    ],
+    "keepsakes": [
+      {
+        "id": "fOKI0nZoN",
+        "headline": "Mira's ring",
+        "caption": "the promise"
+      },
+      {
+        "id": "VMEpXLw6U",
+        "headline": "Theo's ring",
+        "caption": "the band"
+      },
+      {
+        "id": "OEa6mXGdg",
+        "headline": "Yes",
+        "caption": "always"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "",
+    "items": [
+      {
+        "id": "lJpYoBx4D",
+        "title": "Hand in hand",
+        "photo": {
+          "src": "assets/images/man-in-black-suit-and-woman-in-white-wedding-dress.jpg",
+          "alt": "man in black suit and woman in white wedding dress walking on sidewalk during daytime"
+        }
+      },
+      {
+        "id": "gpVFtXIq8",
+        "title": "Laughing",
+        "photo": {
+          "src": "assets/images/a-man-and-a-woman-standing-next-to-each-other-1.jpg",
+          "alt": "A man and a woman standing next to each other"
+        }
+      },
+      {
+        "id": "P6bVY0RVe",
+        "title": "The bookshop",
+        "photo": {
+          "src": "assets/images/the-bookshop-lisbon-2019-3.jpg",
+          "alt": "The bookshop, Lisbon, 2019"
+        }
+      },
+      {
+        "id": "UcTJTr14Y",
+        "title": "Golden hour",
+        "photo": {
+          "src": "assets/images/a-man-and-a-woman-standing-next-to-each-other-3.jpg",
+          "alt": "a man and a woman standing next to each other"
+        }
+      },
+      {
+        "id": "X3ZIzNhSz",
+        "title": "The proposal",
+        "photo": {
+          "src": "assets/images/person-standing-at-the-back-of-man-while-touching--2.jpg",
+          "alt": "person standing at the back of man while touching his chest"
+        }
+      },
+      {
+        "id": "b3_CFnJ0m",
+        "title": "Golden light",
+        "photo": {
+          "src": "assets/images/a-couple-smiling-at-each-other-in-golden-evening-l.jpg",
+          "alt": "A couple smiling at each other in golden evening light"
+        }
+      },
+      {
+        "id": "f91xFUKtf",
+        "title": "The question",
+        "photo": {
+          "src": "assets/images/the-question-sintra-2025-8.jpg",
+          "alt": "The question, Sintra, 2025"
+        }
+      },
+      {
+        "id": "g2gJXzR0F",
+        "title": "Picnic",
+        "photo": {
+          "src": "assets/images/a-couple-stretched-out-on-a-blanket-in-the-grass-2.jpg",
+          "alt": "A couple stretched out on a blanket in the grass"
+        }
+      },
+      {
+        "id": "B7eWI94qE",
+        "title": "Forehead kiss",
+        "photo": {
+          "src": "assets/images/a-couple-shares-a-passionate-kiss.jpg",
+          "alt": "A couple shares a passionate kiss"
+        }
+      },
+      {
+        "id": "lB_e7HZns",
+        "title": "By the sea",
+        "photo": {
+          "src": "assets/images/a-couple-holding-each-other-on-a-beach-2.jpg",
+          "alt": "A couple holding each other on a beach"
+        }
+      }
+    ]
+  },
+  "schedule": {
+    "title": "How the day unfolds",
+    "items": [
+      {
+        "id": "MpdmxHn0B",
+        "title": "Guests arrive",
+        "time": "3:30 pm",
+        "description": "Welcome drinks in the courtyard while everyone finds a seat beneath the olive trees.",
+        "icon": {
+          "src": "assets/images/two-gold-champagne-flutes-clinking-2.png",
+          "alt": "Two gold champagne flutes clinking"
+        }
+      },
+      {
+        "id": "Z5a9_KWWh",
+        "title": "The ceremony",
+        "time": "4:00 pm",
+        "description": "Twenty quiet minutes in the garden. Phones away, hearts open.",
+        "icon": {
+          "src": "assets/images/two-gold-wedding-rings-with-a-diamond-2.png",
+          "alt": "Two gold wedding rings with a diamond"
+        }
+      },
+      {
+        "id": "zONPBDT3l",
+        "title": "Aperitivo",
+        "time": "5:00 pm",
+        "description": "Spritz, small plates and a string trio by the water while we steal a few photos.",
+        "icon": {
+          "src": "assets/images/a-gold-aperitivo-glass-with-a-straw-2.png",
+          "alt": "A gold aperitivo glass with a straw"
+        }
+      },
+      {
+        "id": "HEHDaPnaN",
+        "title": "Dinner & toasts",
+        "time": "7:00 pm",
+        "description": "Long tables on the terrace, family recipes, and toasts that run a little long.",
+        "icon": {
+          "src": "assets/images/a-gold-plate-with-fork-and-knife-2.png",
+          "alt": "A gold plate with fork and knife"
+        }
+      },
+      {
+        "id": "bhOEot1fQ",
+        "title": "First dance",
+        "time": "9:30 pm",
+        "description": "Then the floor is yours. Bring your best moves and comfortable shoes.",
+        "icon": {
+          "src": "assets/images/a-gold-mirror-ball-2.png",
+          "alt": "A gold mirror ball"
+        }
+      },
+      {
+        "id": "jy4bAis6_",
+        "title": "Goodnight",
+        "time": "1:00 am",
+        "description": "Sparklers on the steps, and shuttles back to Bellagio.",
+        "icon": {
+          "src": "assets/images/a-gold-crescent-moon-with-stars-2.png",
+          "alt": "A gold crescent moon with stars"
+        }
+      }
+    ]
+  },
+  "guestInfo": {
+    "title": "Everything you need to know",
+    "items": [
+      {
+        "id": "yFo5EHwlo",
+        "kind": "accommodation",
+        "title": "Accommodation",
+        "heading": "Where to stay",
+        "text": "We’ve held a block of rooms at Hotel Belvedere in Bellagio, ten minutes from the villa. Mention BLOOM27 when you book for the wedding rate. Rooms are held until 1 April 2027.",
+        "photo": {
+          "src": "assets/images/where-to-stay-hotel-belvedere-2.jpg",
+          "alt": "Where to stay, Hotel Belvedere"
+        },
+        "photoCaption": "Hotel Belvedere"
+      },
+      {
+        "id": "Q3LIoKQ4c",
+        "kind": "dressCode",
+        "title": "Dress code",
+        "heading": "What to wear",
+        "text": "Garden formal: suits or separates, midi or long dresses, in soft summer colours. The ceremony is on grass and gravel, so leave the stilettos at home.",
+        "photo": {
+          "src": "assets/images/what-to-wear-garden-formal-3.jpg",
+          "alt": "What to wear, Garden formal"
+        },
+        "photoCaption": "Garden formal"
+      },
+      {
+        "id": "MRtfJ3qBg",
+        "kind": "foodAndDrink",
+        "title": "Food & drinks",
+        "heading": "Dinner & drinks",
+        "text": "A seated dinner of Lombard classics, dessert, and drinks all evening, with or without alcohol. Vegetarian, vegan and allergy-friendly dishes are ready; just tell us in your RSVP.",
+        "photo": {
+          "src": "assets/images/dinner-drinks-dinner-on-the-terrace-2.jpg",
+          "alt": "Dinner & drinks, Dinner on the terrace"
+        },
+        "photoCaption": "Dinner on the terrace"
+      },
+      {
+        "id": "sAD530xb3",
+        "kind": "transport",
+        "title": "Transportation",
+        "heading": "Getting there",
+        "text": "Fly into Milan Malpensa (MXP), about 70 minutes by car. On the day, shuttles leave Hotel Belvedere at 3:00 pm and return from 9:30 pm; the last one leaves the villa at 1:00 am.",
+        "photo": {
+          "src": "assets/images/getting-there-malpensa-to-bellagio-2.jpg",
+          "alt": "Getting there, Malpensa to Bellagio"
+        },
+        "photoCaption": "Malpensa to Bellagio"
+      }
+    ]
+  },
+  "nearby": {
+    "title": "While you’re here",
+    "items": [
+      {
+        "id": "PUXTudVp4",
+        "title": "Villa del Balbianello",
+        "text": "Terraced gardens on a wooded point of the lake. Go early, before the boats arrive."
+      },
+      {
+        "id": "jX6vTH1jr",
+        "title": "Varenna & Menaggio",
+        "text": "Hop between the three villages by ferry. Sit on the upper deck for the views."
+      },
+      {
+        "id": "HUI1lg1NK",
+        "title": "Aperitivo in Bellagio",
+        "text": "Find a table on the waterfront, order a spritz, and watch the lake turn gold."
+      }
+    ]
+  },
+  "rsvp": {
+    "title": "Will you join us?",
+    "photo": {
+      "src": "assets/images/a-long-table-set-with-flowers-and-candles-1.jpg",
+      "alt": "A long table set with flowers and candles"
+    },
+    "replyBy": "2027-05-01",
+    "steps": [
+      "attendance",
+      "guests",
+      "details",
+      "confirmation"
+    ],
+    "allowPlusOnes": false,
+    "maxPartySize": 1,
+    "mealOptions": [],
+    "askDietary": true,
+    "askMessage": true,
+    "thankYouText": ""
+  },
+  "gifts": {
+    "title": "Your presence is the gift",
+    "text": "Truly. If you’d still like to give something, we’re saving for a slow summer of travel together.",
+    "registry": {
+      "label": "View our registry ↗",
+      "url": "https://example.com/registry"
+    }
+  },
+  "faq": {
+    "title": "",
+    "items": [
+      {
+        "id": "YE8f5WkSz",
+        "question": "When should I RSVP?",
+        "answer": "By 1 May 2027, please, so we can finalise seating and numbers with the villa."
+      },
+      {
+        "id": "zhPH9m6El",
+        "question": "Can I bring a plus-one?",
+        "answer": "Your invitation names everyone we've saved a seat for. If something's unclear, just ask us."
+      },
+      {
+        "id": "UCVhnitCj",
+        "question": "Are children welcome?",
+        "answer": "We love your little ones, but the evening will be adults only."
+      },
+      {
+        "id": "hs6IFQxe1",
+        "question": "What should I wear?",
+        "answer": "Garden formal: suits or separates, midi or long dresses in soft summer colours, and shoes that can handle grass."
+      },
+      {
+        "id": "gQQ9CN_vC",
+        "question": "What if it rains?",
+        "answer": "The terrace is covered and the villa has a glasshouse. We're celebrating either way."
+      },
+      {
+        "id": "gUJantJus",
+        "question": "Can we take photos?",
+        "answer": "The ceremony is unplugged, so phones away for those twenty minutes, please. At the party, snap away."
+      },
+      {
+        "id": "FqqzFx6Mb",
+        "question": "Is there parking?",
+        "answer": "Free parking at the villa's upper gate. Follow the lanterns down to the garden."
+      }
+    ]
+  },
+  "signOff": {
+    "title": "Can’t wait to celebrate with you",
+    "button": "Send your RSVP",
+    "photo": {
+      "src": "assets/images/mira-theo-1.jpg",
+      "alt": "Mira & Theo"
+    },
+    "footerLine": "Mira & Theo · 12 June 2027 · Lake Como"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "siteName": "Wedquira | Cinematic Wedding Films in Charleston",
+  "sourceUrl": "https://trustworthy-labeling-447071.framer.app/",
+  "liveUrl": "",
+  "exportedAt": "2026-12-18T09:36:47.678Z",
+  "pages": [
+    "",
+    "films",
+    "collections",
+    "studio",
+    "journal",
+    "contact",
+    "films/grace-and-elliot",
+    "films/mila-and-james",
+    "films/leah-and-marcus",
+    "films/camille-and-noah",
+    "films/sophie-and-daniel",
+    "films/nina-and-oliver",
+    "journal/why-audio-matters-as-much-as-the-image",
+    "journal/planning-a-destination-wedding-start-with-the-feeling",
+    "journal/what-to-know-before-booking-a-wedding-filmmaker",
+    "privacy",
+    "terms",
+    "legal",
+    "404"
+  ],
+  "imageMap": {
+    "https://framerusercontent.com/images/5WopXAnY4XFWMUwgkPuilpHuus.jpg": "assets/images/mila-james-on-their-wedding-day-in-charleston-sout-1.jpg",
+    "https://framerusercontent.com/images/yY6SwfBzoyolchMB6Qsmg19tjs.jpg": "assets/images/grace-elliot-on-their-wedding-day-in-beaufort-sout-2.jpg",
+    "https://framerusercontent.com/images/UJ5Tk1OhWx0YlS7VtyYwxQabxTo.jpg": "assets/images/leah-marcus-on-their-wedding-day-in-new-york-city--1.jpg",
+    "https://framerusercontent.com/images/SoYlS7upGGsucSJzjK6x41rFxrA.jpg": "assets/images/camille-noah-on-their-wedding-day-in-savannah-geor-3.jpg",
+    "https://framerusercontent.com/images/mOk3l6btRG5OqC9VIKwsldWoBvE.jpg": "assets/images/sophie-daniel-on-their-wedding-day-in-mount-pleasa-1.jpg",
+    "https://framerusercontent.com/images/0AITnZglEQPMcLdejA1mJgz42Sg.png": "assets/images/your-day-as-it-felt-2.png",
+    "https://framerusercontent.com/images/njgXrs7K9BFUCRwnUJaIa09H2M.jpg": "assets/images/nina-oliver-on-their-wedding-day-in-dolomites-ital-1.jpg",
+    "https://framerusercontent.com/images/wYW3zB5VYBJQZ0REJZjirX9KM.jpg": "assets/images/image-24.jpg",
+    "https://framerusercontent.com/images/z9fffeeiE6zaoXLGYcjdfJAWCc.jpg": "assets/images/image-left-27.jpg",
+    "https://framerusercontent.com/images/jrFHq2ikSqZHcqfzb9QwPULBxA.jpg": "assets/images/image-right-30.jpg",
+    "https://framerusercontent.com/sites/icons/default-favicon-light.v1.png": "assets/images/default-favicon-light.v1.png",
+    "https://framerusercontent.com/sites/icons/default-favicon-dark.v1.png": "assets/images/default-favicon-dark.v1.png",
+    "https://framerusercontent.com/sites/icons/default-touch-icon.v3.png": "assets/images/default-touch-icon.v3.png",
+    "https://framerusercontent.com/images/mg92Ad6DAaqArsmRu6NaOfnEOH0.jpg": "assets/images/image-33.jpg",
+    "https://framerusercontent.com/images/h5ODa4drlc75ZsoyCKovxtv1VM.jpg": "assets/images/planning-a-destination-wedding-start-with-the-feel-3.jpg",
+    "https://framerusercontent.com/images/VsMav20EBYgsOsEPiTlxZ5u8ck.jpg": "assets/images/amara-theo-on-their-wedding-day-in-algarve-portuga-1.jpg",
+    "https://framerusercontent.com/images/BwEehWBDZyQSH1L5b0BNQkf4MJA.jpg": "assets/images/isla-rowan-on-their-wedding-day-in-tuscany-italy-1.jpg",
+    "https://framerusercontent.com/images/Bmwi499QXFKwvE0uHr0gj5ShQ.jpg": "assets/images/image-2-2.jpg",
+    "https://framerusercontent.com/images/hua6vuxqGCCN8KDkmRvzalh2Fc.jpg": "assets/images/image-2-1.jpg",
+    "https://framerusercontent.com/images/ZiZr0Dy4Cx3HN4Ap3IzLXrnw1Dk.jpg": "assets/images/portrait-of-avery-lane-founder-lead-filmmaker-2.jpg",
+    "https://framerusercontent.com/images/7L4ed9BK0iYZDmSTNf3b9jqtY8.jpg": "assets/images/portrait-of-jordan-reed-filmmaker-sound-2.jpg",
+    "https://framerusercontent.com/images/hGSSJRxrBWGSKuKlYiVF7D8BBvo.jpg": "assets/images/portrait-of-morgan-ellis-editor-colorist-2.jpg",
+    "https://framerusercontent.com/images/M4AgfURlpMuHx8fx8A1S59tHQP4.jpg": "assets/images/wedding-details-laid-out-before-the-ceremony-2.jpg",
+    "https://framerusercontent.com/images/BgvJwuGLs34NFr1szqTcFKm5iVs.jpg": "assets/images/guests-dancing-at-a-candlelit-reception-2.jpg",
+    "https://framerusercontent.com/images/Ib8WfUYdpJeMPBnMBCvrV4Z7lpQ.jpg": "assets/images/a-long-dinner-table-set-with-candles-1.jpg",
+    "https://framerusercontent.com/images/AbzBwtBGmhGWTktZ8Kx5i5KhHFw.jpg": "assets/images/camera-rig-prepared-for-an-evening-reception-3.jpg",
+    "https://framerusercontent.com/images/6joxLXa6FuhuHztB16djqNHJ1uk.jpg": "assets/images/how-to-build-a-wedding-timeline-that-leaves-room-t-1.jpg",
+    "https://framerusercontent.com/images/UTib1hsUKBBiS76m1C0Tdn0G18.jpg": "assets/images/a-quiet-portrait-moment-with-the-couple-2.jpg",
+    "https://framerusercontent.com/images/Fv10FdhdmLAEU4aeywAHIolrIhU.jpg": "assets/images/five-moments-you-might-not-think-to-include-in-you-1.jpg",
+    "https://framerusercontent.com/images/9ODVnBcz5VQAMpck2DvshklmnU.png": "assets/images/9ODVnBcz5VQAMpck2DvshklmnU.png"
+  },
+  "collections": [
+    {
+      "id": "xBxy_6fMz",
+      "name": "Journal",
+      "modulePath": "assets/js/xBxy_6fMz.D9GLqHIm.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/xBxy_6fMz-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "FsmbSzXk8",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "GrvZVzSfC",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "WjrwO21t_",
+          "title": "Excerpt",
+          "type": "String"
+        },
+        {
+          "id": "jdfjDQLuR",
+          "title": "Category",
+          "type": "Enum"
+        },
+        {
+          "id": "Ku2u9YZBX",
+          "title": "Publish Date",
+          "type": "Date"
+        },
+        {
+          "id": "dT45eaCPF",
+          "title": "Reading Time",
+          "type": "String"
+        },
+        {
+          "id": "KWHXrnPfY",
+          "title": "Cover Image",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "owmQS6wJl",
+          "title": "Body",
+          "type": "RichText"
+        },
+        {
+          "id": "XeAf_Begn",
+          "title": "Featured",
+          "type": "Boolean"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "xBxy_6fMz"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "xBxy_6fMz"
+        }
+      ],
+      "titleFieldId": "FsmbSzXk8",
+      "slugFieldId": "GrvZVzSfC",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "XkC8qSANi",
+      "name": "Films",
+      "modulePath": "assets/js/XkC8qSANi.DV16BMcq.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/XkC8qSANi-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "QZYI9UGqX",
+          "title": "Couple",
+          "type": "String"
+        },
+        {
+          "id": "o897ZpBET",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "fcBAEA59u",
+          "title": "Story Title",
+          "type": "String"
+        },
+        {
+          "id": "ZX_AN__Oz",
+          "title": "Category",
+          "type": "Enum"
+        },
+        {
+          "id": "ZiCphnRcn",
+          "title": "Film Type",
+          "type": "String"
+        },
+        {
+          "id": "sChEIs5BG",
+          "title": "Location",
+          "type": "String"
+        },
+        {
+          "id": "QUCd8x4SD",
+          "title": "Wedding Date",
+          "type": "Date"
+        },
+        {
+          "id": "amP6fbgNo",
+          "title": "Runtime",
+          "type": "String"
+        },
+        {
+          "id": "IyH3spy1W",
+          "title": "Cover Image",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "zGqLb1z0w",
+          "title": "Film URL",
+          "type": "Link"
+        },
+        {
+          "id": "ENJsc5SI2",
+          "title": "Intro",
+          "type": "String"
+        },
+        {
+          "id": "ABbKZlF35",
+          "title": "Story",
+          "type": "RichText"
+        },
+        {
+          "id": "ZIncrl82l",
+          "title": "Featured",
+          "type": "Boolean"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "XkC8qSANi"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "XkC8qSANi"
+        }
+      ],
+      "titleFieldId": "QZYI9UGqX",
+      "slugFieldId": "o897ZpBET",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    }
+  ],
+  "imageFiles": {
+    "5WopXAnY4XFWMUwgkPuilpHuus": [
+      "mila-james-on-their-wedding-day-in-charleston-sout-1.jpg",
+      "mila-james-on-their-wedding-day-in-charleston-sout-2.jpg",
+      "mila-james-on-their-wedding-day-in-charleston-sout-3.jpg"
+    ],
+    "yY6SwfBzoyolchMB6Qsmg19tjs": [
+      "grace-elliot-on-their-wedding-day-in-beaufort-sout-2.jpg",
+      "grace-elliot-on-their-wedding-day-in-beaufort-sout-1.jpg",
+      "grace-elliot-on-their-wedding-day-in-beaufort-sout-3.jpg"
+    ],
+    "UJ5Tk1OhWx0YlS7VtyYwxQabxTo": [
+      "leah-marcus-on-their-wedding-day-in-new-york-city--1.jpg",
+      "leah-marcus-on-their-wedding-day-in-new-york-city--2.jpg",
+      "leah-marcus-on-their-wedding-day-in-new-york-city--3.jpg"
+    ],
+    "SoYlS7upGGsucSJzjK6x41rFxrA": [
+      "camille-noah-on-their-wedding-day-in-savannah-geor-3.jpg",
+      "camille-noah-on-their-wedding-day-in-savannah-geor-2.jpg",
+      "camille-noah-on-their-wedding-day-in-savannah-geor-1.jpg"
+    ],
+    "mOk3l6btRG5OqC9VIKwsldWoBvE": [
+      "sophie-daniel-on-their-wedding-day-in-mount-pleasa-1.jpg",
+      "sophie-daniel-on-their-wedding-day-in-mount-pleasa-2.jpg",
+      "sophie-daniel-on-their-wedding-day-in-mount-pleasa-3.jpg"
+    ],
+    "0AITnZglEQPMcLdejA1mJgz42Sg": [
+      "your-day-as-it-felt-2.png",
+      "your-day-as-it-felt-3.png",
+      "your-day-as-it-felt-1.png",
+      "your-day-as-it-felt-4.png"
+    ],
+    "njgXrs7K9BFUCRwnUJaIa09H2M": [
+      "nina-oliver-on-their-wedding-day-in-dolomites-ital-1.jpg",
+      "nina-oliver-on-their-wedding-day-in-dolomites-ital-2.jpg",
+      "nina-oliver-on-their-wedding-day-in-dolomites-ital-3.jpg"
+    ],
+    "wYW3zB5VYBJQZ0REJZjirX9KM": [
+      "image-24.jpg",
+      "image-23.jpg",
+      "image-25.jpg"
+    ],
+    "z9fffeeiE6zaoXLGYcjdfJAWCc": [
+      "image-left-27.jpg",
+      "image-left-26.jpg",
+      "image-left-28.jpg"
+    ],
+    "jrFHq2ikSqZHcqfzb9QwPULBxA": [
+      "image-right-30.jpg",
+      "image-right-31.jpg",
+      "image-right-29.jpg"
+    ],
+    "mg92Ad6DAaqArsmRu6NaOfnEOH0": [
+      "image-33.jpg",
+      "image-32.jpg",
+      "image-34.jpg"
+    ],
+    "h5ODa4drlc75ZsoyCKovxtv1VM": [
+      "planning-a-destination-wedding-start-with-the-feel-3.jpg",
+      "planning-a-destination-wedding-start-with-the-feel-2.jpg",
+      "planning-a-destination-wedding-start-with-the-feel-1.jpg"
+    ],
+    "VsMav20EBYgsOsEPiTlxZ5u8ck": [
+      "amara-theo-on-their-wedding-day-in-algarve-portuga-1.jpg",
+      "amara-theo-on-their-wedding-day-in-algarve-portuga-2.jpg",
+      "amara-theo-on-their-wedding-day-in-algarve-portuga-3.jpg"
+    ],
+    "BwEehWBDZyQSH1L5b0BNQkf4MJA": [
+      "isla-rowan-on-their-wedding-day-in-tuscany-italy-1.jpg",
+      "isla-rowan-on-their-wedding-day-in-tuscany-italy-2.jpg",
+      "isla-rowan-on-their-wedding-day-in-tuscany-italy-3.jpg"
+    ],
+    "Bmwi499QXFKwvE0uHr0gj5ShQ": [
+      "image-2-2.jpg",
+      "image-1-2.jpg",
+      "image-3-2.jpg"
+    ],
+    "hua6vuxqGCCN8KDkmRvzalh2Fc": [
+      "image-2-1.jpg",
+      "image-3-1.jpg",
+      "image-1-1.jpg"
+    ],
+    "ZiZr0Dy4Cx3HN4Ap3IzLXrnw1Dk": [
+      "portrait-of-avery-lane-founder-lead-filmmaker-2.jpg",
+      "portrait-of-avery-lane-founder-lead-filmmaker-3.jpg",
+      "portrait-of-avery-lane-founder-lead-filmmaker-1.jpg"
+    ],
+    "7L4ed9BK0iYZDmSTNf3b9jqtY8": [
+      "portrait-of-jordan-reed-filmmaker-sound-2.jpg",
+      "portrait-of-jordan-reed-filmmaker-sound-1.jpg",
+      "portrait-of-jordan-reed-filmmaker-sound-3.jpg"
+    ],
+    "hGSSJRxrBWGSKuKlYiVF7D8BBvo": [
+      "portrait-of-morgan-ellis-editor-colorist-2.jpg",
+      "portrait-of-morgan-ellis-editor-colorist-3.jpg",
+      "portrait-of-morgan-ellis-editor-colorist-1.jpg"
+    ],
+    "M4AgfURlpMuHx8fx8A1S59tHQP4": [
+      "wedding-details-laid-out-before-the-ceremony-2.jpg",
+      "wedding-details-laid-out-before-the-ceremony-1.jpg",
+      "wedding-details-laid-out-before-the-ceremony-3.jpg"
+    ],
+    "BgvJwuGLs34NFr1szqTcFKm5iVs": [
+      "guests-dancing-at-a-candlelit-reception-2.jpg",
+      "guests-dancing-at-a-candlelit-reception-1.jpg",
+      "guests-dancing-at-a-candlelit-reception-3.jpg"
+    ],
+    "Ib8WfUYdpJeMPBnMBCvrV4Z7lpQ": [
+      "a-long-dinner-table-set-with-candles-1.jpg",
+      "a-long-dinner-table-set-with-candles-2.jpg",
+      "a-long-dinner-table-set-with-candles-3.jpg"
+    ],
+    "AbzBwtBGmhGWTktZ8Kx5i5KhHFw": [
+      "camera-rig-prepared-for-an-evening-reception-3.jpg",
+      "camera-rig-prepared-for-an-evening-reception-2.jpg",
+      "camera-rig-prepared-for-an-evening-reception-1.jpg"
+    ],
+    "6joxLXa6FuhuHztB16djqNHJ1uk": [
+      "how-to-build-a-wedding-timeline-that-leaves-room-t-1.jpg",
+      "how-to-build-a-wedding-timeline-that-leaves-room-t-2.jpg",
+      "how-to-build-a-wedding-timeline-that-leaves-room-t-3.jpg"
+    ],
+    "UTib1hsUKBBiS76m1C0Tdn0G18": [
+      "a-quiet-portrait-moment-with-the-couple-2.jpg",
+      "a-quiet-portrait-moment-with-the-couple-1.jpg",
+      "a-quiet-portrait-moment-with-the-couple-3.jpg"
+    ],
+    "Fv10FdhdmLAEU4aeywAHIolrIhU": [
+      "five-moments-you-might-not-think-to-include-in-you-1.jpg",
+      "five-moments-you-might-not-think-to-include-in-you-2.jpg",
+      "five-moments-you-might-not-think-to-include-in-you-3.jpg"
+    ],
+    "9ODVnBcz5VQAMpck2DvshklmnU": [
+      "9ODVnBcz5VQAMpck2DvshklmnU.png"
+    ]
+  }
+}

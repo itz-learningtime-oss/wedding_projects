@@ -1,0 +1,272 @@
+{
+  "collection": "Films",
+  "exportedAt": "2026-12-18T09:36:47.670Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "QZYI9UGqX",
+      "title": "Couple",
+      "type": "String"
+    },
+    {
+      "id": "o897ZpBET",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "fcBAEA59u",
+      "title": "Story Title",
+      "type": "String"
+    },
+    {
+      "id": "ZX_AN__Oz",
+      "title": "Category",
+      "type": "Enum"
+    },
+    {
+      "id": "ZiCphnRcn",
+      "title": "Film Type",
+      "type": "String"
+    },
+    {
+      "id": "sChEIs5BG",
+      "title": "Location",
+      "type": "String"
+    },
+    {
+      "id": "QUCd8x4SD",
+      "title": "Wedding Date",
+      "type": "Date"
+    },
+    {
+      "id": "amP6fbgNo",
+      "title": "Runtime",
+      "type": "String"
+    },
+    {
+      "id": "IyH3spy1W",
+      "title": "Cover Image",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "zGqLb1z0w",
+      "title": "Film URL",
+      "type": "Link"
+    },
+    {
+      "id": "ENJsc5SI2",
+      "title": "Intro",
+      "type": "String"
+    },
+    {
+      "id": "ABbKZlF35",
+      "title": "Story",
+      "type": "RichText"
+    },
+    {
+      "id": "ZIncrl82l",
+      "title": "Featured",
+      "type": "Boolean"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": "/films/grace-and-elliot",
+      "ID": "DFBOCS40l",
+      "Couple": "Grace & Elliot",
+      "Slug": "grace-and-elliot",
+      "Story Title": "The Long Table",
+      "Category": "V8JgKCOyI",
+      "Film Type": "Wedding Weekend Film",
+      "Location": "Beaufort, South Carolina",
+      "Wedding Date": "2026-05-23T00:00:00.000Z",
+      "Runtime": "08:02",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/yY6SwfBzoyolchMB6Qsmg19tjs.jpg?width=1600&height=1067",
+        "local": "assets/images/grace-elliot-on-their-wedding-day-in-beaufort-sout-3.jpg",
+        "alt": "Grace & Elliot on their wedding day in Beaufort, South Carolina"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "A full wedding weekend in the Lowcountry, from a welcome oyster roast to one very long dinner table under the trees.",
+      "Story": "<p></p><p>Grace and Elliot planned their wedding around one idea: everyone they love, sitting at one table.</p><p>The weekend began with an oyster roast on the marsh, continued with a morning ceremony by the water, and ended with a dinner table that stretched beneath the oaks for more than a hundred feet.</p><p>Our longest film to date gives room to the speeches, the stories, and the quiet moments in between, the parts of a weekend that are easy to forget and hard to replace.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.059Z",
+      "Updated": "2026-10-30T15:10:33.059Z"
+    },
+    {
+      "_page": "/films/mila-and-james",
+      "ID": "WtsEFNwuF",
+      "Couple": "Mila & James",
+      "Slug": "mila-and-james",
+      "Story Title": "A Garden Wedding in Charleston",
+      "Category": "eIuPA71mT",
+      "Film Type": "Wedding Film",
+      "Location": "Charleston, South Carolina",
+      "Wedding Date": "2026-04-18T00:00:00.000Z",
+      "Runtime": "06:42",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/5WopXAnY4XFWMUwgkPuilpHuus.jpg?width=1600&height=1067",
+        "local": "assets/images/mila-james-on-their-wedding-day-in-charleston-sout-3.jpg",
+        "alt": "Mila & James on their wedding day in Charleston, South Carolina"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "A forecast full of rain gave way to a ceremony beneath the trees, a room full of happy tears, and a dance floor that never seemed to empty.",
+      "Story": "<p></p><p>Mila and James had planned every detail of their garden ceremony, right down to the walk beneath the live oaks. Then the forecast turned. By noon the sky over Charleston was heavy and grey, and the whole family was watching the radar.</p><p>The rain came and went in waves. In between, the light did something we could never have planned: soft, silver, and kind. Their vows were spoken a little faster than rehearsed, and everyone laughed when James had to start his twice.</p><p>By the time the band started, nobody remembered the weather. We built the film around those small, honest moments: Mila’s father fixing her veil, the toast from her oldest friend, and a dance floor that stayed full until the last song.</p>",
+      "Featured": true,
+      "Created": "2026-10-30T15:10:33.089Z",
+      "Updated": "2026-10-30T15:10:33.089Z"
+    },
+    {
+      "_page": "/films/leah-and-marcus",
+      "ID": "VuAkNlXhj",
+      "Couple": "Leah & Marcus",
+      "Slug": "leah-and-marcus",
+      "Story Title": "A City Hall Kind of Love",
+      "Category": "AWrRYNPRu",
+      "Film Type": "Short Wedding Film",
+      "Location": "New York City, New York",
+      "Wedding Date": "2026-02-14T00:00:00.000Z",
+      "Runtime": "03:46",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/UJ5Tk1OhWx0YlS7VtyYwxQabxTo.jpg?width=1600&height=2400",
+        "local": "assets/images/leah-marcus-on-their-wedding-day-in-new-york-city--3.jpg",
+        "alt": "Leah & Marcus on their wedding day in New York City, New York"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "Ten guests, one marble staircase, and a celebration lunch at their favorite neighborhood restaurant.",
+      "Story": "<p></p><p>Leah and Marcus didn’t want a big wedding. They wanted a beautiful day with the people who mattered most, and a film that would remind them how it felt.</p><p>We met them at City Hall on a bright February morning. After the ceremony, the group walked to lunch through the cold, laughing the whole way.</p><p>It’s a short film about a small day, and proof that a celebration doesn’t need to be large to feel enormous.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.080Z",
+      "Updated": "2026-10-30T15:10:33.080Z"
+    },
+    {
+      "_page": "/films/camille-and-noah",
+      "ID": "kDi2YnQD1",
+      "Couple": "Camille & Noah",
+      "Slug": "camille-and-noah",
+      "Story Title": "An Evening by the Water",
+      "Category": "eIuPA71mT",
+      "Film Type": "Wedding Film",
+      "Location": "Savannah, Georgia",
+      "Wedding Date": "2025-11-08T00:00:00.000Z",
+      "Runtime": "05:34",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/SoYlS7upGGsucSJzjK6x41rFxrA.jpg?width=1600&height=1067",
+        "local": "assets/images/camille-noah-on-their-wedding-day-in-savannah-geor-3.jpg",
+        "alt": "Camille & Noah on their wedding day in Savannah, Georgia"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "A riverside celebration in Savannah with an autumn ceremony at dusk and a brass band to lead the way.",
+      "Story": "<p></p><p>Camille and Noah love Savannah in the fall, when the evenings cool down and the light turns gold over the river.</p><p>Their ceremony started just as the sun was setting. Afterward, a brass band led everyone along the water to the reception, with guests dancing the whole way there.</p><p>This film is full of movement and music. It feels like an evening walk you never want to end.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.074Z",
+      "Updated": "2026-10-30T15:10:33.074Z"
+    },
+    {
+      "_page": "/films/sophie-and-daniel",
+      "ID": "uUEOuLn6T",
+      "Couple": "Sophie & Daniel",
+      "Slug": "sophie-and-daniel",
+      "Story Title": "A Celebration at Home",
+      "Category": "eIuPA71mT",
+      "Film Type": "Wedding Film",
+      "Location": "Mount Pleasant, South Carolina",
+      "Wedding Date": "2025-10-04T00:00:00.000Z",
+      "Runtime": "04:51",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/mOk3l6btRG5OqC9VIKwsldWoBvE.jpg?width=1600&height=2400",
+        "local": "assets/images/sophie-daniel-on-their-wedding-day-in-mount-pleasa-3.jpg",
+        "alt": "Sophie & Daniel on their wedding day in Mount Pleasant, South Carolina"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "A backyard wedding in the house where Sophie grew up, with string lights, family recipes, and a lot of dogs.",
+      "Story": "<p></p><p>Sophie and Daniel wanted their wedding to feel like the best dinner party they had ever thrown. So they hosted it at her parents’ home, under the same pecan tree where she used to read as a kid.</p><p>Her grandmother’s recipes filled the tables. Her brother officiated. The family dogs wandered through the ceremony more than once, and no one minded.</p><p>It’s one of our shortest films, and one of the warmest. Everything about it feels close and lived in.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.085Z",
+      "Updated": "2026-10-30T15:10:33.085Z"
+    },
+    {
+      "_page": "/films/nina-and-oliver",
+      "ID": "OrWqqlSvS",
+      "Couple": "Nina & Oliver",
+      "Slug": "nina-and-oliver",
+      "Story Title": "The Weekend in the Mountains",
+      "Category": "UlgZInWPd",
+      "Film Type": "Destination Wedding",
+      "Location": "Dolomites, Italy",
+      "Wedding Date": "2025-09-20T00:00:00.000Z",
+      "Runtime": "07:12",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/njgXrs7K9BFUCRwnUJaIa09H2M.jpg?width=1600&height=1066",
+        "local": "assets/images/nina-oliver-on-their-wedding-day-in-dolomites-ital-3.jpg",
+        "alt": "Nina & Oliver on their wedding day in Dolomites, Italy"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "Morning mist over the lake, a wooden dock, and a weekend of hiking boots and champagne in the Italian Alps.",
+      "Story": "<p></p><p>Nina and Oliver met on a hiking trip, so it felt right that their wedding should end at the top of one.</p><p>We started before sunrise at the lake, when the water was perfectly still, and followed them through a weekend of mountain lunches, a small chapel ceremony, and a long dinner that ran well past midnight.</p><p>The film leans into the scale of the place, but always comes back to the two of them and the people who made the trip to be there.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.083Z",
+      "Updated": "2026-10-30T15:10:33.083Z"
+    },
+    {
+      "_page": null,
+      "ID": "YoemWCAPK",
+      "Couple": "Amara & Theo",
+      "Slug": "amara-and-theo",
+      "Story Title": "Summer on the Coast",
+      "Category": "UlgZInWPd",
+      "Film Type": "Destination Wedding",
+      "Location": "Algarve, Portugal",
+      "Wedding Date": "2025-07-12T00:00:00.000Z",
+      "Runtime": "05:58",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/VsMav20EBYgsOsEPiTlxZ5u8ck.jpg?width=1600&height=1067",
+        "local": "assets/images/amara-theo-on-their-wedding-day-in-algarve-portuga-3.jpg",
+        "alt": "Amara & Theo on their wedding day in Algarve, Portugal"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "Three days of salt air, long lunches, and a cliffside ceremony at golden hour on Portugal’s southern coast.",
+      "Story": "<p></p><p>Amara and Theo invited sixty of their closest people to the Algarve for a weekend that felt more like a summer holiday than a production.</p><p>The ceremony took place on the cliffs just before sunset, with the sound of the water below doing most of the work. We kept our footprint small so their guests could stay in the moment.</p><p>The film moves at the pace of the weekend itself: slow mornings, a loud and happy dinner, and a final swim the next day that nobody wanted to end.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.087Z",
+      "Updated": "2026-10-30T15:10:33.087Z"
+    },
+    {
+      "_page": null,
+      "ID": "jWQ964ihE",
+      "Couple": "Isla & Rowan",
+      "Slug": "isla-and-rowan",
+      "Story Title": "Under the Olive Trees",
+      "Category": "UlgZInWPd",
+      "Film Type": "Destination Wedding",
+      "Location": "Tuscany, Italy",
+      "Wedding Date": "2025-06-07T00:00:00.000Z",
+      "Runtime": "06:18",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/BwEehWBDZyQSH1L5b0BNQkf4MJA.jpg?width=1600&height=1067",
+        "local": "assets/images/isla-rowan-on-their-wedding-day-in-tuscany-italy-3.jpg",
+        "alt": "Isla & Rowan on their wedding day in Tuscany, Italy"
+      },
+      "Film URL": "https://vimeo.com/wedquira",
+      "Intro": "A countryside ceremony among the olive groves, followed by a candlelit dinner in an old stone courtyard.",
+      "Story": "<p></p><p>Isla and Rowan chose a family-run farmhouse outside Florence, surrounded by olive trees older than anyone could remember.</p><p>The ceremony was simple and quiet, with handwritten vows and a string trio. Dinner moved into the courtyard as the sun went down, lit only by candles and the last of the daylight.</p><p>We shaped the film around texture and sound: gravel paths, clinking glasses, and the cicadas that never stopped singing.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.078Z",
+      "Updated": "2026-10-30T15:10:33.078Z"
+    }
+  ]
+}

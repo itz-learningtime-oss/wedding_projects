@@ -1,0 +1,639 @@
+{
+  "version": 1,
+  "siteName": "Planquira | Wedding Photography in Paris & Worldwide",
+  "sourceUrl": "https://visual-impact-146012.framer.app/",
+  "liveUrl": "",
+  "exportedAt": "2026-12-18T09:19:28.843Z",
+  "pages": [
+    "",
+    "work",
+    "services",
+    "about",
+    "journal",
+    "contact",
+    "work/amelia-theo",
+    "work/sofia-luca",
+    "work/mila-james",
+    "work/nora-elias",
+    "journal/wedding-photography-timeline",
+    "journal/what-to-wear-couple-portraits",
+    "journal/printed-wedding-album",
+    "privacy-policy",
+    "terms-of-service",
+    "work/eva-daniel",
+    "work/camille-noah",
+    "journal/intimate-celebration-provence",
+    "journal/destination-wedding-planning",
+    "journal/small-moments-every-wedding",
+    "404"
+  ],
+  "imageMap": {
+    "https://framerusercontent.com/images/3d57Wk74Ds51rm2mYa7l2byrU.jpg": "assets/images/image-5-1.jpg",
+    "https://framerusercontent.com/images/Bmwi499QXFKwvE0uHr0gj5ShQ.jpg": "assets/images/image-embrace-8.jpg",
+    "https://framerusercontent.com/images/zw6XoBooGtwcPLWO6yI25bOmg.jpg": "assets/images/image-rings-11.jpg",
+    "https://framerusercontent.com/images/5KkdLoxHG5NhZduvAx04zAUgc.png": "assets/images/background-image-2.png",
+    "https://framerusercontent.com/images/mnMV3KETfj44RrtOC7smVh9TNtk.jpg": "assets/images/amelia-theo-a-summer-evening-in-provence-1.jpg",
+    "https://framerusercontent.com/images/wCZbRwS0Tx7oH6qOxhgKcglYFT0.jpg": "assets/images/sofia-luca-along-the-coast-1.jpg",
+    "https://framerusercontent.com/images/8FrGQJrNfokSIF6j9MQFhnw3sAc.jpg": "assets/images/mila-james-a-garden-celebration-1.jpg",
+    "https://framerusercontent.com/images/gRb1OVYaZ3WrA5GWgUVOAE6lLtg.jpg": "assets/images/nora-elias-an-intimate-city-wedding-2.jpg",
+    "https://framerusercontent.com/images/rPFh3Qhxyay4AL7FO2Eaxuk0E.jpg": "assets/images/signature-wedding-coverage-1.jpg",
+    "https://framerusercontent.com/images/6foBsMMq4nsm7R8ge1IMF0UTM.jpg": "assets/images/destination-weddings-elopements-1.jpg",
+    "https://framerusercontent.com/images/6V7YN1czZK2d10V4cTrN14tw.jpg": "assets/images/couples-editorial-sessions-1.jpg",
+    "https://framerusercontent.com/images/L0ZismDa7VvVs21jP5BYhTZpHg.jpg": "assets/images/background-image-36.jpg",
+    "https://framerusercontent.com/images/779PS1pSkLaiPb4UbI058oT1okw.jpg": "assets/images/a-wedding-photography-timeline-that-leaves-room-to-2.jpg",
+    "https://framerusercontent.com/images/KRWJYFN5QJr4Wh5zzT0yphYUl8.jpg": "assets/images/what-to-wear-for-natural-couple-portraits-2.jpg",
+    "https://framerusercontent.com/images/dwPGwvGhMydmWfge6WnRaqLJUHo.jpg": "assets/images/why-your-wedding-photographs-deserve-a-printed-alb-2.jpg",
+    "https://framerusercontent.com/images/ZiZjqRe7NwHRRkbxq2dhk7GKguY.jpg": "assets/images/couple-dancing-in-a-field-at-sunset-2.jpg",
+    "https://framerusercontent.com/sites/icons/default-favicon-light.v1.png": "assets/images/default-favicon-light.v1.png",
+    "https://framerusercontent.com/sites/icons/default-favicon-dark.v1.png": "assets/images/default-favicon-dark.v1.png",
+    "https://framerusercontent.com/sites/icons/default-touch-icon.v3.png": "assets/images/default-touch-icon.v3.png",
+    "https://framerusercontent.com/images/lHgZi29TCZJo93obhDZiac1Hs.jpg": "assets/images/background-image-51.jpg",
+    "https://framerusercontent.com/images/T2p5q6wd3lkSEc6utVVuRitzMU.jpg": "assets/images/camille-noah-dinner-until-midnight-2.jpg",
+    "https://framerusercontent.com/images/lBEc1YpHlJ809lghyQvkEPqCS0.jpg": "assets/images/eva-daniel-two-vows-in-the-mountains-2.jpg",
+    "https://framerusercontent.com/images/pytebOdfue7g4fSm0XgWQt006cM.jpg": "assets/images/couple-running-through-a-paris-street.jpg",
+    "https://framerusercontent.com/images/C20sodBOB31iFQ2j699OGUgGPlk.jpg": "assets/images/bride-looking-out-of-a-window-2.jpg",
+    "https://framerusercontent.com/images/LDywM7BjXxm3QA5soj0CRNdS2I.jpg": "assets/images/photographer-capturing-a-couple-in-a-park-2.jpg",
+    "https://framerusercontent.com/images/3LP9nqEBzjtkuJoeYdD4utsgz28.jpg": "assets/images/image-5-2.jpg",
+    "https://framerusercontent.com/images/54MfPOxzWyqZTjxyBeOxfI9mmzY.jpg": "assets/images/image-8.jpg",
+    "https://framerusercontent.com/images/A0tb6RzgdjtPYUt8Uo2CKYIOgQ.jpg": "assets/images/the-small-moments-i-look-for-at-every-wedding-2.jpg",
+    "https://framerusercontent.com/images/do490ggnW910RpTwPI4PjfOP8WY.jpg": "assets/images/planning-a-destination-wedding-without-losing-the--2.jpg",
+    "https://framerusercontent.com/images/X6ETbp5sGXwXSMCk8SxEBWiw.jpg": "assets/images/background-image-20.jpg",
+    "https://framerusercontent.com/images/r8xhUl7KdVCGFzG0kTaAoUx4xI.jpg": "assets/images/image-2.jpg",
+    "https://framerusercontent.com/images/N4NMzJCecAZBaWiukHnYrqba84.jpg": "assets/images/gallery-image-5-1.jpg",
+    "https://framerusercontent.com/images/mNKXuUSAYCyS3nPnhkTHH6pjEw.jpg": "assets/images/gallery-image-14.jpg",
+    "https://framerusercontent.com/images/O1bAs5HcxXCSreq8bQadJ0Cyvo.jpg": "assets/images/gallery-image-10-1.jpg",
+    "https://framerusercontent.com/images/by3Dnb3jf9YtpA5BofykvP2nxU.jpg": "assets/images/gallery-image-8-1.jpg",
+    "https://framerusercontent.com/images/Rf9CpwAWt57bx15dKQHUs31aJyc.jpg": "assets/images/gallery-image-10-2.jpg",
+    "https://framerusercontent.com/images/Z4hApci0z4CO8Ad5j7tMNHOdXGQ.jpg": "assets/images/gallery-image-8-2.jpg",
+    "https://framerusercontent.com/images/CIFSiWfcIV1BxLY1CeFMY4DzH8.jpg": "assets/images/gallery-image-11-3.jpg",
+    "https://framerusercontent.com/images/VxUrIAi8iACpnt9gefwR1kIYoss.jpg": "assets/images/gallery-image-5-2.jpg",
+    "https://framerusercontent.com/images/ySX9hBBouUMsLjWfKIdyRkRfn4.jpg": "assets/images/gallery-image-8-3.jpg",
+    "https://framerusercontent.com/images/ZzFRHZF6r0Pvd77Fcw3UNzf4.jpg": "assets/images/gallery-image-11-4.jpg",
+    "https://framerusercontent.com/images/ZgEfYyWwtQomezYSDdiT8P1iVWk.jpg": "assets/images/ZgEfYyWwtQomezYSDdiT8P1iVWk-1.jpg"
+  },
+  "collections": [
+    {
+      "id": "fZFn1EGvl",
+      "name": "Journal",
+      "modulePath": "assets/js/fZFn1EGvl.BcnlQBSx.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/fZFn1EGvl-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "pkKv59UFQ",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "d8Rmzaycd",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "S8S83aGyf",
+          "title": "Category",
+          "type": "Enum"
+        },
+        {
+          "id": "RJmW3zBAN",
+          "title": "Author",
+          "type": "String"
+        },
+        {
+          "id": "Mwo1WsmB1",
+          "title": "Publish Date",
+          "type": "Date"
+        },
+        {
+          "id": "t7DJTlqqf",
+          "title": "Reading Time",
+          "type": "String"
+        },
+        {
+          "id": "aPUlJ8EET",
+          "title": "Excerpt",
+          "type": "String"
+        },
+        {
+          "id": "pK4Jv6ZRh",
+          "title": "Cover Image",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "EPSFkwoQc",
+          "title": "Article Body",
+          "type": "RichText"
+        },
+        {
+          "id": "UkpXaX15n",
+          "title": "Closing Thought",
+          "type": "String"
+        },
+        {
+          "id": "kdwEu_WnK",
+          "title": "Featured",
+          "type": "Boolean"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "fZFn1EGvl"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "fZFn1EGvl"
+        }
+      ],
+      "titleFieldId": "pkKv59UFQ",
+      "slugFieldId": "d8Rmzaycd",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "gWm_LToQ8",
+      "name": "Services",
+      "modulePath": "assets/js/gWm_LToQ8.5r8JJSA7.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/gWm_LToQ8-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "sBSBpbsgP",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "PYSuKos2N",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "NRYWEcKSi",
+          "title": "Number",
+          "type": "String"
+        },
+        {
+          "id": "aR63aO_7z",
+          "title": "Short Summary",
+          "type": "String"
+        },
+        {
+          "id": "o3tYUSLZO",
+          "title": "Description",
+          "type": "String"
+        },
+        {
+          "id": "F_UJx3OSb",
+          "title": "Includes",
+          "type": "RichText"
+        },
+        {
+          "id": "Z7OOTTs3c",
+          "title": "Investment",
+          "type": "String"
+        },
+        {
+          "id": "LABIfN7IM",
+          "title": "Home CTA Label",
+          "type": "String"
+        },
+        {
+          "id": "l_2jsUIqJ",
+          "title": "Page CTA Label",
+          "type": "String"
+        },
+        {
+          "id": "BfN0UIkkQ",
+          "title": "Image",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "eEsosCsS3",
+          "title": "Order",
+          "type": "Number"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "gWm_LToQ8"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "gWm_LToQ8"
+        }
+      ],
+      "titleFieldId": "sBSBpbsgP",
+      "slugFieldId": "PYSuKos2N",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "HPcg0MUvR",
+      "name": "Stories",
+      "modulePath": "assets/js/HPcg0MUvR.B2pqu6m9.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/HPcg0MUvR-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "kQe64zvs0",
+          "title": "Couple",
+          "type": "String"
+        },
+        {
+          "id": "pLS0Xs4wl",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "fnnNS_ibN",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "MmSGHu34w",
+          "title": "Headline",
+          "type": "String"
+        },
+        {
+          "id": "nugY02qTh",
+          "title": "Wedding Date",
+          "type": "Date"
+        },
+        {
+          "id": "ws4UJuLdN",
+          "title": "Location",
+          "type": "String"
+        },
+        {
+          "id": "RmZBBZRCH",
+          "title": "Wedding Type",
+          "type": "Enum"
+        },
+        {
+          "id": "w9C6TpK0r",
+          "title": "Short Summary",
+          "type": "String"
+        },
+        {
+          "id": "bqhV3A83s",
+          "title": "Intro",
+          "type": "String"
+        },
+        {
+          "id": "l_tc9q8JJ",
+          "title": "Cover Image",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "QYJihc5mu",
+          "title": "Story",
+          "type": "RichText"
+        },
+        {
+          "id": "LFqeFOdNv",
+          "title": "Setting",
+          "type": "String"
+        },
+        {
+          "id": "D41cpWcd4",
+          "title": "Style",
+          "type": "String"
+        },
+        {
+          "id": "FDv9AjcE4",
+          "title": "Vendor Credits",
+          "type": "String"
+        },
+        {
+          "id": "GVLOwvvRE",
+          "title": "Featured",
+          "type": "Boolean"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "HPcg0MUvR"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "HPcg0MUvR"
+        }
+      ],
+      "titleFieldId": "fnnNS_ibN",
+      "slugFieldId": "pLS0Xs4wl",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "kZTPmwtcD",
+      "name": "FAQ",
+      "modulePath": "assets/js/7SUt3XE3LIevXQ63vgfH5TqNjERbrKGZQxPGKvuZXF8.voTpzUV9.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/kZTPmwtcD-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "xqHJs4AqK",
+          "title": "Question",
+          "type": "String"
+        },
+        {
+          "id": "gesIuaJZc",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "zdiaPejPm",
+          "title": "Answer",
+          "type": "String"
+        },
+        {
+          "id": "YB8rDpSNk",
+          "title": "Order",
+          "type": "Number"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "kZTPmwtcD"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "kZTPmwtcD"
+        }
+      ],
+      "titleFieldId": "xqHJs4AqK",
+      "slugFieldId": "gesIuaJZc",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    }
+  ],
+  "imageFiles": {
+    "3d57Wk74Ds51rm2mYa7l2byrU": [
+      "image-5-1.jpg",
+      "image-7-1.jpg",
+      "image-6-1.jpg"
+    ],
+    "Bmwi499QXFKwvE0uHr0gj5ShQ": [
+      "image-embrace-8.jpg",
+      "image-embrace-9.jpg",
+      "image-embrace-10.jpg"
+    ],
+    "zw6XoBooGtwcPLWO6yI25bOmg": [
+      "image-rings-11.jpg",
+      "image-rings-12.jpg",
+      "image-rings-13.jpg"
+    ],
+    "5KkdLoxHG5NhZduvAx04zAUgc": [
+      "background-image-2.png",
+      "background-image-3.png",
+      "background-image-1.png",
+      "background-image-4.png"
+    ],
+    "mnMV3KETfj44RrtOC7smVh9TNtk": [
+      "amelia-theo-a-summer-evening-in-provence-1.jpg",
+      "amelia-theo-a-summer-evening-in-provence-2.jpg",
+      "amelia-theo-a-summer-evening-in-provence-3.jpg"
+    ],
+    "wCZbRwS0Tx7oH6qOxhgKcglYFT0": [
+      "sofia-luca-along-the-coast-1.jpg",
+      "sofia-luca-along-the-coast-2.jpg",
+      "sofia-luca-along-the-coast-3.jpg"
+    ],
+    "8FrGQJrNfokSIF6j9MQFhnw3sAc": [
+      "mila-james-a-garden-celebration-1.jpg",
+      "mila-james-a-garden-celebration-2.jpg",
+      "mila-james-a-garden-celebration-3.jpg"
+    ],
+    "gRb1OVYaZ3WrA5GWgUVOAE6lLtg": [
+      "nora-elias-an-intimate-city-wedding-2.jpg",
+      "nora-elias-an-intimate-city-wedding-1.jpg",
+      "nora-elias-an-intimate-city-wedding-3.jpg"
+    ],
+    "rPFh3Qhxyay4AL7FO2Eaxuk0E": [
+      "signature-wedding-coverage-1.jpg",
+      "signature-wedding-coverage-2.jpg",
+      "signature-wedding-coverage-3.jpg"
+    ],
+    "6foBsMMq4nsm7R8ge1IMF0UTM": [
+      "destination-weddings-elopements-1.jpg",
+      "destination-weddings-elopements-2.jpg",
+      "destination-weddings-elopements-3.jpg"
+    ],
+    "6V7YN1czZK2d10V4cTrN14tw": [
+      "couples-editorial-sessions-1.jpg",
+      "couples-editorial-sessions-2.jpg",
+      "couples-editorial-sessions-3.jpg"
+    ],
+    "L0ZismDa7VvVs21jP5BYhTZpHg": [
+      "background-image-36.jpg",
+      "background-image-37.jpg",
+      "background-image-35.jpg"
+    ],
+    "779PS1pSkLaiPb4UbI058oT1okw": [
+      "a-wedding-photography-timeline-that-leaves-room-to-2.jpg",
+      "a-wedding-photography-timeline-that-leaves-room-to-1.jpg",
+      "a-wedding-photography-timeline-that-leaves-room-to-3.jpg"
+    ],
+    "KRWJYFN5QJr4Wh5zzT0yphYUl8": [
+      "what-to-wear-for-natural-couple-portraits-2.jpg",
+      "what-to-wear-for-natural-couple-portraits-1.jpg",
+      "what-to-wear-for-natural-couple-portraits-3.jpg"
+    ],
+    "dwPGwvGhMydmWfge6WnRaqLJUHo": [
+      "why-your-wedding-photographs-deserve-a-printed-alb-2.jpg",
+      "why-your-wedding-photographs-deserve-a-printed-alb-3.jpg",
+      "why-your-wedding-photographs-deserve-a-printed-alb-1.jpg"
+    ],
+    "ZiZjqRe7NwHRRkbxq2dhk7GKguY": [
+      "couple-dancing-in-a-field-at-sunset-2.jpg",
+      "couple-dancing-in-a-field-at-sunset-3.jpg",
+      "couple-dancing-in-a-field-at-sunset-1.jpg"
+    ],
+    "lHgZi29TCZJo93obhDZiac1Hs": [
+      "background-image-51.jpg",
+      "background-image-52.jpg",
+      "background-image-50.jpg"
+    ],
+    "T2p5q6wd3lkSEc6utVVuRitzMU": [
+      "camille-noah-dinner-until-midnight-2.jpg",
+      "camille-noah-dinner-until-midnight-3.jpg",
+      "camille-noah-dinner-until-midnight-1.jpg"
+    ],
+    "lBEc1YpHlJ809lghyQvkEPqCS0": [
+      "eva-daniel-two-vows-in-the-mountains-2.jpg",
+      "eva-daniel-two-vows-in-the-mountains-3.jpg",
+      "eva-daniel-two-vows-in-the-mountains-1.jpg"
+    ],
+    "pytebOdfue7g4fSm0XgWQt006cM": [
+      "couple-running-through-a-paris-street.jpg",
+      "gallery-image-5-3.jpg",
+      "gallery-image-4-3.jpg"
+    ],
+    "C20sodBOB31iFQ2j699OGUgGPlk": [
+      "bride-looking-out-of-a-window-2.jpg",
+      "bride-looking-out-of-a-window-3.jpg",
+      "bride-looking-out-of-a-window-1.jpg"
+    ],
+    "LDywM7BjXxm3QA5soj0CRNdS2I": [
+      "photographer-capturing-a-couple-in-a-park-2.jpg",
+      "photographer-capturing-a-couple-in-a-park-1.jpg",
+      "photographer-capturing-a-couple-in-a-park-3.jpg"
+    ],
+    "3LP9nqEBzjtkuJoeYdD4utsgz28": [
+      "image-5-2.jpg",
+      "image-6-2.jpg",
+      "image-4.jpg"
+    ],
+    "54MfPOxzWyqZTjxyBeOxfI9mmzY": [
+      "image-8.jpg",
+      "image-7-2.jpg",
+      "image-9.jpg"
+    ],
+    "A0tb6RzgdjtPYUt8Uo2CKYIOgQ": [
+      "the-small-moments-i-look-for-at-every-wedding-2.jpg",
+      "the-small-moments-i-look-for-at-every-wedding-3.jpg",
+      "the-small-moments-i-look-for-at-every-wedding-1.jpg"
+    ],
+    "do490ggnW910RpTwPI4PjfOP8WY": [
+      "planning-a-destination-wedding-without-losing-the--2.jpg",
+      "planning-a-destination-wedding-without-losing-the--3.jpg",
+      "planning-a-destination-wedding-without-losing-the--1.jpg"
+    ],
+    "X6ETbp5sGXwXSMCk8SxEBWiw": [
+      "background-image-20.jpg",
+      "background-image-19.jpg",
+      "background-image-21.jpg"
+    ],
+    "r8xhUl7KdVCGFzG0kTaAoUx4xI": [
+      "image-2.jpg",
+      "image-3.jpg",
+      "image-1.jpg"
+    ],
+    "N4NMzJCecAZBaWiukHnYrqba84": [
+      "gallery-image-5-1.jpg",
+      "gallery-image-4-1.jpg",
+      "gallery-image-6-1.jpg"
+    ],
+    "mNKXuUSAYCyS3nPnhkTHH6pjEw": [
+      "gallery-image-14.jpg",
+      "gallery-image-13.jpg",
+      "gallery-image-15.jpg"
+    ],
+    "O1bAs5HcxXCSreq8bQadJ0Cyvo": [
+      "gallery-image-10-1.jpg",
+      "gallery-image-11-1.jpg",
+      "gallery-image-12-1.jpg"
+    ],
+    "by3Dnb3jf9YtpA5BofykvP2nxU": [
+      "gallery-image-8-1.jpg",
+      "gallery-image-7-1.jpg",
+      "gallery-image-9-1.jpg"
+    ],
+    "Rf9CpwAWt57bx15dKQHUs31aJyc": [
+      "gallery-image-10-2.jpg",
+      "gallery-image-11-2.jpg",
+      "gallery-image-12-2.jpg"
+    ],
+    "Z4hApci0z4CO8Ad5j7tMNHOdXGQ": [
+      "gallery-image-8-2.jpg",
+      "gallery-image-7-2.jpg",
+      "gallery-image-9-2.jpg"
+    ],
+    "CIFSiWfcIV1BxLY1CeFMY4DzH8": [
+      "gallery-image-11-3.jpg",
+      "gallery-image-10-3.jpg",
+      "gallery-image-12-3.jpg"
+    ],
+    "VxUrIAi8iACpnt9gefwR1kIYoss": [
+      "gallery-image-5-2.jpg",
+      "gallery-image-4-2.jpg",
+      "gallery-image-6-2.jpg"
+    ],
+    "ySX9hBBouUMsLjWfKIdyRkRfn4": [
+      "gallery-image-8-3.jpg",
+      "gallery-image-7-3.jpg",
+      "gallery-image-9-3.jpg"
+    ],
+    "ZzFRHZF6r0Pvd77Fcw3UNzf4": [
+      "gallery-image-11-4.jpg",
+      "gallery-image-10-4.jpg",
+      "gallery-image-12-4.jpg"
+    ],
+    "ZgEfYyWwtQomezYSDdiT8P1iVWk": [
+      "ZgEfYyWwtQomezYSDdiT8P1iVWk-1.jpg",
+      "ZgEfYyWwtQomezYSDdiT8P1iVWk-2.jpg",
+      "ZgEfYyWwtQomezYSDdiT8P1iVWk-3.jpg"
+    ]
+  }
+}

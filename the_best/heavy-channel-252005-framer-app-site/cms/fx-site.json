@@ -1,0 +1,779 @@
+{
+  "version": 1,
+  "siteName": "Mira & Theo — 12.06.2027",
+  "sourceUrl": "https://heavy-channel-252005.framer.app/",
+  "liveUrl": "",
+  "exportedAt": "2026-12-18T09:52:38.442Z",
+  "pages": [
+    "",
+    "404"
+  ],
+  "imageMap": {
+    "https://framerusercontent.com/images/b9mmYwpxKqMIeHYRFpadLOJ36fo.jpg": "assets/images/the-couple-walking-hand-in-hand-2.jpg",
+    "https://framerusercontent.com/images/1wff6DALtRMdGUqok4WQ8oq0H5I.jpg": "assets/images/the-couple-close-together-1.jpg",
+    "https://framerusercontent.com/images/CD9KSM8cgHIQ0g4PSq5IDN94DM.jpg": "assets/images/the-bookshop-lisbon-2019-1.jpg",
+    "https://framerusercontent.com/images/wqTWiybqBTPQO3bNM9ledSZO2mg.jpg": "assets/images/first-home-alfama-2021-1.jpg",
+    "https://framerusercontent.com/images/M6R4YDn4ay7ysUe8bz7znMYIpE.jpg": "assets/images/the-question-sintra-2025-3.jpg",
+    "https://framerusercontent.com/images/3dX5vgyodvKl6SIy3KLz4DKMs.png": "assets/images/two-gold-champagne-flutes-clinking-1.png",
+    "https://framerusercontent.com/images/08ePusXRW7ASdv8BNYevJ57qhw.jpg": "assets/images/lake-como-lake-como-2027-3.jpg",
+    "https://framerusercontent.com/images/GeSKNYjQE3QmzIaPZpv737BX5uI.png": "assets/images/two-gold-wedding-rings-with-a-diamond-1.png",
+    "https://framerusercontent.com/images/cLUKKh1gjhq1CAmgNRDclqA4.png": "assets/images/a-gold-aperitivo-glass-with-a-straw-2.png",
+    "https://framerusercontent.com/images/Hc3yPGWOnqvhcp1tBK5Nfx75k4.png": "assets/images/a-gold-plate-with-fork-and-knife-1.png",
+    "https://framerusercontent.com/images/LHm1XOjIEO3JBlZnYyWIpTvcw.png": "assets/images/a-gold-mirror-ball-1.png",
+    "https://framerusercontent.com/images/ckRPAFAQzZRJ3f6NBXTtOCvQJo.jpg": "assets/images/villa-aurelia-1.jpg",
+    "https://framerusercontent.com/images/pS2mJ2jV2R1oaAAooCOIcwCUVxY.png": "assets/images/a-gold-crescent-moon-with-stars-1.png",
+    "https://framerusercontent.com/images/C4G2QL5m61BxQcgIorhK426Bkrk.jpg": "assets/images/villa-aurelia-41.jpg",
+    "https://framerusercontent.com/images/YOcZC8B779bQlMAVUOW6qSHxxio.jpg": "assets/images/where-to-stay-hotel-belvedere-1.jpg",
+    "https://framerusercontent.com/images/gOAKcdF4u0GKDoe812auakfgc74.jpg": "assets/images/dinner-drinks-dinner-on-the-terrace-1.jpg",
+    "https://framerusercontent.com/images/m3mY5ND6DsT6Dnxw4frfGldvsdY.jpg": "assets/images/a-long-table-set-with-flowers-and-candles-2.jpg",
+    "https://framerusercontent.com/images/cM9vBVP0gmDZZ3pXBLWa65E8xko.jpg": "assets/images/getting-there-malpensa-to-bellagio-1.jpg",
+    "https://framerusercontent.com/images/l7MeHixwzOT9NXd6IhLOwGUNJLg.jpg": "assets/images/what-to-wear-garden-formal-1.jpg",
+    "https://framerusercontent.com/images/bbH8f2qpkxfNw6L7v9UBIaL1aPo.jpg": "assets/images/person-standing-at-the-back-of-man-while-touching--1.jpg",
+    "https://framerusercontent.com/images/euixQFhrqAqBugS1a7WQWjgNN0.jpg": "assets/images/man-in-black-suit-and-woman-in-white-wedding-dress.jpg",
+    "https://framerusercontent.com/images/jsMcnDkmkGxVYZ3vO346yHYi22I.jpg": "assets/images/a-man-and-a-woman-standing-next-to-each-other-1.jpg",
+    "https://framerusercontent.com/images/zy3XamsO5HW7tB2KtqY3oXtfsUs.jpg": "assets/images/a-man-and-a-woman-standing-next-to-each-other-2.jpg",
+    "https://framerusercontent.com/images/62IqS4w1IuJ8qwL8vITptaf8fxo.jpg": "assets/images/a-couple-smiling-at-each-other-in-golden-evening-l.jpg",
+    "https://framerusercontent.com/images/vDMMnX2HwzBlgB0TpEYMyGvI.jpg": "assets/images/the-question-sintra-2025-6.jpg",
+    "https://framerusercontent.com/images/FvdNqTVY9Dm7pCbzEqRGAjcSBA4.jpg": "assets/images/a-couple-holding-each-other-on-a-beach-1.jpg",
+    "https://framerusercontent.com/images/vMmpgasJgojsOv4qA9QrOb6oc6M.jpg": "assets/images/a-couple-stretched-out-on-a-blanket-in-the-grass-1.jpg",
+    "https://framerusercontent.com/images/65NaHs64mwGDrZKdxr2tI3yymoc.jpg": "assets/images/mira-theo-2.jpg",
+    "https://framerusercontent.com/images/wNeJdmeaB85FafFAXCSokWAnZ6A.jpg": "assets/images/a-couple-shares-a-passionate-kiss.jpg",
+    "https://framerusercontent.com/assets/rWoTqEzxWbePV6gnUYvCoQ4S2Q.png": "assets/images/rWoTqEzxWbePV6gnUYvCoQ4S2Q-1.png",
+    "https://framerusercontent.com/images/0GNESGhS4roiK0CIafSkgwcx40.png": "assets/images/0GNESGhS4roiK0CIafSkgwcx40.png",
+    "https://framerusercontent.com/images/rWoTqEzxWbePV6gnUYvCoQ4S2Q.png": "assets/images/rWoTqEzxWbePV6gnUYvCoQ4S2Q-2.png"
+  },
+  "collections": [
+    {
+      "id": "bVF3D_7bu",
+      "name": "Guest information",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/bVF3D_7bu-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "RPdWJOkAb",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "CZ6NXpfeF",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "FxnDsJ58v",
+          "title": "Heading",
+          "type": "String"
+        },
+        {
+          "id": "cfZNCsAQr",
+          "title": "Text",
+          "type": "String"
+        },
+        {
+          "id": "CaYMMLNvR",
+          "title": "Photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "g9NoRBpMT",
+          "title": "Photo caption",
+          "type": "String"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "bVF3D_7bu"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "bVF3D_7bu"
+        }
+      ],
+      "titleFieldId": "RPdWJOkAb",
+      "slugFieldId": "CZ6NXpfeF",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "ebjLy_yo1",
+      "name": "FAQ",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/ebjLy_yo1-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "DRGIhQH7o",
+          "title": "Question",
+          "type": "String"
+        },
+        {
+          "id": "QirHLpf7O",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "xSH4soCuX",
+          "title": "Answer",
+          "type": "String"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "ebjLy_yo1"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "ebjLy_yo1"
+        }
+      ],
+      "titleFieldId": "DRGIhQH7o",
+      "slugFieldId": "QirHLpf7O",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "ieftSb61g",
+      "name": "Our story",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/ieftSb61g-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "YPQCq3CCu",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "PNDVYEfk_",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "yi2YsYnWE",
+          "title": "Year",
+          "type": "String"
+        },
+        {
+          "id": "E0UdeTggA",
+          "title": "Story",
+          "type": "String"
+        },
+        {
+          "id": "mUPAdTf9C",
+          "title": "Photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "ieftSb61g"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "ieftSb61g"
+        }
+      ],
+      "titleFieldId": "YPQCq3CCu",
+      "slugFieldId": "PNDVYEfk_",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "kknF3C_hU",
+      "name": "Nearby",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/kknF3C_hU-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "v4KMvZ8KM",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "IteTY619V",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "XxMrjIjmJ",
+          "title": "Text",
+          "type": "String"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "kknF3C_hU"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "kknF3C_hU"
+        }
+      ],
+      "titleFieldId": "v4KMvZ8KM",
+      "slugFieldId": "IteTY619V",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "qbagMxGPE",
+      "name": "Gallery",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/qbagMxGPE-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "GkPQxst98",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "XTCcFkVtn",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "t_0nMlUzG",
+          "title": "Photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "qbagMxGPE"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "qbagMxGPE"
+        }
+      ],
+      "titleFieldId": "GkPQxst98",
+      "slugFieldId": "XTCcFkVtn",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "uOB1KuuCu",
+      "name": "Wedding details",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/uOB1KuuCu-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "XhU71o52c",
+          "title": "Couple names",
+          "type": "String"
+        },
+        {
+          "id": "B7zU3jXFl",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "gzGDxWtrc",
+          "title": "Monogram",
+          "type": "String"
+        },
+        {
+          "id": "l6_Kluspv",
+          "title": "Closing line",
+          "type": "String"
+        },
+        {
+          "id": "Svoon3Hh_",
+          "title": "Closing hint",
+          "type": "String"
+        },
+        {
+          "id": "v_NVoRsKm",
+          "title": "Hero button",
+          "type": "String"
+        },
+        {
+          "id": "CRv4qusZM",
+          "title": "Hero button link",
+          "type": "String"
+        },
+        {
+          "id": "A0hp1KF5o",
+          "title": "Invitation",
+          "type": "String"
+        },
+        {
+          "id": "zJhds4Piy",
+          "title": "Date line",
+          "type": "String"
+        },
+        {
+          "id": "zCMLDwLGt",
+          "title": "Countdown to",
+          "type": "String"
+        },
+        {
+          "id": "y_LbEMpL0",
+          "title": "Card photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "Xr_sua2Pr",
+          "title": "Initial left",
+          "type": "String"
+        },
+        {
+          "id": "q_2yVEPEW",
+          "title": "Initial right",
+          "type": "String"
+        },
+        {
+          "id": "U1QNlG7Yo",
+          "title": "Countdown heading",
+          "type": "String"
+        },
+        {
+          "id": "YRtbHy7uA",
+          "title": "Countdown photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "dt2B67LJx",
+          "title": "Story title",
+          "type": "String"
+        },
+        {
+          "id": "m7L8OTb4C",
+          "title": "Story intro",
+          "type": "String"
+        },
+        {
+          "id": "aSdT9_PkS",
+          "title": "Schedule title",
+          "type": "String"
+        },
+        {
+          "id": "Llr4gOftO",
+          "title": "Venue photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "LN9y_0Rz7",
+          "title": "Venue name",
+          "type": "String"
+        },
+        {
+          "id": "kp5tVRGU3",
+          "title": "Venue address",
+          "type": "String"
+        },
+        {
+          "id": "zczOKFuFf",
+          "title": "Ceremony",
+          "type": "String"
+        },
+        {
+          "id": "UQ6ZYnhLd",
+          "title": "Reception",
+          "type": "String"
+        },
+        {
+          "id": "v24pRg4is",
+          "title": "Directions button",
+          "type": "String"
+        },
+        {
+          "id": "kVOx7yP5F",
+          "title": "Directions link",
+          "type": "Link"
+        },
+        {
+          "id": "wrIO0ifos",
+          "title": "Guest info title",
+          "type": "String"
+        },
+        {
+          "id": "xccmFgwSa",
+          "title": "Nearby title",
+          "type": "String"
+        },
+        {
+          "id": "bzWraUIY4",
+          "title": "RSVP photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "pWMu6vH4X",
+          "title": "RSVP title",
+          "type": "String"
+        },
+        {
+          "id": "x0VhN5txE",
+          "title": "Gifts title",
+          "type": "String"
+        },
+        {
+          "id": "NnJC050sY",
+          "title": "Gifts text",
+          "type": "String"
+        },
+        {
+          "id": "mz1cwEz0Z",
+          "title": "Registry button",
+          "type": "String"
+        },
+        {
+          "id": "mtqBhcP5E",
+          "title": "Registry link",
+          "type": "Link"
+        },
+        {
+          "id": "FnpNwAfgd",
+          "title": "FAQ title",
+          "type": "String"
+        },
+        {
+          "id": "maCbf1qp3",
+          "title": "Sign-off photo",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "A3m6H5iPe",
+          "title": "Sign-off title",
+          "type": "String"
+        },
+        {
+          "id": "jdfSCfv_q",
+          "title": "Sign-off button",
+          "type": "String"
+        },
+        {
+          "id": "gMiRDVLwR",
+          "title": "Footer line",
+          "type": "String"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "uOB1KuuCu"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "uOB1KuuCu"
+        }
+      ],
+      "titleFieldId": "XhU71o52c",
+      "slugFieldId": "B7zU3jXFl",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    },
+    {
+      "id": "ZZDeKsCxA",
+      "name": "Schedule",
+      "modulePath": "assets/js/2BR-Z7pefCYDwiAEPYlZp5QO6G8BVoJ_p0xQcXWnm_s.B5E9tBqM.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/ZZDeKsCxA-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "xaf3or6e2",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "eHtMw47QD",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "jFqvMH9ev",
+          "title": "Time",
+          "type": "String"
+        },
+        {
+          "id": "k9p9INcPB",
+          "title": "Description",
+          "type": "String"
+        },
+        {
+          "id": "A506OuwXl",
+          "title": "Icon",
+          "type": "ResponsiveImage"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "ZZDeKsCxA"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "ZZDeKsCxA"
+        }
+      ],
+      "titleFieldId": "xaf3or6e2",
+      "slugFieldId": "eHtMw47QD",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    }
+  ],
+  "imageFiles": {
+    "b9mmYwpxKqMIeHYRFpadLOJ36fo": [
+      "the-couple-walking-hand-in-hand-2.jpg",
+      "the-couple-walking-hand-in-hand-1.jpg",
+      "the-couple-walking-hand-in-hand-3.jpg",
+      "the-couple-walking-hand-in-hand-4.jpg",
+      "the-couple-walking-hand-in-hand-5.jpg"
+    ],
+    "1wff6DALtRMdGUqok4WQ8oq0H5I": [
+      "the-couple-close-together-1.jpg",
+      "the-couple-close-together-2.jpg",
+      "the-couple-close-together-3.jpg",
+      "the-couple-close-together-4.jpg",
+      "the-couple-close-together-5.jpg"
+    ],
+    "CD9KSM8cgHIQ0g4PSq5IDN94DM": [
+      "the-bookshop-lisbon-2019-1.jpg",
+      "the-bookshop-lisbon-2019-2.jpg",
+      "the-bookshop-lisbon-2019-3.jpg"
+    ],
+    "wqTWiybqBTPQO3bNM9ledSZO2mg": [
+      "first-home-alfama-2021-1.jpg",
+      "first-home-alfama-2021-3.jpg",
+      "first-home-alfama-2021-2.jpg"
+    ],
+    "M6R4YDn4ay7ysUe8bz7znMYIpE": [
+      "the-question-sintra-2025-3.jpg",
+      "the-question-sintra-2025-1.jpg",
+      "the-question-sintra-2025-2.jpg",
+      "the-question-sintra-2025-5.jpg",
+      "the-question-sintra-2025-4.jpg"
+    ],
+    "3dX5vgyodvKl6SIy3KLz4DKMs": [
+      "two-gold-champagne-flutes-clinking-1.png",
+      "two-gold-champagne-flutes-clinking-2.png"
+    ],
+    "08ePusXRW7ASdv8BNYevJ57qhw": [
+      "lake-como-lake-como-2027-3.jpg",
+      "lake-como-lake-como-2027-2.jpg",
+      "lake-como-lake-como-2027-1.jpg"
+    ],
+    "GeSKNYjQE3QmzIaPZpv737BX5uI": [
+      "two-gold-wedding-rings-with-a-diamond-1.png",
+      "two-gold-wedding-rings-with-a-diamond-2.png"
+    ],
+    "cLUKKh1gjhq1CAmgNRDclqA4": [
+      "a-gold-aperitivo-glass-with-a-straw-2.png",
+      "a-gold-aperitivo-glass-with-a-straw-1.png"
+    ],
+    "Hc3yPGWOnqvhcp1tBK5Nfx75k4": [
+      "a-gold-plate-with-fork-and-knife-1.png",
+      "a-gold-plate-with-fork-and-knife-2.png"
+    ],
+    "LHm1XOjIEO3JBlZnYyWIpTvcw": [
+      "a-gold-mirror-ball-1.png",
+      "a-gold-mirror-ball-2.png"
+    ],
+    "ckRPAFAQzZRJ3f6NBXTtOCvQJo": [
+      "villa-aurelia-1.jpg",
+      "villa-aurelia-2.jpg",
+      "villa-aurelia-3.jpg"
+    ],
+    "pS2mJ2jV2R1oaAAooCOIcwCUVxY": [
+      "a-gold-crescent-moon-with-stars-1.png",
+      "a-gold-crescent-moon-with-stars-2.png"
+    ],
+    "C4G2QL5m61BxQcgIorhK426Bkrk": [
+      "villa-aurelia-41.jpg",
+      "villa-aurelia-40.jpg"
+    ],
+    "YOcZC8B779bQlMAVUOW6qSHxxio": [
+      "where-to-stay-hotel-belvedere-1.jpg",
+      "where-to-stay-hotel-belvedere-2.jpg"
+    ],
+    "gOAKcdF4u0GKDoe812auakfgc74": [
+      "dinner-drinks-dinner-on-the-terrace-1.jpg",
+      "dinner-drinks-dinner-on-the-terrace-2.jpg"
+    ],
+    "m3mY5ND6DsT6Dnxw4frfGldvsdY": [
+      "a-long-table-set-with-flowers-and-candles-2.jpg",
+      "a-long-table-set-with-flowers-and-candles-1.jpg",
+      "a-long-table-set-with-flowers-and-candles-3.jpg"
+    ],
+    "cM9vBVP0gmDZZ3pXBLWa65E8xko": [
+      "getting-there-malpensa-to-bellagio-1.jpg",
+      "getting-there-malpensa-to-bellagio-2.jpg"
+    ],
+    "l7MeHixwzOT9NXd6IhLOwGUNJLg": [
+      "what-to-wear-garden-formal-1.jpg",
+      "what-to-wear-garden-formal-2.jpg",
+      "what-to-wear-garden-formal-3.jpg"
+    ],
+    "bbH8f2qpkxfNw6L7v9UBIaL1aPo": [
+      "person-standing-at-the-back-of-man-while-touching--1.jpg",
+      "person-standing-at-the-back-of-man-while-touching--2.jpg"
+    ],
+    "euixQFhrqAqBugS1a7WQWjgNN0": [
+      "man-in-black-suit-and-woman-in-white-wedding-dress.jpg"
+    ],
+    "jsMcnDkmkGxVYZ3vO346yHYi22I": [
+      "a-man-and-a-woman-standing-next-to-each-other-1.jpg"
+    ],
+    "zy3XamsO5HW7tB2KtqY3oXtfsUs": [
+      "a-man-and-a-woman-standing-next-to-each-other-2.jpg",
+      "a-man-and-a-woman-standing-next-to-each-other-3.jpg"
+    ],
+    "62IqS4w1IuJ8qwL8vITptaf8fxo": [
+      "a-couple-smiling-at-each-other-in-golden-evening-l.jpg"
+    ],
+    "vDMMnX2HwzBlgB0TpEYMyGvI": [
+      "the-question-sintra-2025-6.jpg",
+      "the-question-sintra-2025-8.jpg",
+      "the-question-sintra-2025-7.jpg"
+    ],
+    "FvdNqTVY9Dm7pCbzEqRGAjcSBA4": [
+      "a-couple-holding-each-other-on-a-beach-1.jpg",
+      "a-couple-holding-each-other-on-a-beach-2.jpg"
+    ],
+    "vMmpgasJgojsOv4qA9QrOb6oc6M": [
+      "a-couple-stretched-out-on-a-blanket-in-the-grass-1.jpg",
+      "a-couple-stretched-out-on-a-blanket-in-the-grass-2.jpg"
+    ],
+    "65NaHs64mwGDrZKdxr2tI3yymoc": [
+      "mira-theo-2.jpg",
+      "mira-theo-1.jpg",
+      "mira-theo-3.jpg"
+    ],
+    "wNeJdmeaB85FafFAXCSokWAnZ6A": [
+      "a-couple-shares-a-passionate-kiss.jpg"
+    ],
+    "0GNESGhS4roiK0CIafSkgwcx40": [
+      "0GNESGhS4roiK0CIafSkgwcx40.png"
+    ],
+    "rWoTqEzxWbePV6gnUYvCoQ4S2Q": [
+      "rWoTqEzxWbePV6gnUYvCoQ4S2Q-2.png"
+    ]
+  }
+}

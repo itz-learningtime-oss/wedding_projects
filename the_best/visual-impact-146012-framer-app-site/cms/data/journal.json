@@ -1,0 +1,204 @@
+{
+  "collection": "Journal",
+  "exportedAt": "2026-12-18T09:19:28.834Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "pkKv59UFQ",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "d8Rmzaycd",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "S8S83aGyf",
+      "title": "Category",
+      "type": "Enum"
+    },
+    {
+      "id": "RJmW3zBAN",
+      "title": "Author",
+      "type": "String"
+    },
+    {
+      "id": "Mwo1WsmB1",
+      "title": "Publish Date",
+      "type": "Date"
+    },
+    {
+      "id": "t7DJTlqqf",
+      "title": "Reading Time",
+      "type": "String"
+    },
+    {
+      "id": "aPUlJ8EET",
+      "title": "Excerpt",
+      "type": "String"
+    },
+    {
+      "id": "pK4Jv6ZRh",
+      "title": "Cover Image",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "EPSFkwoQc",
+      "title": "Article Body",
+      "type": "RichText"
+    },
+    {
+      "id": "UkpXaX15n",
+      "title": "Closing Thought",
+      "type": "String"
+    },
+    {
+      "id": "kdwEu_WnK",
+      "title": "Featured",
+      "type": "Boolean"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": "/journal/wedding-photography-timeline",
+      "ID": "BKYhcwQJI",
+      "Title": "A Wedding Photography Timeline That Leaves Room to Breathe",
+      "Slug": "wedding-photography-timeline",
+      "Category": "t33WgwDC8",
+      "Author": "Alex Morgan",
+      "Publish Date": "2026-10-14T00:00:00.000Z",
+      "Reading Time": "5 min read",
+      "Excerpt": "A beautiful timeline isn’t about fitting every minute into a spreadsheet. It’s about creating enough space for the day to unfold without feeling rushed.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/779PS1pSkLaiPb4UbI058oT1okw.jpg?width=1600&height=2400",
+        "local": "assets/images/a-wedding-photography-timeline-that-leaves-room-to-3.jpg",
+        "alt": "A Wedding Photography Timeline That Leaves Room to Breathe"
+      },
+      "Article Body": "<h2>Start with the feeling, not the schedule</h2><p>Before you decide exactly when every photograph should happen, think about how you want the day to feel. Do you want a quiet morning with your closest people? Time to enjoy cocktail hour? A relaxed dinner without being pulled away for portraits? Your priorities should shape the timeline.</p><h2>Build in breathing room</h2><p>Travel takes longer than expected, a conversation runs over, and sometimes the light becomes too beautiful to ignore. A little buffer between key moments gives you flexibility and makes the day feel more natural.</p><h2>Keep portraits simple</h2><p>You don’t need to disappear for an hour to get meaningful photographs together. A short walk, a few minutes of soft light, and the freedom to interact naturally can be more than enough.</p><h2>Protect the time with your people</h2><p>If being present with family and friends matters to you, plan for it. Consider a first look if it suits you, keep formal group portraits organised, and share your priorities with your planner and photographer.</p><h2>Trust the plan, then let it go</h2><p>A timeline is there to support the celebration, not control it. Once the day begins, allow yourself to be in it. The moments you couldn’t have planned are often the ones you’ll remember most.</p>",
+      "Closing Thought": "Your wedding doesn’t need to look perfect to be unforgettable. Give it room to feel real.",
+      "Featured": true,
+      "Created": "2026-10-29T15:37:13.454Z",
+      "Updated": "2026-10-29T15:37:13.454Z"
+    },
+    {
+      "_page": "/journal/what-to-wear-couple-portraits",
+      "ID": "CvmAtP_vR",
+      "Title": "What to Wear for Natural Couple Portraits",
+      "Slug": "what-to-wear-couple-portraits",
+      "Category": "t33WgwDC8",
+      "Author": "Alex Morgan",
+      "Publish Date": "2026-09-30T00:00:00.000Z",
+      "Reading Time": "4 min read",
+      "Excerpt": "Simple styling ideas that help you feel comfortable, confident, and like yourselves.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/KRWJYFN5QJr4Wh5zzT0yphYUl8.jpg?width=1600&height=2400",
+        "local": "assets/images/what-to-wear-for-natural-couple-portraits-3.jpg",
+        "alt": "What to Wear for Natural Couple Portraits"
+      },
+      "Article Body": "<h2>Start with comfort</h2><p>If you’re tugging at a hem or wincing in new shoes, it will show. Choose pieces you can walk, sit, and laugh in. Comfort lets you relax, and relaxed people photograph beautifully.</p><h2>Choose colours that sit well together</h2><p>You don’t need to match. Aim for two or three tones that feel like they belong in the same room: soft neutrals, muted greens, warm earth colours, or deep classic shades. Avoid large logos and very busy patterns that pull the eye away from you.</p><h2>Think about texture and movement</h2><p>Linen, knitwear, flowing skirts, and a jacket that can be slung over a shoulder all add life to a photograph. Fabric that moves in the breeze gives us natural moments to work with.</p><h2>Dress for the location</h2><p>A coastal path, a city café, and a mountain meadow each ask for something different. We’ll talk through the setting in advance so your outfits feel at home in the place, not fighting against it.</p><h2>Bring one easy change</h2><p>A second look is never required, but a simple swap, such as a different top or a coat for later in the evening, can add variety without breaking the flow of the session.</p>",
+      "Closing Thought": "The best outfit is the one you forget you’re wearing.",
+      "Featured": false,
+      "Created": "2026-10-29T15:37:13.457Z",
+      "Updated": "2026-10-29T15:37:13.457Z"
+    },
+    {
+      "_page": "/journal/printed-wedding-album",
+      "ID": "ZqaVYqbk8",
+      "Title": "Why Your Wedding Photographs Deserve a Printed Album",
+      "Slug": "printed-wedding-album",
+      "Category": "hdpSeE6Iu",
+      "Author": "Alex Morgan",
+      "Publish Date": "2026-09-12T00:00:00.000Z",
+      "Reading Time": "4 min read",
+      "Excerpt": "A few reasons to bring your favourite images off the screen and into your home.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/dwPGwvGhMydmWfge6WnRaqLJUHo.jpg?width=1600&height=1068",
+        "local": "assets/images/why-your-wedding-photographs-deserve-a-printed-alb-1.jpg",
+        "alt": "Why Your Wedding Photographs Deserve a Printed Album"
+      },
+      "Article Body": "<h2>Screens are for scrolling. Albums are for returning.</h2><p>Most digital galleries are opened a handful of times and then quietly forgotten. An album sits on a shelf, gets pulled out on anniversaries, and finds its way into the hands of people who weren’t there.</p><h2>A story with a beginning and an end</h2><p>Designing an album means choosing. Which moments open the story? Which image deserves a full spread? That process turns hundreds of photographs into a narrative you can hold.</p><h2>Something to pass down</h2><p>Files change format and drives fail. A well-made album, printed on archival paper and bound by hand, is built to outlast the devices we use today.</p><h2>Making it simple</h2><p>You don’t need to design anything yourself. I prepare a first layout based on your favourites, you suggest changes, and we refine it together until it feels right.</p>",
+      "Closing Thought": "A printed photograph deserves to be lived with, not lost in a camera roll.",
+      "Featured": false,
+      "Created": "2026-10-29T15:37:13.459Z",
+      "Updated": "2026-10-29T15:37:13.459Z"
+    },
+    {
+      "_page": "/journal/intimate-celebration-provence",
+      "ID": "ToDZ3ZKj3",
+      "Title": "An Intimate Celebration in the Hills of Provence",
+      "Slug": "intimate-celebration-provence",
+      "Category": "WBN0UeyBD",
+      "Author": "Alex Morgan",
+      "Publish Date": "2026-08-29T00:00:00.000Z",
+      "Reading Time": "3 min read",
+      "Excerpt": "A long table, late-summer light, and a wedding built around good food and even better company.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/3d57Wk74Ds51rm2mYa7l2byrU.jpg?width=1600&height=2400",
+        "local": "assets/images/image-7-1.jpg",
+        "alt": "An Intimate Celebration in the Hills of Provence"
+      },
+      "Article Body": "<h2>A day designed around a table</h2><p>When Amelia and Theo first described their wedding, they didn’t talk about décor or schedules. They talked about dinner: who would sit next to whom, what would be served, and how long they wanted everyone to stay.</p><h2>Vows beneath the olive trees</h2><p>The ceremony took place in the shade of an old olive grove, with guests on mismatched chairs and the cicadas providing the only music. It was short, personal, and completely unhurried.</p><h2>Dancing after dark</h2><p>As the sun went down, strings of warm light came on above the long table. Speeches drifted into laughter, and laughter drifted into dancing. Nobody looked at the time until well after midnight.</p>",
+      "Closing Thought": "Some days don’t need a grand plan. They need good people and enough time to enjoy them.",
+      "Featured": false,
+      "Created": "2026-10-29T15:37:13.460Z",
+      "Updated": "2026-10-29T15:37:13.460Z"
+    },
+    {
+      "_page": "/journal/destination-wedding-planning",
+      "ID": "qHyomjXXh",
+      "Title": "Planning a Destination Wedding Without Losing the Joy",
+      "Slug": "destination-wedding-planning",
+      "Category": "ENll3qcS_",
+      "Author": "Alex Morgan",
+      "Publish Date": "2026-07-18T00:00:00.000Z",
+      "Reading Time": "6 min read",
+      "Excerpt": "Thoughtful ways to simplify the logistics while keeping the experience personal.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/do490ggnW910RpTwPI4PjfOP8WY.jpg?width=1600&height=2240",
+        "local": "assets/images/planning-a-destination-wedding-without-losing-the--1.jpg",
+        "alt": "Planning a Destination Wedding Without Losing the Joy"
+      },
+      "Article Body": "<h2>Choose the feeling before the place</h2><p>Before you fall for a venue, decide how you want the weekend to feel. Slow and intimate? Lively and social? Remote and adventurous? That answer will narrow your options more quickly than any spreadsheet.</p><h2>Keep the guest list honest</h2><p>Destination weddings ask a lot of guests. A smaller group often means more time with each person and a celebration that feels like a shared trip rather than a production.</p><h2>Build in a slow day</h2><p>Travel is tiring. Leaving a day free before the wedding gives everyone time to arrive, rest, and settle into the place, and it often becomes a favourite part of the weekend.</p><h2>Let local experts lead</h2><p>A planner, florist, or caterer who knows the area will save you time and stress. They know the weather, the roads, and which suppliers deliver on their promises.</p><h2>Plan for the light</h2><p>Sunset times change dramatically with location and season. We’ll look at the light together when shaping your timeline, so the most important moments happen when the place looks its best.</p>",
+      "Closing Thought": "Travel is part of the story. Let it add to the celebration, not weigh it down.",
+      "Featured": false,
+      "Created": "2026-10-29T15:37:13.460Z",
+      "Updated": "2026-10-29T15:37:13.460Z"
+    },
+    {
+      "_page": "/journal/small-moments-every-wedding",
+      "ID": "XGHYKkohK",
+      "Title": "The Small Moments I Look for at Every Wedding",
+      "Slug": "small-moments-every-wedding",
+      "Category": "PPZPLT97D",
+      "Author": "Alex Morgan",
+      "Publish Date": "2026-06-27T00:00:00.000Z",
+      "Reading Time": "4 min read",
+      "Excerpt": "The glances, gestures, and happy chaos that often become the images couples treasure most.",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/A0tb6RzgdjtPYUt8Uo2CKYIOgQ.jpg?width=1600&height=900",
+        "local": "assets/images/the-small-moments-i-look-for-at-every-wedding-1.jpg",
+        "alt": "The Small Moments I Look for at Every Wedding"
+      },
+      "Article Body": "<h2>The minute before</h2><p>Just before the ceremony, there is usually a moment of stillness. A deep breath, a hand smoothing a dress, a parent fixing a collar. I watch for it closely, because it rarely lasts more than a few seconds.</p><h2>Hands</h2><p>Hands tell stories that faces sometimes hide. A grandparent’s hand on a shoulder, fingers interlaced during the vows, a friend gripping a glass mid-laugh. I photograph a lot of hands.</p><h2>The people at the edge of the frame</h2><p>Some of the best reactions happen away from the couple. A sibling wiping away a tear, a child asleep under a table, an old friend dancing alone. These photographs often become the ones families treasure most.</p><h2>The exhale</h2><p>After the ceremony, after the speeches, after the first dance, couples tend to share a quiet look that says we did it. I always try to be ready for that one.</p>",
+      "Closing Thought": "The big moments are wonderful. The small ones are what make a day yours.",
+      "Featured": false,
+      "Created": "2026-10-29T15:37:13.461Z",
+      "Updated": "2026-10-29T15:37:13.461Z"
+    }
+  ]
+}

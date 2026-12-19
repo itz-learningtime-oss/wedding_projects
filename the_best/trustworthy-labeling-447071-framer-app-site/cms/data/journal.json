@@ -1,0 +1,163 @@
+{
+  "collection": "Journal",
+  "exportedAt": "2026-12-18T09:36:47.669Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "FsmbSzXk8",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "GrvZVzSfC",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "WjrwO21t_",
+      "title": "Excerpt",
+      "type": "String"
+    },
+    {
+      "id": "jdfjDQLuR",
+      "title": "Category",
+      "type": "Enum"
+    },
+    {
+      "id": "Ku2u9YZBX",
+      "title": "Publish Date",
+      "type": "Date"
+    },
+    {
+      "id": "dT45eaCPF",
+      "title": "Reading Time",
+      "type": "String"
+    },
+    {
+      "id": "KWHXrnPfY",
+      "title": "Cover Image",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "owmQS6wJl",
+      "title": "Body",
+      "type": "RichText"
+    },
+    {
+      "id": "XeAf_Begn",
+      "title": "Featured",
+      "type": "Boolean"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": "/journal/why-audio-matters-as-much-as-the-image",
+      "ID": "SGBHfpCSU",
+      "Title": "Why Audio Matters as Much as the Image",
+      "Slug": "why-audio-matters-as-much-as-the-image",
+      "Excerpt": "Vows, toasts, laughter, and the sounds of a place help a film feel alive long after the day has passed.",
+      "Category": "PNItz8XnB",
+      "Publish Date": "2026-09-29T00:00:00.000Z",
+      "Reading Time": "4 min read",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/mg92Ad6DAaqArsmRu6NaOfnEOH0.jpg?width=1600&height=1067",
+        "local": "assets/images/image-32.jpg",
+        "alt": "Why Audio Matters as Much as the Image"
+      },
+      "Body": "<p></p><p>Ask anyone who has watched their wedding film a dozen times what they return to, and the answer is almost always a voice. A vow, a toast, a laugh from someone who isn’t here anymore.</p><h2>How we capture sound</h2><p>We use small, discreet microphones for the ceremony and speeches, plus ambient recorders to catch the room. It’s unobtrusive, and it means nothing important gets lost.</p><h2>Sound shapes the story</h2><p>In the edit, audio often leads. We build scenes around what people said, then let the images follow. It’s the reason our films feel like being there again.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.232Z",
+      "Updated": "2026-10-30T15:10:33.232Z"
+    },
+    {
+      "_page": "/journal/planning-a-destination-wedding-start-with-the-feeling",
+      "ID": "TMc0ALxAe",
+      "Title": "Planning a Destination Wedding? Start With the Feeling",
+      "Slug": "planning-a-destination-wedding-start-with-the-feeling",
+      "Excerpt": "Before you choose every detail, think about how you want your guests and yourselves to experience the weekend.",
+      "Category": "zqIvAHw6G",
+      "Publish Date": "2026-08-14T00:00:00.000Z",
+      "Reading Time": "6 min read",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/h5ODa4drlc75ZsoyCKovxtv1VM.jpg?width=1600&height=1067",
+        "local": "assets/images/planning-a-destination-wedding-start-with-the-feel-1.jpg",
+        "alt": "Planning a Destination Wedding? Start With the Feeling"
+      },
+      "Body": "<p></p><p>Destination weddings can easily become logistics projects. Flights, transfers, welcome bags, rain plans. It’s worth pausing before any of that to ask a simpler question: how do you want the weekend to feel?</p><h2>Choose a pace, then a place</h2><p>Some couples want a lively, packed weekend. Others want long lunches and nowhere to be. Knowing your pace will narrow your venue search faster than any checklist.</p><h2>Leave room to explore</h2><p>Give your guests unscheduled time. Some of the best moments in our destination films happen when nobody is on the clock.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.237Z",
+      "Updated": "2026-10-30T15:10:33.237Z"
+    },
+    {
+      "_page": "/journal/what-to-know-before-booking-a-wedding-filmmaker",
+      "ID": "v6k0oeTfU",
+      "Title": "What to Know Before Booking a Wedding Filmmaker",
+      "Slug": "what-to-know-before-booking-a-wedding-filmmaker",
+      "Excerpt": "Questions worth asking about approach, audio, delivery, coverage, and how your film will be made.",
+      "Category": "Cr2cRaVRo",
+      "Publish Date": "2026-06-02T00:00:00.000Z",
+      "Reading Time": "7 min read",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/jrFHq2ikSqZHcqfzb9QwPULBxA.jpg?width=1600&height=900",
+        "local": "assets/images/image-right-29.jpg",
+        "alt": "What to Know Before Booking a Wedding Filmmaker"
+      },
+      "Body": "<p></p><p>Choosing a filmmaker is less about cameras and more about trust. You’re inviting someone into the most personal parts of your day, so it helps to know how they work before you sign.</p><h2>Ask about their approach</h2><p>Do they direct you, or do they observe? How many people will be on their team? A good fit is someone whose style matches the kind of day you’re planning.</p><h2>Ask about audio and delivery</h2><p>Clean sound is what makes vows and toasts land. Ask how they record audio, how long delivery takes, and how the finished films will reach you. Clear answers are a good sign.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.241Z",
+      "Updated": "2026-10-30T15:10:33.241Z"
+    },
+    {
+      "_page": null,
+      "ID": "M9C0lLfOv",
+      "Title": "Five Moments You Might Not Think to Include in Your Wedding Film",
+      "Slug": "five-moments-you-might-not-think-to-include-in-your-wedding-film",
+      "Excerpt": "The small exchanges and in-between scenes that often become the most meaningful part of a film.",
+      "Category": "Cr2cRaVRo",
+      "Publish Date": "2026-04-21T00:00:00.000Z",
+      "Reading Time": "5 min read",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/Fv10FdhdmLAEU4aeywAHIolrIhU.jpg?width=1600&height=1556",
+        "local": "assets/images/five-moments-you-might-not-think-to-include-in-you-3.jpg",
+        "alt": "Five Moments You Might Not Think to Include in Your Wedding Film"
+      },
+      "Body": "<p></p><p>When couples share their must-have list with us, it usually includes the vows, the first dance, and the toasts. Those matter. But the moments people end up loving most are often the ones they never thought to mention.</p><h2>The quiet ones</h2><p>The last few minutes before you walk down the aisle. A parent reading a card you wrote. The car ride to the reception when it finally sinks in. These scenes give a film its heartbeat.</p><h2>The people around you</h2><p>Your friends getting ready in the next room, your nephew asleep under a table, your grandparents dancing slowly at the edge of the floor. Tell your filmmaker who these people are, so they know where to look.</p>",
+      "Featured": false,
+      "Created": "2026-10-30T15:10:33.244Z",
+      "Updated": "2026-10-30T15:10:33.244Z"
+    },
+    {
+      "_page": null,
+      "ID": "eWgZfOyV3",
+      "Title": "How to Build a Wedding Timeline That Leaves Room to Breathe",
+      "Slug": "how-to-build-a-wedding-timeline-that-leaves-room-to-breathe",
+      "Excerpt": "A thoughtful timeline doesn’t need to account for every second. Here’s how to create enough structure for the day to flow while leaving room for real moments.",
+      "Category": "seYWjIVW_",
+      "Publish Date": "2026-03-12T00:00:00.000Z",
+      "Reading Time": "6 min read",
+      "Cover Image": {
+        "url": "https://framerusercontent.com/images/6joxLXa6FuhuHztB16djqNHJ1uk.jpg?width=1600&height=1067",
+        "local": "assets/images/how-to-build-a-wedding-timeline-that-leaves-room-t-3.jpg",
+        "alt": "How to Build a Wedding Timeline That Leaves Room to Breathe"
+      },
+      "Body": "<p></p><p>Most wedding timelines fail in the same place: they try to schedule everything. When every minute has a job, the smallest delay ripples through the whole day, and the moments you planned for get rushed.</p><h2>Start with what matters most</h2><p>Before you open a spreadsheet, write down the three or four moments you care about most. A first look, a toast from your grandmother, ten quiet minutes alone after the ceremony. Build the timeline around protecting those.</p><h2>Add buffer where it counts</h2><p>Give yourself 15 minutes of slack before the ceremony and another 15 after it. Hair and makeup almost always run long, and the first hugs after the aisle always take more time than anyone expects.</p><h3>A simple rule</h3><p>If something can happen in parallel, let it. Family photos during cocktail hour, details while you get ready. The fewer handoffs, the calmer the day.</p>",
+      "Featured": true,
+      "Created": "2026-10-30T15:10:33.247Z",
+      "Updated": "2026-10-30T15:10:33.247Z"
+    }
+  ]
+}

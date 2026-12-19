@@ -1,0 +1,138 @@
+{
+  "collection": "Schedule",
+  "exportedAt": "2026-12-18T09:52:38.411Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "xaf3or6e2",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "eHtMw47QD",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "jFqvMH9ev",
+      "title": "Time",
+      "type": "String"
+    },
+    {
+      "id": "k9p9INcPB",
+      "title": "Description",
+      "type": "String"
+    },
+    {
+      "id": "A506OuwXl",
+      "title": "Icon",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "MpdmxHn0B",
+      "Title": "Guests arrive",
+      "Slug": "guests-arrive",
+      "Time": "3:30 pm",
+      "Description": "Welcome drinks in the courtyard while everyone finds a seat beneath the olive trees.",
+      "Icon": {
+        "url": "https://framerusercontent.com/images/3dX5vgyodvKl6SIy3KLz4DKMs.png?width=640&height=640",
+        "local": "assets/images/two-gold-champagne-flutes-clinking-2.png",
+        "alt": "Two gold champagne flutes clinking"
+      },
+      "Created": "2026-11-26T21:37:29.389Z",
+      "Updated": "2026-11-27T13:05:50.469Z"
+    },
+    {
+      "_page": null,
+      "ID": "Z5a9_KWWh",
+      "Title": "The ceremony",
+      "Slug": "the-ceremony",
+      "Time": "4:00 pm",
+      "Description": "Twenty quiet minutes in the garden. Phones away, hearts open.",
+      "Icon": {
+        "url": "https://framerusercontent.com/images/GeSKNYjQE3QmzIaPZpv737BX5uI.png?width=640&height=640",
+        "local": "assets/images/two-gold-wedding-rings-with-a-diamond-2.png",
+        "alt": "Two gold wedding rings with a diamond"
+      },
+      "Created": "2026-11-26T21:37:29.390Z",
+      "Updated": "2026-11-27T13:05:50.540Z"
+    },
+    {
+      "_page": null,
+      "ID": "zONPBDT3l",
+      "Title": "Aperitivo",
+      "Slug": "aperitivo",
+      "Time": "5:00 pm",
+      "Description": "Spritz, small plates and a string trio by the water while we steal a few photos.",
+      "Icon": {
+        "url": "https://framerusercontent.com/images/cLUKKh1gjhq1CAmgNRDclqA4.png?width=640&height=640",
+        "local": "assets/images/a-gold-aperitivo-glass-with-a-straw-2.png",
+        "alt": "A gold aperitivo glass with a straw"
+      },
+      "Created": "2026-11-26T21:37:29.391Z",
+      "Updated": "2026-11-27T13:05:50.942Z"
+    },
+    {
+      "_page": null,
+      "ID": "HEHDaPnaN",
+      "Title": "Dinner & toasts",
+      "Slug": "dinner-and-toasts",
+      "Time": "7:00 pm",
+      "Description": "Long tables on the terrace, family recipes, and toasts that run a little long.",
+      "Icon": {
+        "url": "https://framerusercontent.com/images/Hc3yPGWOnqvhcp1tBK5Nfx75k4.png?width=640&height=640",
+        "local": "assets/images/a-gold-plate-with-fork-and-knife-2.png",
+        "alt": "A gold plate with fork and knife"
+      },
+      "Created": "2026-11-26T21:37:29.391Z",
+      "Updated": "2026-11-27T13:05:51.315Z"
+    },
+    {
+      "_page": null,
+      "ID": "bhOEot1fQ",
+      "Title": "First dance",
+      "Slug": "first-dance",
+      "Time": "9:30 pm",
+      "Description": "Then the floor is yours. Bring your best moves and comfortable shoes.",
+      "Icon": {
+        "url": "https://framerusercontent.com/images/LHm1XOjIEO3JBlZnYyWIpTvcw.png?width=640&height=640",
+        "local": "assets/images/a-gold-mirror-ball-2.png",
+        "alt": "A gold mirror ball"
+      },
+      "Created": "2026-11-26T21:37:29.392Z",
+      "Updated": "2026-11-27T13:05:51.657Z"
+    },
+    {
+      "_page": null,
+      "ID": "jy4bAis6_",
+      "Title": "Goodnight",
+      "Slug": "goodnight",
+      "Time": "1:00 am",
+      "Description": "Sparklers on the steps, and shuttles back to Bellagio.",
+      "Icon": {
+        "url": "https://framerusercontent.com/images/pS2mJ2jV2R1oaAAooCOIcwCUVxY.png?width=640&height=640",
+        "local": "assets/images/a-gold-crescent-moon-with-stars-2.png",
+        "alt": "A gold crescent moon with stars"
+      },
+      "Created": "2026-11-26T21:37:29.393Z",
+      "Updated": "2026-11-27T13:05:52.005Z"
+    }
+  ]
+}

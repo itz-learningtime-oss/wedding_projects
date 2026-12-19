@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Wedquira creates thoughtful, cinematic wedding films that bring you back to the feeling of it all. Based in Charleston, filming wherever your story takes us.`,robots:`max-image-preview:large`,socialImage:`https://framerusercontent.com/assets/9ODVnBcz5VQAMpck2DvshklmnU.png`,title:`Wedquira | Cinematic Wedding Films in Charleston`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=siteMetadata.CnjYLPBR.mjs.map

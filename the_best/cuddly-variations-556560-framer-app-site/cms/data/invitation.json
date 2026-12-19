@@ -1,0 +1,131 @@
+{
+  "collection": "Invitation",
+  "exportedAt": "2026-12-18T09:26:41.370Z",
+  "fields": [
+    {
+      "id": "id",
+      "title": "ID",
+      "type": ""
+    },
+    {
+      "id": "cJJNehqH2",
+      "title": "Title",
+      "type": "String"
+    },
+    {
+      "id": "BXvMbL3bz",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "WOaCnhOV7",
+      "title": "Partner One",
+      "type": "String"
+    },
+    {
+      "id": "x7SmRQG54",
+      "title": "Partner Two",
+      "type": "String"
+    },
+    {
+      "id": "FMdCSxJzb",
+      "title": "Monogram",
+      "type": "String"
+    },
+    {
+      "id": "ao3fSVt2q",
+      "title": "Eyebrow",
+      "type": "String"
+    },
+    {
+      "id": "yiSGnXHfG",
+      "title": "Invitation Line",
+      "type": "String"
+    },
+    {
+      "id": "i0sRHpkU6",
+      "title": "Weekday",
+      "type": "String"
+    },
+    {
+      "id": "Pztl5F57O",
+      "title": "Day",
+      "type": "String"
+    },
+    {
+      "id": "VuH_l3O83",
+      "title": "Month & Year",
+      "type": "String"
+    },
+    {
+      "id": "NBaPZ6v4K",
+      "title": "Time Line",
+      "type": "String"
+    },
+    {
+      "id": "Ee3MJMHr6",
+      "title": "Venue Name",
+      "type": "String"
+    },
+    {
+      "id": "E3PbYMuR1",
+      "title": "Venue Area",
+      "type": "String"
+    },
+    {
+      "id": "UsrDpMH3C",
+      "title": "Reception Line",
+      "type": "String"
+    },
+    {
+      "id": "smJKerUUO",
+      "title": "Hint Eyebrow",
+      "type": "String"
+    },
+    {
+      "id": "MHPB2qZNP",
+      "title": "Hint Text",
+      "type": "String"
+    },
+    {
+      "id": "biOrd7VVp",
+      "title": "RSVP Line",
+      "type": "String"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    }
+  ],
+  "items": [
+    {
+      "_page": null,
+      "ID": "z85uZ1KAF",
+      "Title": "Mariam & Rayan",
+      "Slug": "mariam-and-rayan",
+      "Partner One": "Mariam",
+      "Partner Two": "Rayan",
+      "Monogram": "M",
+      "Eyebrow": "TOGETHER WITH THEIR FAMILIES",
+      "Invitation Line": "request the honour of your presence at the celebration of their marriage",
+      "Weekday": "SATURDAY",
+      "Day": "19",
+      "Month & Year": "DEC 2026",
+      "Time Line": "at six o’clock in the evening",
+      "Venue Name": "THE GRAND PAVILION",
+      "Venue Area": "Gulshan, Dhaka",
+      "Reception Line": "Dinner & dancing to follow",
+      "Hint Eyebrow": "YOU ARE CORDIALLY INVITED",
+      "Hint Text": "Tap the envelope to open",
+      "RSVP Line": "Kindly reply by the first of December",
+      "Created": "2026-11-10T19:58:06.582Z",
+      "Updated": "2026-11-10T19:58:06.582Z"
+    }
+  ]
+}

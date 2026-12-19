@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Experience Studio",
+  "description": "AI-Powered Cinematic Memory Experience Generator - Professional platform transforming raw wedding media into interactive cinematic stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN.com with your real domain before deploying (see README) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.com/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/collections</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/studio</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/journal</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/contact</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films/grace-and-elliot</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films/mila-and-james</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films/leah-and-marcus</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films/camille-and-noah</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films/sophie-and-daniel</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/films/nina-and-oliver</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/journal/why-audio-matters-as-much-as-the-image</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/journal/planning-a-destination-wedding-start-with-the-feeling</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/journal/what-to-know-before-booking-a-wedding-filmmaker</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/privacy</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/terms</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/legal</loc></url>
+</urlset>

@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "siteName": "Mariam & Rayan — Wedding Invitation · 19 December 2026",
+  "sourceUrl": "https://cuddly-variations-556560.framer.app/",
+  "liveUrl": "",
+  "exportedAt": "2026-12-18T09:26:41.377Z",
+  "pages": [
+    "",
+    "404"
+  ],
+  "imageMap": {
+    "https://framerusercontent.com/images/QTuVlISOVzvLPZzz50leTrTmc.png": "assets/images/QTuVlISOVzvLPZzz50leTrTmc.png",
+    "https://framerusercontent.com/assets/leJJ9wxGZ5WtqJELiop2CCnyZew.jpg": "assets/images/leJJ9wxGZ5WtqJELiop2CCnyZew-1.jpg",
+    "https://framerusercontent.com/images/iorzIu645u7jI457Ns4rNhRkOI.png": "assets/images/iorzIu645u7jI457Ns4rNhRkOI.png",
+    "https://framerusercontent.com/images/leJJ9wxGZ5WtqJELiop2CCnyZew.jpg": "assets/images/leJJ9wxGZ5WtqJELiop2CCnyZew-2.jpg"
+  },
+  "collections": [
+    {
+      "id": "lxlWnZ36h",
+      "name": "Invitation",
+      "modulePath": "assets/js/1sE-O6LcbJT3yY2mIkpJ97G_P6sUrMQSvsEWZoFQ8rI.BVV52F2N.mjs",
+      "chunks": [
+        {
+          "file": "assets/cms/lxlWnZ36h-chunk-default-0.framercms",
+          "locale": "default"
+        }
+      ],
+      "fields": [
+        {
+          "id": "cJJNehqH2",
+          "title": "Title",
+          "type": "String"
+        },
+        {
+          "id": "BXvMbL3bz",
+          "title": "Slug",
+          "type": "String"
+        },
+        {
+          "id": "WOaCnhOV7",
+          "title": "Partner One",
+          "type": "String"
+        },
+        {
+          "id": "x7SmRQG54",
+          "title": "Partner Two",
+          "type": "String"
+        },
+        {
+          "id": "FMdCSxJzb",
+          "title": "Monogram",
+          "type": "String"
+        },
+        {
+          "id": "ao3fSVt2q",
+          "title": "Eyebrow",
+          "type": "String"
+        },
+        {
+          "id": "yiSGnXHfG",
+          "title": "Invitation Line",
+          "type": "String"
+        },
+        {
+          "id": "i0sRHpkU6",
+          "title": "Weekday",
+          "type": "String"
+        },
+        {
+          "id": "Pztl5F57O",
+          "title": "Day",
+          "type": "String"
+        },
+        {
+          "id": "VuH_l3O83",
+          "title": "Month & Year",
+          "type": "String"
+        },
+        {
+          "id": "NBaPZ6v4K",
+          "title": "Time Line",
+          "type": "String"
+        },
+        {
+          "id": "Ee3MJMHr6",
+          "title": "Venue Name",
+          "type": "String"
+        },
+        {
+          "id": "E3PbYMuR1",
+          "title": "Venue Area",
+          "type": "String"
+        },
+        {
+          "id": "UsrDpMH3C",
+          "title": "Reception Line",
+          "type": "String"
+        },
+        {
+          "id": "smJKerUUO",
+          "title": "Hint Eyebrow",
+          "type": "String"
+        },
+        {
+          "id": "MHPB2qZNP",
+          "title": "Hint Text",
+          "type": "String"
+        },
+        {
+          "id": "biOrd7VVp",
+          "title": "RSVP Line",
+          "type": "String"
+        },
+        {
+          "id": "createdAt",
+          "title": "Created",
+          "type": "Date"
+        },
+        {
+          "id": "updatedAt",
+          "title": "Updated",
+          "type": "Date"
+        },
+        {
+          "id": "previousItemId",
+          "title": "Previous",
+          "type": "CollectionReference",
+          "ref": "lxlWnZ36h"
+        },
+        {
+          "id": "nextItemId",
+          "title": "Next",
+          "type": "CollectionReference",
+          "ref": "lxlWnZ36h"
+        }
+      ],
+      "titleFieldId": "cJJNehqH2",
+      "slugFieldId": "BXvMbL3bz",
+      "itemPages": {},
+      "pagePrefix": null,
+      "templatePage": null
+    }
+  ],
+  "imageFiles": {
+    "QTuVlISOVzvLPZzz50leTrTmc": [
+      "QTuVlISOVzvLPZzz50leTrTmc.png"
+    ],
+    "iorzIu645u7jI457Ns4rNhRkOI": [
+      "iorzIu645u7jI457Ns4rNhRkOI.png"
+    ],
+    "leJJ9wxGZ5WtqJELiop2CCnyZew": [
+      "leJJ9wxGZ5WtqJELiop2CCnyZew-2.jpg"
+    ]
+  }
+}
